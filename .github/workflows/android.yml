@@ -1,9 +1,12 @@
-# Compila el APK de Android en GitHub (gratis): sube este proyecto a un repositorio,
-# y en la pestaña «Actions» descarga el artefacto «hanzi-ruta-apk».
+# Compila el APK de Android en cada cambio y lo publica en «Releases»:
+#   https://github.com/<usuario>/<repo>/releases/latest  →  hanzi-ruta.apk
 name: Compilar APK Android
 on:
   push:
+    branches: [main]
   workflow_dispatch:
+permissions:
+  contents: write   # necesario para publicar la Release con el APK
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -26,7 +29,17 @@ jobs:
         run: |
           chmod +x gradlew
           ./gradlew assembleDebug --no-daemon
+          cp app/build/outputs/apk/debug/app-debug.apk ../hanzi-ruta.apk
       - uses: actions/upload-artifact@v4
         with:
           name: hanzi-ruta-apk
-          path: android/app/build/outputs/apk/debug/app-debug.apk
+          path: hanzi-ruta.apk
+      - name: Publicar en Releases (enlace fijo de descarga)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="v2.0.${{ github.run_number }}"
+          gh release create "$TAG" hanzi-ruta.apk \
+            --title "汉字之路 · APK $TAG" \
+            --notes "APK compilado automáticamente desde el commit ${GITHUB_SHA::7}. Descarga hanzi-ruta.apk en el móvil e instálalo (permite instalar apps de esta fuente)." \
+            --latest
