@@ -1,0 +1,250 @@
+0|partícula estructural (de); marca de posesión y atributo|gra.pa|这是我的书。|Este es mi libro.|n:Une atributo y núcleo: 我的书, 漂亮的衣服. No confundir con 得 (complemento) ni 地 (adverbial).
+1|partícula de acción completada / cambio de situación|gra.pa|我吃了饭了。|Ya he comido.|n:了₁ tras el verbo = acción realizada; 了₂ al final = cambio de situación.
+2|yo; me|gra.pa|我是西班牙人。|Soy español.
+3|ser|est.ca|她是我的老师。|Ella es mi profesora.|v:t;;A 是 B (nunca ante adjetivos)
+4|tú|gra.pa|你叫什么名字？|¿Cómo te llamas?
+5|estar en; (adv.) estar haciendo|gra.pr|我在家看书。|Estoy leyendo en casa.|v:t;;S 在 + lugar / S 在 + V
+6|no (negación)|gra.ad|我不喝咖啡。|No bebo café.|n:Cambia a tono 2 (bú) ante otro tono 4: 不是 búshì.
+7|tener; haber|est.ca|桌子上有一本书。|Hay un libro sobre la mesa.|v:t;;lugar + 有 + O (existencia); se niega con 没有
+8|él|gra.pa|他是我哥哥。|Él es mi hermano mayor.
+9|este, esta, esto|gra.pa|这个菜很好吃。|Este plato está muy rico.
+10|clasificador general|tie.cl|我有两个妹妹。|Tengo dos hermanas pequeñas.
+11|y; con|gra.cj|我和你一起去。|Voy contigo.|n:Solo une sustantivos/pronombres, no oraciones (para eso 而且, 然后…).
+12|persona|fam.am|这里有很多人。|Aquí hay mucha gente.
+13|nosotros|gra.pa|我们是好朋友。|Somos buenos amigos.
+14|bueno; bien|adj.va|这本书很好。|Este libro es muy bueno.
+15|uno|tie.nu|我有一个问题。|Tengo una pregunta.|n:Cambia de tono: yì ante tonos 1-3, yí ante tono 4.
+16|saber (hacer, por aprendizaje); ser probable que|est.de|我会说一点儿汉语。|Sé hablar un poco de chino.|v:t;;会 + V (habilidad aprendida / probabilidad futura)
+17|todos; ambos; ya|gra.ad|我们都是学生。|Todos somos estudiantes.
+18|arriba; encima; subir|ciu.es|书在桌子上。|El libro está encima de la mesa.|v:t;来,去;上 + lugar / V + 上 (complemento)
+19|venir|mov.di|你什么时候来？|¿Cuándo vienes?|v:i;;来 + lugar; V + 来 (complemento direccional)
+20|muy|gra.ad|今天很冷。|Hoy hace mucho frío.|n:Ante adjetivo predicativo casi obligatorio, a veces sin significar «muy».
+21|ir|mov.di|我想去中国。|Quiero ir a China.|v:t;;去 + lugar (sin preposición)
+22|ella|gra.pa|她是我姐姐。|Ella es mi hermana mayor.
+23|pensar; querer; echar de menos|est.me|我很想你。|Te echo mucho de menos.|v:t;到,起,出;想 + V (querer); 想到/想起 (ocurrírsele/recordar)
+24|poder (capacidad/posibilidad)|est.de|你能帮我吗？|¿Puedes ayudarme?|v:t;;能 + V
+25|ese, esa, eso; entonces|gra.pa|那是谁的车？|¿De quién es ese coche?
+26|mirar; ver; leer|est.pe|我喜欢看电影。|Me gusta ver películas.|v:t;见,到,完,懂;看 + O; V看看 (probar a)
+27|hacer|mov.ma|你在做什么？|¿Qué estás haciendo?|v:t;完,好;做 + O (做饭, 做作业)
+28|qué|gra.pa|你想吃什么？|¿Qué quieres comer?
+29|punto; hora (en punto); pedir (plato)|tie.ti|现在三点。|Son las tres.
+30|no (haber/tener); no (pasado)|gra.ad|我没去过北京。|No he estado en Pekín.|n:Niega 有 y acciones realizadas; 不 niega hábitos y voluntad.
+31|grande|adj.ta|这个房间很大。|Esta habitación es muy grande.
+32|abajo; bajar; siguiente|ciu.es|下个月我去旅游。|El mes que viene me voy de viaje.|v:t;来,去;下 + O (下车, 下雨) / V + 下
+33|dentro; en (sufijo de lugar)|ciu.es|房间里有人。|Hay alguien en la habitación.
+34|ahora|tie.ti|现在几点？|¿Qué hora es ahora?
+35|año|tie.ti|我学了两年汉语。|He estudiado chino dos años.
+36|mucho, muchos|adj.gr|他有很多朋友。|Tiene muchos amigos.
+37|partícula interrogativa (sí/no)|gra.pa|你是老师吗？|¿Eres profesor?
+38|demasiado; muy|gra.ad|这件衣服太贵了。|Esta ropa es demasiado cara.|n:Patrón 太 + adj. + 了.
+39|partícula: ¿y…?; acción en curso|gra.pa|我很好，你呢？|Estoy bien, ¿y tú?
+40|pequeño|adj.ta|我家有一只小狗。|En casa tenemos un perrito.
+41|momento; cuando|tie.ti|你什么时候回家？|¿Cuándo vuelves a casa?
+42|trabajar; trabajo|tra.of|我在银行工作。|Trabajo en un banco.|v:i;;在 + lugar + 工作
+43|casa; hogar; familia|fam.mi|我家有四口人。|En mi familia somos cuatro.
+44|cómo; por qué|gra.pa|这个字怎么读？|¿Cómo se lee este carácter?
+45|amar; querer|emo.po|妈妈很爱我。|Mamá me quiere mucho.|v:t;;爱 + O / 爱 + V (soler, tender a)
+46|gustar|emo.po|我喜欢喝茶。|Me gusta beber té.|v:t;上;喜欢 + O/V; 喜欢上 (empezar a gustar)
+47|comer|com.pl|我们去吃饭吧。|Vamos a comer.|v:t;完,饱,到;吃 + O; 吃得下
+48|quién|gra.pa|他是谁？|¿Quién es él?
+49|hoy|tie.ti|今天星期一。|Hoy es lunes.
+50|luna; mes|tie.ti|我五月去中国。|En mayo voy a China.
+51|cuántos (pocos); algunos|tie.nu|你有几个孩子？|¿Cuántos hijos tienes?|n:Para cantidades pequeñas (<10); para mayores, 多少.
+52|escuchar; oír|est.pe|我喜欢听音乐。|Me gusta escuchar música.|v:t;见,到,懂,完;听 + O; 听得懂
+53|abrir; encender; conducir|mov.ma|请开门。|Abre la puerta, por favor.|v:t;开,始,走;开 + O (开门, 开车, 开会)
+54|llamar(se); gritar|cmn.ha|我叫李明。|Me llamo Li Ming.|v:t;;叫 + nombre; A 叫 B + V (hacer que)
+55|invitar; pedir; por favor|cmn.in|我请你吃饭。|Te invito a comer.|v:t;;请 + persona + V
+56|dinero|din.pa|这个多少钱？|¿Cuánto cuesta esto?
+57|clasificador de libros; raíz; origen|tie.cl|我买了两本书。|Compré dos libros.
+58|volver; clasificador de veces|mov.de|我明天回家。|Mañana vuelvo a casa.|v:t;来,去;回 + lugar; V + 回来
+59|cosa; objeto|cas.ob|我去超市买东西。|Voy al supermercado a comprar cosas.|n:东 este + 西 oeste: «las cosas que hay entre el este y el oeste». Con dōngxī (tono 1) = este y oeste.
+60|tres|tie.nu|我有三个朋友。|Tengo tres amigos.
+61|comprar|din.ti|我想买一件衣服。|Quiero comprar una prenda.|v:t;到,好;买 + O; 买得起 (poder permitirse)
+62|año(s) de edad|fam.vi|你今年多大？我二十岁。|¿Cuántos años tienes? Veinte.
+63|amigo|fam.am|他是我的好朋友。|Es mi buen amigo.
+64|vivir (en); alojarse|cas.vi|我住在马德里。|Vivo en Madrid.|v:i;在;住在 + lugar; V + 住 (fijar: 记住)
+65|agua|com.re|我想喝水。|Quiero beber agua.
+66|escribir|edu.ap|请写你的名字。|Escribe tu nombre, por favor.|v:t;完,好,错;写 + O; 写得很好
+67|sol; día|tie.ti|今天是几月几日？|¿Qué fecha es hoy?
+68|beber|com.re|你喝茶还是喝咖啡？|¿Bebes té o café?|v:t;完,醉;喝 + bebida
+69|escuela|edu.es|我们学校很大。|Nuestra escuela es muy grande.
+70|sentarse; ir en (vehículo)|mov.de|请坐。|Siéntate, por favor.|v:t;下,好;坐 + vehículo (坐飞机)
+71|conocer (a alguien); reconocer|fam.am|认识你很高兴。|Encantado de conocerte.|v:t;;认识 + persona/carácter
+72|minuto|tie.ti|我等了你十分钟。|Te esperé diez minutos.
+73|mañana (día)|tie.ti|明天见！|¡Hasta mañana!
+74|cuatro|tie.nu|我家有四口人。|Somos cuatro en mi familia.
+75|trozo; clasificador; yuan (coloquial)|din.pa|这个苹果三块钱。|Esta manzana cuesta tres yuanes.
+76|gracias; agradecer|cmn.in|谢谢你的帮助。|Gracias por tu ayuda.|v:t;;谢谢 + persona
+77|cuánto(s)|tie.nu|你们班有多少学生？|¿Cuántos alumnos hay en vuestra clase?
+78|mamá|fam.mi|我妈妈是医生。|Mi madre es médica.
+79|poco; faltar|adj.gr|今天人很少。|Hoy hay poca gente.
+80|película|cul.ar|这个电影很有意思。|Esta película es muy interesante.
+81|cuál; dónde (哪儿)|gra.pa|你是哪国人？|¿De qué país eres?
+82|ayer|tie.ti|昨天我很忙。|Ayer estuve muy ocupado.
+83|libro|edu.es|这本书是我的。|Este libro es mío.
+84|cinco|tie.nu|我五点下班。|Salgo del trabajo a las cinco.
+85|señor; marido|fam.am|王先生在吗？|¿Está el señor Wang?
+86|hospital|sal.ho|他去医院了。|Ha ido al hospital.
+87|algunos; unos cuantos|tie.nu|我买了一些水果。|Compré algo de fruta.
+88|perro|nat.an|我家有一只狗。|En casa tenemos un perro.
+89|estudiante|edu.es|我是大学生。|Soy universitario.
+90|dos|tie.nu|我学了二十个汉字。|He aprendido veinte caracteres.|n:Para contar objetos se usa 两 (两个人); 二 en números y ordinales.
+91|hijo|fam.mi|他儿子五岁了。|Su hijo ya tiene cinco años.
+92|China|soc.go|我想去中国学习。|Quiero ir a estudiar a China.
+93|televisión|tec.di|晚上我看电视。|Por la noche veo la tele.
+94|tarde (después de mediodía)|tie.ti|下午我们去公园。|Por la tarde vamos al parque.
+95|estudiar; aprender|edu.ap|我在学习汉语。|Estoy estudiando chino.|v:t;好,完;学习 + O
+96|profesor|edu.es|老师，您好！|¡Hola, profesor!
+97|seis|tie.nu|我六点起床。|Me levanto a las seis.
+98|médico|sal.ho|我想当医生。|Quiero ser médico.
+99|nombre|fam.am|你叫什么名字？|¿Cómo te llamas?
+100|diez|tie.nu|十个人|diez personas
+101|ver (percibir)|est.pe|你看见我的手机了吗？|¿Has visto mi móvil?|v:t;;看见 + O (resultado de 看)
+102|hija|fam.mi|我女儿很可爱。|Mi hija es muy mona.
+103|hablar|cmn.ha|上课的时候别说话。|No habléis en clase.|v:is;;说话 (separable: 说几句话)
+104|papá|fam.mi|我爸爸喜欢喝茶。|A mi padre le gusta el té.
+105|carácter; letra|edu.ap|这个字怎么写？|¿Cómo se escribe este carácter?
+106|bonito; guapo|cue.as|你的衣服真漂亮。|Tu ropa es muy bonita.
+107|contento|emo.po|见到你很高兴。|Me alegro de verte.
+108|caliente; calor|nat.cl|今天太热了。|Hoy hace demasiado calor.
+109|dormir|cas.ta|我十一点睡觉。|Me acuesto a las once.|v:is;;睡觉 separable: 睡了一个好觉
+110|ordenador|tec.di|我用电脑工作。|Trabajo con el ordenador.|n:电 electricidad + 脑 cerebro: «cerebro eléctrico».
+111|leer (en voz alta); estudiar|edu.ap|请读这个句子。|Lee esta frase, por favor.|v:t;完,懂;读 + O; 读大学
+112|frío|nat.cl|北京的冬天很冷。|El invierno de Pekín es muy frío.
+113|avión|via.tr|我坐飞机去上海。|Voy a Shanghái en avión.
+114|gato|nat.an|我喜欢猫。|Me gustan los gatos.
+115|llamar por teléfono|tec.in|我给妈妈打电话。|Llamo a mamá por teléfono.|v:is;;给 + persona + 打电话
+116|detrás; parte trasera|ciu.es|学校后面有一个公园。|Detrás de la escuela hay un parque.
+117|¿diga? (teléfono); dar de comer|cmn.ha|喂，你好！|¿Diga? Hola.
+118|ocho|tie.nu|八点上课。|La clase empieza a las ocho.
+119|¿qué tal?; ¿cómo?|gra.pa|你最近怎么样？|¿Qué tal te va últimamente?
+120|siete|tie.nu|一个星期有七天。|Una semana tiene siete días.
+121|plato (comida); verdura|com.pl|中国菜很好吃。|La comida china está muy rica.
+122|ropa|cue.ro|我去买衣服。|Voy a comprar ropa.
+123|señorita|fam.am|小姐，请问洗手间在哪儿？|Señorita, ¿dónde está el baño?|n:Hoy puede tener connotaciones negativas; mejor 美女 o 服务员 en restaurantes.
+124|perdón; lo siento|cmn.in|对不起，我来晚了。|Perdón, llego tarde.
+125|tiempo (meteorológico)|nat.cl|今天天气很好。|Hoy hace muy buen tiempo.
+126|delante; parte delantera|ciu.es|前面有一家银行。|Delante hay un banco.
+127|compañero de clase|edu.es|他是我的大学同学。|Es mi compañero de la universidad.
+128|té|com.re|中国人喜欢喝茶。|A los chinos les gusta beber té.
+129|semana|tie.ti|今天星期几？|¿Qué día de la semana es hoy?
+130|nueve|tie.nu|九点开会。|La reunión es a las nueve.
+131|mañana (antes de mediodía)|tie.ti|上午我有课。|Por la mañana tengo clase.
+132|adiós|cmn.in|明天见，再见！|Hasta mañana, ¡adiós!
+133|manzana|com.al|我每天吃一个苹果。|Como una manzana al día.
+134|mediodía|tie.ti|中午我们一起吃饭吧。|Comamos juntos a mediodía.
+135|taxi|via.tr|我们坐出租车去吧。|Vamos en taxi.
+136|fruta|com.al|多吃水果对身体好。|Comer mucha fruta es bueno para la salud.
+137|tienda|din.ti|这家商店很便宜。|Esta tienda es muy barata.
+138|no pasa nada; no importa|cmn.in|没关系，你别担心。|No pasa nada, no te preocupes.
+139|cero|tie.nu|现在是零下五度。|Estamos a cinco bajo cero.
+140|mesa|cas.vi|桌子上有一杯茶。|Hay una taza de té en la mesa.
+141|silla|cas.vi|这把椅子很舒服。|Esta silla es muy cómoda.
+142|Pekín|via.or|北京是中国的首都。|Pekín es la capital de China.
+143|llover|nat.cl|外面下雨了。|Fuera se ha puesto a llover.|v:is;;下雨 / 下大雨 / 下了一场雨
+144|vaso; taza|cas.ob|这个杯子是谁的？|¿De quién es este vaso?
+145|estación de tren|via.tr|火车站离这儿远吗？|¿Está lejos la estación de tren?
+146|arroz (cocido)|com.al|我要一碗米饭。|Quiero un cuenco de arroz.
+147|lengua china|edu.ap|汉语难吗？|¿Es difícil el chino?
+148|restaurante|com.re|这家饭馆的菜很好吃。|La comida de este restaurante está buenísima.
+149|de nada|cmn.in|谢谢！——不客气。|¡Gracias! —De nada.
+150|enseguida; justamente; precisamente|gra.ad|我马上就来。|Vengo enseguida.|n:Indica rapidez, temprano o «sólo/precisamente». 就 vs 才: 就 = antes de lo esperado.
+151|querer; necesitar; ir a|est.de|我要一杯咖啡。|Quiero un café.|v:t;;要 + O / 要 + V; 要…了 (estar a punto de)
+152|también|gra.ad|我也是学生。|Yo también soy estudiante.|n:Va siempre delante del verbo, nunca al inicio de la oración.
+153|llegar; hasta|mov.de|我到北京了。|He llegado a Pekín.|v:t;;到 + lugar; V + 到 (resultado: 找到)
+154|todavía; además; aún|gra.ad|他还在睡觉。|Todavía está durmiendo.
+155|partícula de estado continuo|gra.pa|门开着。|La puerta está abierta.|n:V着 = estado que perdura o acción de fondo (笑着说).
+156|dar; para; a|gra.pr|我给你一本书。|Te doy un libro.|v:t;;给 + persona + cosa; 给 + persona + V
+157|dejar; hacer que|cmn.in|妈妈不让我玩手机。|Mamá no me deja jugar con el móvil.|v:t;;A 让 B + V (causativo)
+158|partícula de sugerencia|gra.pa|我们走吧。|Vámonos.
+159|partícula de complemento de grado; obtener|gra.pa|他说得很快。|Habla muy rápido.|n:dé = obtener (得到); de = partícula de complemento; děi = tener que.
+160|poder (permiso)|est.de|我可以进来吗？|¿Puedo pasar?|v:t;;可以 + V (permiso o posibilidad)
+161|para; por (causa/beneficio)|gra.pr|我为你高兴。|Me alegro por ti.
+162|desde|gra.pr|我从西班牙来。|Vengo de España.
+163|de verdad; verdadero|gra.ad|你真聪明！|¡Qué listo eres!
+164|dos (al contar)|tie.nu|我有两个姐姐。|Tengo dos hermanas mayores.
+165|salir|mov.di|他出去了。|Ha salido.|v:ti;来,去;出 + lugar (出门); V + 出 (说出)
+166|ya|gra.ad|我已经吃饭了。|Ya he comido.|n:Suele acompañar a 了: 已经…了.
+167|el más|gra.ad|这是我最喜欢的菜。|Este es mi plato favorito.
+168|porque|gra.cj|因为下雨，所以我没去。|Como llovía, no fui.
+169|otra vez (futuro); luego|gra.ad|请再说一遍。|Repítelo, por favor.|n:再 = repetición futura; 又 = repetición ya ocurrida.
+170|vez (clasificador verbal)|tie.cl|我去过两次中国。|He estado en China dos veces.
+171|saber (información)|est.me|我不知道他的名字。|No sé su nombre.|v:t;;知道 + O/oración
+172|pregunta; problema|abs.ge|我有一个问题。|Tengo una pregunta.
+173|andar; irse|mov.de|我们走路去吧。|Vamos andando.|v:i;路;走 + 路; V + 走 (llevarse)
+174|ello (no humano)|gra.pa|这是我的猫，它很可爱。|Este es mi gato, es muy mono.
+175|pero|gra.cj|我想去，但是没有时间。|Quiero ir, pero no tengo tiempo.
+176|posible; quizás|abs.re|明天可能会下雨。|Puede que llueva mañana.
+177|tiempo (duración)|tie.ti|我没有时间。|No tengo tiempo.
+178|empezar|abs.ac|电影开始了。|La película ha empezado.|v:t;;开始 + V/O
+179|nuevo|adj.va|我买了一个新手机。|Me he comprado un móvil nuevo.
+180|buscar|mov.ma|我在找我的钥匙。|Estoy buscando mis llaves.|v:t;到;找 + O; 找到 (encontrar)
+181|rápido|adj.gr|他跑得很快。|Corre muy rápido.
+182|que (comparación); comparar|gra.pr|我比他高。|Soy más alto que él.|v:t;;A 比 B + adj.
+183|por eso|gra.cj|我病了，所以没去上课。|Estaba enfermo, por eso no fui a clase.
+184|parecer; sentir; opinar|est.me|我觉得汉语很有意思。|Creo que el chino es muy interesante.|v:t;;觉得 + oración
+185|hacia|gra.pr|向左走。|Gira a la izquierda.
+186|juntos|gra.ad|我们一起去吧。|Vamos juntos.
+187|esperar; desear; esperanza|est.de|希望你喜欢。|Espero que te guste.|v:t;;希望 + oración
+188|todo el mundo; todos|gra.pa|大家好！|¡Hola a todos!
+189|muy; extremadamente|gra.ad|今天非常热。|Hoy hace muchísimo calor.
+190|niño; hijo|fam.mi|这个孩子很聪明。|Este niño es muy listo.
+191|no (prohibición); otro|gra.ad|别说话！|¡No hables!|n:别 + V = 不要 + V (imperativo negativo).
+192|empresa|tra.ne|他在一家大公司工作。|Trabaja en una gran empresa.
+193|primero; número uno|tie.nu|他考了第一名。|Quedó el primero en el examen.
+194|preguntar|cmn.ha|我可以问你一个问题吗？|¿Puedo hacerte una pregunta?|v:t;;问 + persona + pregunta (doble objeto)
+195|largo; (zhǎng) crecer|adj.ta|她的头发很长。|Tiene el pelo muy largo.
+196|decir; contar; informar|cmn.ha|请告诉我你的电话。|Dime tu teléfono, por favor.|v:t;;告诉 + persona + información
+197|asunto; cosa|abs.ge|我有一件事情要告诉你。|Tengo algo que contarte.
+198|número; día del mes|tie.ti|今天几号？|¿A qué día estamos hoy?
+199|alto|adj.ta|他个子很高。|Es muy alto.
+200|clasificador de prendas, asuntos|tie.cl|一件衣服|una prenda de ropa
+201|clasificador de objetos planos|tie.cl|两张票|dos entradas
+202|preparar; tener intención de|abs.ac|我在准备考试。|Me estoy preparando para el examen.|v:t;好;准备 + O/V
+203|entrar|mov.di|请进！|¡Pasa!|v:ti;来,去;进 + lugar; V + 进来
+204|cada|gra.pa|我每天跑步。|Corro todos los días.|n:Suele llevar 都 después: 每天都…
+205|usted|gra.pa|您好！|Buenos días (formal).
+206|regalar; enviar; acompañar|cmn.in|我送你去机场。|Te llevo al aeropuerto.|v:t;给,到,走;送 + persona + regalo; 送到
+207|reír; sonreír|emo.po|她笑得很开心。|Se ríe muy contenta.|v:i;起来;笑 + persona (reírse de)
+208|mujer|fam.am|那个女人是谁？|¿Quién es esa mujer?
+209|hora (duración)|tie.ti|我每天工作八个小时。|Trabajo ocho horas al día.
+210|acabar; terminar|abs.ac|我做完作业了。|He terminado los deberes.|v:i;;V + 完 (complemento de resultado)
+211|camino; calle; línea|via.or|这条路很长。|Esta calle es muy larga.
+212|hombre|fam.am|那个男人是我爸爸。|Ese hombre es mi padre.
+213|jugar; divertirse|cul.oc|孩子们在外面玩。|Los niños juegan fuera.|v:ti;;玩 + juego; 好玩 (divertido)
+214|estar (haciendo) ahora|gra.ad|我正在吃饭。|Estoy comiendo ahora mismo.
+215|puerta|cas.vi|请关门。|Cierra la puerta, por favor.
+216|ponerse; llevar (ropa)|cue.ro|她穿了一条红裙子。|Lleva una falda roja.|v:t;上,好;穿 + ropa
+217|fuera; extranjero|ciu.es|外面很冷。|Fuera hace frío.
+218|ayudar; ayuda|cmn.in|谢谢你帮助我。|Gracias por ayudarme.|v:t;;帮助 + persona
+219|noche|tie.ti|晚上你做什么？|¿Qué haces por la noche?
+220|equivocado; error|adj.va|你写错了。|Lo has escrito mal.
+221|vender|din.ti|这家店卖水果。|Esta tienda vende fruta.|v:t;完,掉;卖 + O; 卖完 (agotar)
+222|lejos|ciu.es|我家离学校很远。|Mi casa está lejos de la escuela.
+223|feliz|emo.po|生日快乐！|¡Feliz cumpleaños!
+224|entender|edu.ap|你懂我的意思吗？|¿Entiendes lo que quiero decir?|v:t;;听懂, 看懂 (complemento de resultado)
+225|medicina; fármaco|sal.ho|你吃药了吗？|¿Te has tomado la medicina?
+226|negro; oscuro|adj.ta|天黑了。|Se ha hecho de noche.
+227|cuerpo; salud|cue.pa|你身体好吗？|¿Qué tal de salud?
+228|yuan (unidad monetaria)|din.pa|这本书二十元。|Este libro cuesta veinte yuanes.
+229|presentar; presentación|cmn.ha|我来介绍一下。|Permitidme que os presente.|v:t;;介绍 + A + 给 + B
+230|rojo|adj.ta|她喜欢红色。|Le gusta el rojo.
+231|dar la bienvenida|cmn.in|欢迎来中国！|¡Bienvenido a China!|v:t;;欢迎 + persona + V
+232|ojo|cue.pa|她的眼睛很大。|Tiene los ojos muy grandes.
+233|cerca|ciu.es|超市离这儿很近。|El supermercado está cerca de aquí.
+234|teléfono móvil|tec.di|我的手机没电了。|Mi móvil se ha quedado sin batería.
+235|ocupado|emo.ac|我今天很忙。|Hoy estoy muy ocupado.
+236|distar de; separarse|ciu.es|我家离公司很近。|Mi casa está cerca de la empresa.|v:t;开;A 离 B + 远/近
+237|blanco; en vano|adj.ta|他穿着白衬衫。|Lleva una camisa blanca.
+238|el año pasado|tie.ti|我去年去了北京。|El año pasado fui a Pekín.
+239|billete; entrada|via.tu|我买了两张电影票。|Compré dos entradas de cine.
+240|significado; intención|abs.ge|这个词是什么意思？|¿Qué significa esta palabra?|n:有意思 = interesante; 不好意思 = qué vergüenza / perdona.
+241|mañana temprano|tie.ti|早上好！|¡Buenos días!
+242|responder|cmn.ha|请回答我的问题。|Responde a mi pregunta, por favor.|v:t;;回答 + pregunta
+243|deporte; hacer ejercicio; movimiento|sal.de|我每天运动一个小时。|Hago una hora de ejercicio al día.|v:i;;运动 + duración
+244|esposa|fam.pa|他妻子是老师。|Su esposa es profesora.|p:qīzi
+245|pez; pescado|com.al|我喜欢吃鱼。|Me gusta comer pescado.
+246|cansado|emo.ne|我今天很累。|Hoy estoy muy cansado.
+247|descansar|sal.de|你累了，休息一下吧。|Estás cansado, descansa un poco.|v:i;;休息 + duración; 休息一下
+248|lavar|cas.ta|我在洗衣服。|Estoy lavando la ropa.|v:t;干净,完,好;洗 + O; 洗干净
+249|barco|via.tr|我们坐船去。|Vamos en barco.
