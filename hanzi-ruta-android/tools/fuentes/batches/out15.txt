@@ -1,0 +1,250 @@
+3750|esencia; lo mejor|abs.ge|文化精华|lo mejor de la cultura
+3751|reflejar (luz); reflejo|tec.ci|反射光线|reflejar la luz|v:t;;反射 + O
+3752|ausentarse|tra.of|他缺席了会议。|Faltó a la reunión.|v:t;;缺席 + evento
+3753|espécimen; muestra|tec.ci|植物标本|espécimen vegetal
+3754|consolidar|abs.ac|巩固知识|consolidar conocimientos|v:t;;巩固 + O
+3755|arruga|cue.as|脸上有皱纹|tener arrugas en la cara
+3756|motorizado; flexible|via.tr|机动车|vehículo de motor
+3757|vasto; amplio|adj.ta|广阔的草原|vasta pradera
+3758|filtrar|tec.ci|过滤水|filtrar el agua|v:t;;过滤 + O
+3759|prejuicio|soc.pr|消除偏见|eliminar prejuicios
+3760|estrato social|soc.pr|中产阶层|clase media
+3761|percepción; conocimiento (sentidos)|est.pe|失去知觉|perder el conocimiento
+3762|volar (planear)|nat.an|鸟儿在天空飞翔。|Los pájaros vuelan por el cielo.|v:i;;飞翔
+3763|vocabulario|edu.ap|扩大词汇量|ampliar el vocabulario
+3764|agudo; perspicaz|emo.ca|敏锐的观察力|aguda capacidad de observación
+3765|enfriar(se)|tec.ci|冷却系统|sistema de refrigeración|v:ti;;冷却
+3766|análisis (de laboratorio)|sal.ho|验血化验|análisis de sangre|v:t;;化验 + O
+3767|efecto; resultado|abs.ge|取得成效|obtener resultados
+3768|paralelo|adj.ta|平行线|líneas paralelas
+3769|reputación|soc.pr|良好的声誉|buena reputación
+3770|como todo el mundo sabe|exp.ch|众所周知，熊猫很可爱。|Como todo el mundo sabe, los pandas son adorables.
+3771|tenaz|emo.ca|顽强的意志|voluntad tenaz
+3772|raíz; origen|abs.re|问题的根源|el origen del problema
+3773|delirio; soñar con lo imposible|est.me|别妄想了。|No te hagas ilusiones.
+3774|elemento esencial|abs.ge|基本要素|elementos básicos
+3775|envolver; cubrir (niebla)|nat.cl|大雾笼罩着城市。|La niebla envuelve la ciudad.|v:t;;笼罩 + O
+3776|sobresaliente; excelente|adj.va|卓越的贡献|contribución sobresaliente
+3777|mantenimiento; cuidar (salud)|tec.di|保养汽车|mantenimiento del coche|v:t;;保养 + O
+3778|situación general|abs.ge|顾全大局|tener en cuenta el conjunto
+3779|responder (a un llamamiento)|soc.go|响应号召|responder al llamamiento|v:t;;响应 + O
+3780|traspasar; ceder|eco.fi|转让股份|ceder acciones|v:t;;转让 + O
+3781|cascada|nat.ge|瀑布|cascada
+3782|movilizar|soc.go|动员群众|movilizar a las masas|v:t;;动员 + persona + V
+3783|reparos; inquietud|emo.ne|打消顾虑|despejar dudas
+3784|amenazar; intimidación|soc.le|恐吓信|carta amenazante|v:t;;恐吓 + persona
+3785|por supuesto; como es natural|exp.ch|这是理所当然的。|Es lo más natural.
+3786|suma; cantidad (dinero)|din.pa|数额巨大|una suma enorme
+3787|sumergir; inundar|nat.ec|洪水淹没了村庄。|La inundación sepultó la aldea.|v:t;;淹没 + O
+3788|parpadear; centellear|nat.ma|星星闪烁|las estrellas titilan|v:i;;闪烁
+3789|repetidamente|gra.ad|一再强调|insistir una y otra vez
+3790|parpadear (ojos)|cue.ge|眨眼|parpadear|v:t;;眨 + 眼
+3791|quisquilloso|emo.ca|他对吃很挑剔。|Es muy quisquilloso con la comida.
+3792|criar; cultivar|nat.an|培育新品种|cultivar una nueva variedad|v:t;出;培育 + O
+3793|trasfondo secreto|soc.pr|内幕消息|información privilegiada
+3794|expresión; semblante|cue.ge|神情紧张|semblante tenso
+3795|prisionero; capturar|soc.mi|俘虏|prisionero de guerra
+3796|prestigio; crédito|tra.ne|讲信誉|ser de fiar
+3797|martillo|cas.ob|锤子|martillo
+3798|sereno; calmado|emo.ca|保持镇定|mantener la calma
+3799|alquilar; arrendamiento|eco.me|租赁公司|empresa de alquiler|v:t;;租赁 + O
+3800|reglamento|soc.le|规章制度|reglamentos y normas
+3801|desplegar (talento)|abs.ac|施展才华|desplegar el talento|v:t;;施展 + O
+3802|migas; fragmentos|nat.ma|面包屑|migas de pan
+3803|melodía; canción|cul.ar|一首曲子|una melodía
+3804|completo (todo disponible)|adj.va|设备齐全|totalmente equipado
+3805|razonar; deducción|edu.in|推理小说|novela de misterio
+3806|bucear|cul.oc|去海边潜水|bucear en la costa|v:is;;潜水
+3807|regañar (insistentemente); pesado|cmn.ha|妈妈总是唠叨。|Mamá siempre está dando la lata.
+3808|plazas (cupo)|tra.of|名额有限|plazas limitadas
+3809|jurisdicción|soc.go|管辖范围|ámbito de jurisdicción
+3810|tumba|cul.hi|坟墓|tumba
+3811|hacer de; servir como|abs.ac|充当翻译|hacer de intérprete|v:t;;充当 + rol
+3812|extenderse por todas partes|nat.ge|遍布全国|por todo el país|v:t;;遍布 + lugar
+3813|sincero; de corazón|emo.po|衷心感谢|agradecer de corazón
+3814|comandante|soc.mi|总司令|comandante en jefe
+3815|varios; cierto número|tie.nu|若干问题|varias cuestiones
+3816|criticar (ideológicamente)|cmn.ha|批判错误思想|criticar ideas erróneas|v:t;;批判 + O
+3817|nítido; marcado|adj.va|个性鲜明|personalidad marcada
+3818|embarazoso; humillante|emo.ne|处境难堪|situación embarazosa
+3819|ambición (desmedida)|emo.ca|他野心很大。|Es muy ambicioso.
+3820|cuidar; atender|cmn.in|请多关照。|Cuento con su ayuda.|v:t;;关照 + persona
+3821|pintura (laca); pintar|cas.ta|油漆未干|pintura fresca
+3822|práctico; realista; efectivamente|adj.va|切实可行|factible y realista
+3823|antigüedad (objeto)|cul.hi|收藏古董|coleccionar antigüedades
+3824|mediar; mediación|soc.le|调解纠纷|mediar en una disputa|v:t;;调解 + O
+3825|identificar; distinguir|abs.re|鉴别真伪|distinguir lo auténtico|v:t;;鉴别 + O
+3826|esfuerzo y dedicación|emo.ac|付出心血|poner todo su empeño
+3827|de antemano|gra.ad|预先通知|avisar con antelación
+3828|complementario; formar un conjunto|abs.re|配套设施|instalaciones complementarias
+3829|extraviar|abs.ac|遗失证件|extraviar la documentación|v:t;;遗失 + O
+3830|fórmula|tec.ci|数学公式|fórmula matemática
+3831|extremidades|cue.pa|四肢发达|de cuerpo atlético
+3832|restaurar (estado original)|tec.ci|还原真相|reconstruir la verdad|v:t;;还原 + O
+3833|cocinar; arte culinario|com.pl|烹饪技术|técnicas culinarias
+3834|cerámica|cul.ar|陶瓷艺术|arte cerámico
+3835|enfadarse; prender fuego|emo.ne|他又发火了。|Se ha vuelto a enfadar.|v:is;;发火 / 发了一顿火
+3836|lleno; voluptuoso|cue.as|身材丰满|de figura voluptuosa
+3837|aplazar|tra.ge|会议延期了。|Se aplazó la reunión.|v:i;;延期
+3838|vertical; perpendicular|adj.ta|垂直线|línea perpendicular
+3839|caprichoso|emo.ca|这个孩子很任性。|Este niño es muy caprichoso.
+3840|hasta el punto de que (resultado negativo)|gra.cj|他太粗心，以致考试没及格。|Fue tan descuidado que suspendió el examen.
+3841|evaporarse|tec.ci|水蒸发了。|El agua se evaporó.|v:i;;蒸发
+3842|tridimensional|adj.ta|立体电影|película en 3D
+3843|subir (ánimo, precios)|eco.me|热情高涨|el entusiasmo crece
+3844|gestionar; controlar (contaminación)|soc.go|治理污染|controlar la contaminación|v:t;;治理 + O
+3845|objetivo; propósito (institucional)|tra.ge|公司宗旨|misión de la empresa
+3846|amplitud; margen|tie.nu|大幅度提高|aumentar significativamente
+3847|curso alto (río); vanguardia|nat.ge|长江上游|curso alto del Yangtsé
+3848|asumir un cargo|tra.of|新经理上任了。|El nuevo gerente ha tomado posesión.|v:i;;上任
+3849|visitar (a alguien)|cmn.in|探望父母|visitar a los padres|v:t;;探望 + persona
+3850|absurdo|adj.va|荒谬的观点|una opinión absurda
+3851|dirigir; encabezar (tropas, equipo)|soc.mi|率领代表团|encabezar la delegación|v:t;;率领 + grupo
+3852|fundar; crear|tra.ge|创立公司|fundar una empresa|v:t;;创立 + O
+3853|punto fuerte; especialidad|emo.ca|你有什么特长？|¿Cuál es tu punto fuerte?
+3854|decidido; resolutivo|emo.ca|他做事很果断。|Es muy resolutivo.
+3855|débil; endeble|adj.gr|基础薄弱|base endeble
+3856|organizar (como anfitrión)|tra.ge|主办单位|entidad organizadora|v:t;;主办 + evento
+3857|reconocido por todos|abs.re|公认的事实|un hecho reconocido|v:t;;公认 + oración
+3858|llanura|nat.ge|华北平原|llanura del norte de China
+3859|animar; enardecer|emo.po|振奋人心|levantar los ánimos|v:t;;振奋 + 人心
+3860|ruin; vil|emo.ca|卑鄙的手段|medios ruines
+3861|punto porcentual|tie.nu|下降三个百分点|bajar tres puntos porcentuales
+3862|sin falta; ha de|gra.ad|请务必准时。|Sea puntual sin falta.
+3863|apoyar; respaldar|soc.go|拥护政策|respaldar la política|v:t;;拥护 + O
+3864|prever; esperar|est.me|出乎意料|inesperado|v:t;;意料 + oración
+3865|rígido; tieso|adj.ta|身体僵硬|cuerpo rígido
+3866|presidente del consejo|tra.pr|董事长|presidente del consejo de administración
+3867|tema monográfico|edu.in|专题讲座|conferencia monográfica
+3868|directriz; política|soc.go|方针政策|directrices y políticas
+3869|tiempo; esfuerzo|tie.ti|一会儿工夫|en un momento
+3870|sabor local; estilo|com.sa|地方风味|sabor regional
+3871|categoría; nivel|din.ti|档次很高|de categoría
+3872|ceder; hacer concesiones|cmn.in|双方都让步了。|Ambas partes cedieron.|v:is;;向 + persona + 让步
+3873|muy atareado|emo.ac|工作繁忙|muy ocupado con el trabajo
+3874|costumbre; tradición|cul.fe|传统习俗|costumbres tradicionales
+3875|emprender (negocio)|tra.ne|自主创业|emprender por cuenta propia|v:i;;创业
+3876|estrecho; angosto|adj.ta|狭窄的小巷|callejuela angosta
+3877|disposición; distribución|abs.ge|房间布局|distribución de la casa
+3878|malversar|soc.le|贪污公款|malversar fondos públicos|v:t;;贪污 + O
+3879|cañón; desfiladero|nat.ge|长江三峡|las Tres Gargantas
+3880|bañarse; empaparse (de)|cas.ta|沐浴阳光|bañarse de sol|v:t;;沐浴 + O
+3881|cavidad bucal|cue.pa|口腔医院|clínica dental
+3882|selectividad (gaokao)|edu.es|参加高考|presentarse al gaokao
+3883|ruinas|cul.hi|一片废墟|un montón de ruinas
+3884|refutar|cmn.ha|反驳对方|refutar a la otra parte|v:t;;反驳 + O
+3885|dividir; delimitar|abs.ac|划分区域|delimitar zonas|v:t;;划分 + O
+3886|expulsar|soc.mi|驱逐出境|expulsar del país|v:t;;驱逐 + persona
+3887|culpar|cmn.ha|别责怪他。|No le culpes.|v:t;;责怪 + persona
+3888|cotejar; comparar|abs.re|对照原文|cotejar con el original|v:t;;对照 + O
+3889|identificar; reconocer|est.pe|辨认笔迹|identificar la letra|v:t;出;辨认 + O
+3890|memorándum|tra.of|签订备忘录|firmar un memorándum
+3891|quejarse; culpar|emo.ne|别埋怨别人。|No culpes a los demás.|v:t;;埋怨 + persona
+3892|falta; descuido|soc.le|过失|negligencia
+3893|remover; batir|com.pl|搅拌均匀|remover bien|v:t;;搅拌 + O
+3894|prestar juramento|soc.go|宣誓就职|jurar el cargo|v:i;;宣誓
+3895|sábana|cas.ob|换床单|cambiar las sábanas
+3896|dominar (a fondo)|edu.ap|精通三门外语|dominar tres idiomas|v:t;;精通 + O
+3897|costa; litoral|nat.ge|海滨城市|ciudad costera
+3898|tipo de interés|eco.fi|降低利率|bajar los tipos de interés
+3899|corroer; corromper|nat.ma|腐蚀金属|corroer el metal|v:t;;腐蚀 + O
+3900|justo; razonable (precio)|din.pa|价钱公道|precio justo|p:gōngdao
+3901|defraudar (expectativas)|emo.ne|别辜负大家的期望。|No defraudes a todos.|v:t;;辜负 + 期望/好意
+3902|¡te lo mereces! (merecido)|cmn.ha|活该！|¡Te está bien empleado!
+3903|engancharse; volverse adicto|sal.de|玩游戏上瘾|engancharse a los videojuegos|v:is;;上瘾
+3904|ser digno de|gra.ad|不愧是专家|no en vano es un experto
+3905|monopolizar; monopolio|eco.me|垄断市场|monopolizar el mercado|v:t;;垄断 + O
+3906|jugar con; manipular|emo.ac|玩弄感情|jugar con los sentimientos|v:t;;玩弄 + O
+3907|extraer (minería)|nat.ec|开采石油|extraer petróleo|v:t;;开采 + O
+3908|opinión; punto de vista|abs.ge|独到的见解|opinión original
+3909|hidrógeno|nat.ma|氢气|hidrógeno
+3910|fermentar; gestarse|abs.ac|酝酿计划|gestar un plan|v:t;;酝酿 + O
+3911|denunciar; destapar|soc.le|揭发问题|destapar irregularidades|v:t;;揭发 + O
+3912|alineación; plantilla|cul.oc|强大的阵容|una alineación potente
+3913|minucioso; detallado|emo.ca|工作细致|trabajo minucioso
+3914|venderse bien|din.ti|畅销书|libro superventas
+3915|escoger; recoger|mov.ma|拣菜|escoger la verdura|v:t;起;拣 + O
+3916|afiliado; adscrito|edu.es|附属医院|hospital universitario
+3917|adecuado|adj.va|气候适宜|clima agradable
+3918|someterse; rendirse|soc.mi|绝不屈服|nunca rendirse|v:i;;向 + O + 屈服
+3919|defender (salvaguardar)|soc.mi|捍卫权利|defender los derechos|v:t;;捍卫 + O
+3920|hervir; bullir|tec.ci|水沸腾了。|El agua está hirviendo.|v:i;;沸腾
+3921|con sumo cuidado|exp.ch|他小心翼翼地打开盒子。|Abrió la caja con sumo cuidado.
+3922|asociarse|tra.ne|合伙做生意|asociarse para hacer negocios|v:i;;跟 + persona + 合伙
+3923|resonancia; empatía|emo.po|引起共鸣|despertar empatía
+3924|mendigo|soc.pr|乞丐|mendigo
+3925|declarar (oficialmente); solicitar|soc.go|申报个人所得税|declarar el IRPF|v:t;;申报 + O
+3926|hacerse pasar por|soc.le|冒充警察|hacerse pasar por policía|v:t;;冒充 + persona
+3927|por ejemplo; ejemplo|gra.cj|打个比方|pongamos un ejemplo
+3928|situación (evolución de un suceso)|soc.pr|事态严重|la situación es grave
+3929|naranja (fruta, color)|com.al|橙汁|zumo de naranja
+3930|ahorrar (juntar dinero)|din.pa|攒钱买车|ahorrar para comprarse un coche|v:t;;攒 + 钱
+3931|limitar; limitación|abs.re|局限性|limitaciones|v:t;;局限 + 于
+3932|porte; elegancia|emo.ca|很有风度|tiene mucha clase
+3933|debilitar|abs.ac|削弱力量|debilitar la fuerza|v:t;;削弱 + O
+3934|sólido; firme|adj.va|牢固的基础|base sólida
+3935|estar deseando (ojalá pudiera)|est.de|我恨不得马上回家。|Ojalá pudiera volver a casa ya.
+3936|afectuoso|emo.po|他们很亲热。|Se muestran muy cariñosos.
+3937|peso; importancia|abs.ge|说话很有分量|sus palabras tienen peso
+3938|cambiar (divisas)|din.pa|兑换外币|cambiar divisas|v:t;成;兑换 + O
+3939|dejar (pendiente); heredado|abs.re|历史遗留问题|problemas heredados
+3940|desenfrenadamente|gra.ad|大肆宣传|hacer propaganda a bombo y platillo
+3941|suspense|cul.ar|充满悬念|lleno de suspense
+3942|abuelo paterno (formal)|fam.mi|祖父|abuelo
+3943|silencioso; calma|adj.va|寂静的夜晚|noche silenciosa
+3944|temer|emo.ne|毫不畏惧|sin temor alguno|v:t;;畏惧 + O
+3945|comprimir|tec.in|压缩文件|comprimir un archivo|v:t;;压缩 + O
+3946|palacio|cul.hi|宫殿|palacio
+3947|reorganizar; poner orden|tra.ge|整顿秩序|poner orden|v:t;;整顿 + O
+3948|brecha; hueco|abs.ge|资金缺口|déficit de financiación
+3949|cansado; fatigado|sal.en|感到疲倦|sentirse fatigado
+3950|arqueología|cul.hi|考古发现|hallazgo arqueológico
+3951|calmado; tranquilizante|sal.ho|镇静剂|sedante
+3952|control remoto|tec.di|遥控器|mando a distancia
+3953|emitir (gases, residuos)|nat.ec|减少排放|reducir emisiones|v:t;;排放 + O
+3954|obstinado|emo.ca|顽固的老人|anciano obstinado
+3955|difundir (rumores)|cmn.ha|散布谣言|difundir rumores|v:t;;散布 + O
+3956|frotar (entre las manos)|mov.ma|搓手|frotarse las manos|v:t;;搓 + O
+3957|quedarse atónito|emo.ne|他愣住了。|Se quedó de piedra.|v:i;住;愣 + 住
+3958|grano; gránulo|nat.ma|颗粒|gránulo
+3959|concebir (idea, obra)|cul.ar|构思小说|idear una novela|v:t;;构思 + O
+3960|añadir; aportar|abs.ac|增添光彩|añadir brillo|v:t;;增添 + O
+3961|ambiguo; turbio (relación)|fam.pa|关系暧昧|relación ambigua
+3962|perecer; extinguirse|cul.hi|国家灭亡|caída de un Estado|v:i;;灭亡
+3963|impregnar; llenar (humo, olor)|nat.cl|烟雾弥漫|el humo lo llena todo|v:i;;弥漫
+3964|báscula; romana|cas.ob|用秤称一下|pesarlo en la báscula
+3965|justificarse|cmn.ha|他为自己辩解。|Se justificó.|v:i;;为 + persona + 辩解
+3966|subcampeón|cul.oc|获得亚军|quedar subcampeón
+3967|apremiante|adj.gr|时间紧迫|el tiempo apremia
+3968|aprendiz; discípulo|edu.ap|收徒弟|aceptar un aprendiz
+3969|especificación; norma|eco.me|产品规格|especificaciones del producto
+3970|hilo de pensamientos|est.me|思绪万千|mil pensamientos
+3971|proclamar; difundir|cmn.ha|宣扬传统文化|difundir la cultura tradicional|v:t;;宣扬 + O
+3972|implicar; arrastrar a|abs.re|牵扯到很多人|implicar a mucha gente|v:t;;牵扯 + O
+3973|ocasionar (resultado negativo)|abs.re|致使工厂停产|hacer que la fábrica pare|v:t;;致使 + oración
+3974|emboscada; tender una emboscada|soc.mi|中了埋伏|caer en una emboscada
+3975|liquidar (cuentas)|eco.fi|用人民币结算|liquidar en renminbi|v:t;;结算 + O
+3976|hacer un llamamiento|soc.go|响应号召|responder al llamamiento|v:t;;号召 + persona + V
+3977|formato|tec.in|文件格式|formato de archivo
+3978|intervalo; separar|abs.ge|间隔时间|intervalo de tiempo
+3979|elogiar públicamente|soc.go|表彰先进|premiar a los destacados|v:t;;表彰 + persona
+3980|satisfacer un capricho; ¡qué gozada!|emo.po|这场比赛看得真过瘾。|¡Qué gozada de partido!
+3981|geología|tec.ci|地质学|geología
+3982|diferir; diferencia|abs.re|相差不大|no hay mucha diferencia|v:i;;相差 + cantidad
+3983|magisterio; escuela de profesores|edu.es|师范大学|universidad de magisterio
+3984|depositar (esperanzas)|emo.po|寄托希望|depositar esperanzas|v:t;;寄托 + O
+3985|corresponder (devolver favor)|emo.ac|报答父母|corresponder a los padres|v:t;;报答 + persona
+3986|considerable|adj.gr|收入可观|ingresos considerables
+3987|especialidad (lo que mejor se hace)|emo.ca|拿手菜|plato estrella
+3988|amplio; abrir (horizontes)|adj.ta|开阔眼界|ampliar horizontes
+3989|pulso|cue.pa|脉搏|pulso
+3990|documentación; bibliografía|edu.in|参考文献|bibliografía
+3991|partir (con las manos)|mov.ma|掰玉米|desgranar maíz|v:t;开;掰 + O
+3992|húmedo|nat.cl|潮湿的天气|tiempo húmedo
+3993|luchar (cuerpo a cuerpo)|soc.mi|与歹徒搏斗|forcejear con un malhechor|v:i;;与 + O + 搏斗
+3994|pudrirse|nat.ma|水果腐烂了。|La fruta se ha podrido.|v:i;;腐烂
+3995|consultar (pedir consejo)|edu.ap|向老师请教|consultar al profesor|v:t;;向 + persona + 请教
+3996|cuidar; atender|fam.mi|照料病人|cuidar a un enfermo|v:t;;照料 + persona
+3997|salto (cualitativo); dar un salto|abs.ge|质的飞跃|salto cualitativo
+3998|frío; despiadado|emo.ca|冷酷无情|frío y despiadado
+3999|abrir (mercado); explorar|eco.me|开拓市场|abrir mercados|v:t;;开拓 + O
