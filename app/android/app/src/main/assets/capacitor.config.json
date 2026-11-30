@@ -1,0 +1,12 @@
+{
+	"appId": "es.hanziruta.app",
+	"appName": "汉字之路",
+	"webDir": "www",
+	"android": {
+		"allowMixedContent": false,
+		"captureInput": true
+	},
+	"server": {
+		"androidScheme": "https"
+	}
+}
