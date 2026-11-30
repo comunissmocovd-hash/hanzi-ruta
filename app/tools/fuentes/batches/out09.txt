@@ -1,0 +1,250 @@
+2250|resignación; no tener más remedio|emo.ne|他无奈地笑了笑。|Sonrió con resignación.
+2251|trigo|com.al|北方人种小麦。|En el norte cultivan trigo.
+2252|madera|nat.ma|这张桌子是木头做的。|Esta mesa es de madera.
+2253|especialmente; extraordinariamente|gra.ad|今天格外冷。|Hoy hace un frío especial.
+2254|elefante|nat.an|大象的鼻子很长。|El elefante tiene la trompa larga.
+2255|conferencia; charla|edu.es|我听了一个讲座。|Asistí a una conferencia.
+2256|discapacidad|sal.en|残疾人|personas con discapacidad
+2257|perderse (camino)|via.or|我迷路了。|Me he perdido.|v:is;;迷路 / 迷了路
+2258|apuesto|cue.as|他长得很英俊。|Es muy apuesto.
+2259|dar pena (dejar, gastar)|emo.ne|我舍不得离开这里。|Me da pena irme de aquí.|v:t;;舍不得 + V/O
+2260|agenda; programa|tra.of|日程安排|programación de la agenda
+2261|paisaje; vista|via.tu|这里的景色很美。|Las vistas aquí son preciosas.
+2262|picoteo; aperitivos|com.al|少吃零食。|Pica menos entre horas.
+2263|por consiguiente|gra.cj|他努力学习，因而进步很快。|Estudia mucho y por ello progresa rápido.
+2264|derretirse|nat.cl|雪融化了。|La nieve se ha derretido.|v:i;;O + 融化
+2265|ingenioso|adj.va|巧妙的办法|una solución ingeniosa
+2266|pagar (una suma)|din.pa|请到前台付款。|Pague en recepción.|v:is;;付款
+2267|ceja|cue.pa|她的眉毛很浓。|Tiene las cejas pobladas.
+2268|a gusto; con ganas|emo.po|玩得很痛快。|Nos lo pasamos en grande.
+2269|bellas artes|cul.ar|美术馆|museo de bellas artes
+2270|tareas del hogar|cas.ta|做家务|hacer las tareas de casa
+2271|marisco|com.al|我喜欢吃海鲜。|Me gusta el marisco.
+2272|describir (por escrito)|cul.ar|这篇小说描写了农村生活。|Esta novela describe la vida rural.|v:t;;描写 + O
+2273|cortina|cas.vi|拉上窗帘|correr las cortinas
+2274|artes marciales|cul.oc|练武术|practicar artes marciales
+2275|ceremonia de inauguración|cul.fe|奥运会开幕式|ceremonia inaugural de los JJ. OO.
+2276|paloma|nat.an|和平鸽|paloma de la paz
+2277|tío (hermano de la madre)|fam.mi|我舅舅是医生。|Mi tío materno es médico.
+2278|subjetivo|abs.re|这是你的主观看法。|Es tu opinión subjetiva.
+2279|acortar|abs.ac|缩短时间|acortar el tiempo|v:t;;缩短 + O
+2280|casero (arrendador)|cas.vi|房东人很好。|El casero es muy majo.
+2281|larga distancia|via.tr|长途汽车|autobús de larga distancia
+2282|vasto; amplio (masas)|adj.ta|广大人民|las amplias masas
+2283|tijeras|cas.ob|一把剪刀|unas tijeras
+2284|foto de grupo; hacerse una foto juntos|cul.ar|我们合个影吧。|Hagámonos una foto juntos.|v:is;;跟 + persona + 合影
+2285|comentar; chismorrear|cmn.ha|大家在议论这件事。|Todos están comentando el tema.|v:t;;议论 + O
+2286|preocuparse; desvelarse|emo.ne|你别为我操心。|No te preocupes por mí.|v:is;;为 + persona + 操心
+2287|hábil; experto|adj.va|他打字很熟练。|Escribe a máquina con soltura.
+2288|ser engañado|emo.ne|小心别上当。|Cuidado, que no te engañen.|v:is;;上当 / 上了他的当
+2289|caducar|com.al|牛奶过期了。|La leche ha caducado.|v:i;;过期
+2290|aprobar (examen)|edu.es|我考试及格了。|Aprobé el examen.|v:i;;及格
+2291|modesto|emo.ca|他很谦虚。|Es muy modesto.
+2292|cuidar los detalles; exigente|emo.ca|他穿衣服很讲究。|Es muy exigente con la ropa.
+2293|prueba; test|edu.es|明天有测验。|Mañana hay control.
+2294|tercero (tronco celeste); C|tie.nu|甲乙丙丁|A, B, C, D
+2295|factura|din.pa|请给我开发票。|Hágame una factura, por favor.
+2296|cajón|cas.vi|钥匙在抽屉里。|Las llaves están en el cajón.
+2297|narrar|cul.ar|叙述一件事|narrar un hecho|v:t;;叙述 + O
+2298|atardecer|tie.ti|傍晚我们去散步。|Al atardecer salimos a pasear.
+2299|decir tonterías|cmn.ha|你别胡说！|¡No digas disparates!
+2300|apresurado|adj.gr|他匆忙地走了。|Se fue a toda prisa.
+2301|no importa; no es grave|cmn.in|不要紧，慢慢来。|No pasa nada, con calma.
+2302|astuto|emo.ca|狐狸很狡猾。|El zorro es astuto.
+2303|peatón|via.tr|行人要走人行道。|Los peatones deben ir por la acera.
+2304|nivel inicial|edu.ap|初级汉语|chino elemental
+2305|tentempié; comida callejera|com.pl|北京小吃|comida callejera de Pekín
+2306|sobre (correo)|cmn.ha|把信放进信封。|Mete la carta en el sobre.
+2307|liso; resbaladizo|adj.ta|地面很光滑。|El suelo está resbaladizo.
+2308|temblar|cue.ge|冷得发抖|temblar de frío|v:i;;发抖
+2309|polvo|cas.ta|桌子上有灰尘。|Hay polvo en la mesa.
+2310|anhelar; esperar con ansia|emo.po|我盼望着放假。|Estoy deseando las vacaciones.|v:t;;盼望 + O
+2311|turnarse|cmn.in|我们轮流做饭。|Nos turnamos para cocinar.|v:i;;轮流 + V
+2312|hardware|tec.di|电脑硬件|hardware del ordenador
+2313|corregir|edu.ap|改正错误|corregir los errores|v:t;;改正 + 错误
+2314|robusto; resistente|adj.va|这张桌子很结实。|Esta mesa es muy resistente.|p:jiēshi
+2315|por suerte|gra.ad|幸亏你提醒我。|Menos mal que me lo recordaste.
+2316|postal|cmn.ha|寄明信片|enviar una postal
+2317|cuidar; proteger|emo.ac|爱护公物|cuidar los bienes públicos|v:t;;爱护 + O
+2318|pepino|com.al|拍黄瓜|ensalada de pepino machacado
+2319|tía (hermana del padre)|fam.mi|我姑姑住在上海。|Mi tía vive en Shanghái.
+2320|pesimista|emo.ca|别那么悲观。|No seas tan pesimista.
+2321|antepasados|fam.mi|祖先|antepasados
+2322|jabón|cas.ob|用肥皂洗手|lavarse las manos con jabón
+2323|sentirse agraviado|emo.ne|她觉得很委屈。|Se siente tratada injustamente.
+2324|redacción|edu.es|写一篇作文|escribir una redacción
+2325|habilidad|abs.ge|他本领很大。|Es muy hábil.
+2326|aplicado; diligente|emo.ca|他学习很勤奋。|Es muy aplicado en los estudios.
+2327|esperanza de vida; vida útil|sal.de|平均寿命|esperanza de vida media
+2328|volumen|tie.nu|体积很大|de gran volumen
+2329|dibujos animados|cul.ar|孩子们爱看动画片。|A los niños les encantan los dibujos.
+2330|atento; esmerado|emo.ca|服务很周到。|El servicio es muy atento.
+2331|patio de recreo; campo de deportes|edu.es|学生们在操场上跑步。|Los alumnos corren en el patio.
+2332|feo|cue.as|这件衣服很难看。|Esta ropa es fea.
+2333|lata; conserva|com.al|鱼罐头|lata de pescado
+2334|afilado; agudo; incisivo|adj.va|尖锐的问题|una cuestión espinosa
+2335|zapatos de piel|cue.ro|一双皮鞋|unos zapatos de piel
+2336|salsa de soja|com.al|加点儿酱油|añade un poco de soja
+2337|arduo|adj.va|艰巨的任务|una tarea ardua
+2338|tierra firme|nat.ge|陆地和海洋|tierra y mar
+2339|patinar sobre hielo|cul.oc|冬天去滑冰|patinar en invierno|v:is;;滑冰
+2340|avergonzado|emo.ne|我感到很惭愧。|Me siento avergonzado.
+2341|relacionarse socialmente|cmn.in|他很善于交际。|Se le da bien relacionarse.
+2342|subtítulos|cul.ar|中文字幕|subtítulos en chino
+2343|vibrar|tec.ci|手机在振动。|El móvil está vibrando.
+2344|impresiones|cmn.ha|说说你的感想。|Cuéntanos tus impresiones.
+2345|oficina de correos|ciu.ed|邮局几点开门？|¿A qué hora abre correos?
+2346|licencia; permiso|soc.le|驾驶执照|permiso de conducir
+2347|promover; abogar por|soc.go|提倡节约|promover el ahorro|v:t;;提倡 + O
+2348|resumir|cmn.ha|概括文章大意|resumir la idea principal del texto|v:t;;概括 + O
+2349|franco; sincero|emo.ca|他说话很坦率。|Habla con franqueza.
+2350|uniforme; homogéneo|adj.va|分布均匀|distribución uniforme
+2351|cerilla|cas.ob|一盒火柴|una caja de cerillas
+2352|recibo|din.pa|请保留收据。|Conserve el recibo.
+2353|sincero|emo.ca|他的态度很诚恳。|Su actitud es sincera.
+2354|gracias a|gra.pr|多亏你帮忙。|Menos mal que me ayudaste.
+2355|abuela (materna)|fam.mi|姥姥住在乡下。|Mi abuela materna vive en el campo.
+2356|mandarina|com.al|桔子很甜。|Las mandarinas están dulces.
+2357|seda|cul.hi|丝绸之路|la Ruta de la Seda
+2358|transmitir (un mensaje)|cmn.ha|请转告他我来过。|Dile que he venido.|v:t;;转告 + persona + mensaje
+2359|travieso|emo.ca|这个孩子很调皮。|Este niño es muy travieso.
+2360|micrófono|tec.di|对着麦克风说话|hablar al micrófono
+2361|era común (d. C.)|tie.ti|公元前221年|el año 221 a. C.
+2362|dejar de fumar|sal.de|他戒烟了。|Ha dejado de fumar.|v:is;;戒烟
+2363|gimnasio|sal.de|我每周去健身房。|Voy al gimnasio cada semana.
+2364|recorrer (turismo)|via.tu|游览长城|visitar la Gran Muralla|v:t;;游览 + lugar
+2365|abstracto|abs.re|这个概念很抽象。|Este concepto es abstracto.
+2366|de larga historia|cul.hi|历史悠久|de larga historia
+2367|uno tras otro; sucesivamente|gra.ad|客人陆续到了。|Los invitados fueron llegando.
+2368|hoja de examen|edu.es|交试卷|entregar el examen
+2369|presentarse a un empleo|tra.of|我去应聘了。|Me presenté a la oferta de empleo.|v:i;;应聘 + puesto
+2370|reprochar|cmn.ha|别责备自己。|No te culpes.|v:t;;责备 + persona
+2371|esforzado; aplicado|emo.ca|刻苦学习|estudiar con tesón
+2372|monótono|adj.va|生活很单调。|La vida es monótona.
+2373|Nochevieja (china)|cul.fe|除夕吃年夜饭。|En Nochevieja se cena en familia.
+2374|tubo|cas.ob|水管子|tubería
+2375|agua mineral|com.re|一瓶矿泉水|una botella de agua mineral
+2376|tacaño|emo.ca|他很小气。|Es muy tacaño.
+2377|una y otra vez|gra.ad|他再三道歉。|Se disculpó una y otra vez.
+2378|impaciente|emo.ne|他有点儿不耐烦了。|Se está impacientando.
+2379|suelto (dinero); calderilla|din.pa|你有零钱吗？|¿Tienes suelto?
+2380|cinta (casete)|tec.di|录音磁带|cinta de audio
+2381|cuadrado (m²)|tie.nu|五十平方米|cincuenta metros cuadrados
+2382|gritar; vociferar|cmn.ha|别嚷了！|¡No grites!|v:t;;嚷 + O
+2383|fruto|nat.an|劳动的果实|el fruto del trabajo
+2384|calendario|tie.ti|墙上挂着日历。|En la pared cuelga un calendario.
+2385|ida y vuelta|via.tu|往返机票|billete de ida y vuelta
+2386|catástrofe|nat.ec|自然灾害|catástrofes naturales
+2387|encontrarse con|cmn.in|我在路上碰见了他。|Me lo encontré por la calle.|v:t;;碰见 + persona
+2388|medicina interna|sal.ho|内科医生|médico internista
+2389|menospreciar|emo.ac|不要轻视别人。|No menosprecies a los demás.|v:t;;轻视 + O
+2390|voleibol|cul.oc|打排球|jugar al voleibol
+2391|estilo; modelo|cue.ro|样式新颖|diseño novedoso
+2392|querer con ternura|fam.mi|奶奶很疼爱我。|La abuela me adora.|v:t;;疼爱 + persona
+2393|salir perdiendo|emo.ne|老实人常吃亏。|La gente honrada suele salir perdiendo.|v:is;;吃亏 / 吃了大亏
+2394|esbelta|cue.as|她身材很苗条。|Es muy esbelta.
+2395|serie de televisión|cul.ar|看电视连续剧|ver una serie
+2396|saber; conocimiento|edu.in|他很有学问。|Es muy erudito.
+2397|CD; disco óptico|tec.di|一张光盘|un CD
+2398|en lugar de (与其…不如)|gra.cj|与其等待，不如行动。|Mejor actuar que esperar.
+2399|templo|cul.hi|山上有一座寺庙。|En la montaña hay un templo.
+2400|sólido|nat.ma|冰是固体。|El hielo es un sólido.
+2401|de color vivo|adj.ta|颜色很鲜艳|de colores vivos
+2402|despreciar|emo.ac|别看不起人。|No desprecies a la gente.|v:t;;看不起 + persona
+2403|bambú|nat.an|熊猫吃竹子。|Los pandas comen bambú.
+2404|como de costumbre|gra.ad|商店照常营业。|La tienda abre como de costumbre.
+2405|ajedrez chino|cul.oc|下象棋|jugar al ajedrez chino
+2406|nervioso; aturdido|emo.ne|别慌张。|No te pongas nervioso.
+2407|nacionalidad|soc.le|你是什么国籍？|¿Qué nacionalidad tienes?
+2408|respetar y querer|emo.po|敬爱的老师|querido y respetado profesor
+2409|ocio; libre (desocupado)|tie.ti|空闲时间|tiempo libre
+2410|cuchara|cas.ob|用勺子喝汤|tomar la sopa con cuchara
+2411|capaz; competente|emo.ca|她很能干。|Es muy capaz.
+2412|trabajador; laborioso|emo.ca|勤劳的人民|un pueblo trabajador
+2413|mediados de mes|tie.ti|五月中旬|a mediados de mayo
+2414|costumbre (social)|cul.fe|各地风俗不同。|Cada lugar tiene sus costumbres.
+2415|freír (en aceite abundante)|com.pl|油炸食品|fritos
+2416|tutor de clase|edu.es|我们的班主任很严格。|Nuestro tutor es muy estricto.
+2417|campo (campos abiertos)|nat.ge|田野里开满了花。|Los campos están llenos de flores.
+2418|material didáctico|edu.es|这本教材很好。|Este libro de texto es bueno.
+2419|esconderse|mov.de|他躲藏在门后。|Se escondió detrás de la puerta.|v:i;起来;躲藏 + 在 + lugar
+2420|baozi (bollo relleno al vapor)|com.pl|早上吃包子|desayunar baozi
+2421|mantou (bollo al vapor)|com.pl|北方人爱吃馒头。|En el norte les encantan los mantou.
+2422|estantería|cas.vi|书架上有很多书。|En la estantería hay muchos libros.
+2423|carbón|nat.ec|煤炭资源|recursos de carbón
+2424|cargador|tec.di|手机充电器|cargador del móvil
+2425|preocuparse; agobiarse|emo.ne|别为钱发愁。|No te agobies por el dinero.|v:i;;为 + O + 发愁
+2426|sencillo; sobrio|cue.ro|她穿得很朴素。|Viste con sencillez.
+2427|secundario|adj.va|这是次要问题。|Es una cuestión secundaria.
+2428|parcial; unilateral|abs.re|看问题不要片面。|No veas las cosas de forma parcial.
+2429|grado universitario|edu.es|本科生|estudiante de grado
+2430|petardos|cul.fe|春节放鞭炮|tirar petardos en Año Nuevo
+2431|ligero (comida, poco grasa)|com.sa|我想吃点儿清淡的。|Quiero comer algo ligero.
+2432|no necesariamente|gra.ad|他不见得同意。|No es seguro que esté de acuerdo.
+2433|piedad filial|fam.mi|他很孝顺父母。|Es muy buen hijo con sus padres.
+2434|goma de borrar|edu.es|借我一块橡皮。|Préstame una goma.
+2435|encomendar; recomendar (instrucciones)|cmn.ha|妈妈嘱咐我早点儿回家。|Mamá me pidió que volviera pronto.|v:t;;嘱咐 + persona + V
+2436|barba|cue.pa|他留着胡须。|Lleva barba.
+2437|Año Nuevo (1 de enero)|cul.fe|元旦快乐！|¡Feliz Año Nuevo!
+2438|tipo de cambio|eco.fi|今天的汇率是多少？|¿A cuánto está el cambio hoy?
+2439|ratón (ordenador)|tec.di|无线鼠标|ratón inalámbrico
+2440|apresuradamente|gra.ad|他急忙跑了出去。|Salió corriendo apresuradamente.
+2441|pagar la cuenta|din.pa|服务员，结账！|¡Camarero, la cuenta!|v:is;;结账
+2442|pegamento|edu.es|一瓶胶水|un bote de pegamento
+2443|estornudar|sal.en|他打了个喷嚏。|Estornudó.|v:is;;打 + 个 + 喷嚏
+2444|Fiesta Nacional (1 de octubre)|cul.fe|国庆节放假七天。|En la Fiesta Nacional hay siete días libres.
+2445|omitir|cmn.ha|这里省略了一个字。|Aquí se ha omitido un carácter.|v:t;;省略 + O|p:shěnglüè
+2446|pinza; clip|cas.ob|用夹子夹住|sujetar con una pinza
+2447|cuidar; no desperdiciar|emo.ac|爱惜粮食|no desperdiciar la comida|v:t;;爱惜 + O
+2448|época moderna (1840-1919)|cul.hi|中国近代史|historia moderna de China
+2449|hutong (callejón)|ciu.ed|北京的胡同很有名。|Los hutong de Pekín son famosos.
+2450|desanimarse|emo.ne|别灰心！|¡No te desanimes!
+2451|girar (en una esquina)|via.or|在前面拐弯。|Gira más adelante.|v:is;;向 + 左/右 + 拐弯
+2452|retroceder (empeorar)|edu.ap|他的成绩退步了。|Sus notas han empeorado.
+2453|peine|cas.ob|一把梳子|un peine
+2454|majestuoso|adj.va|雄伟的长城|la majestuosa Gran Muralla
+2455|remar|cul.oc|在湖上划船|remar en el lago|v:is;;划船
+2456|resfriarse (coger frío)|sal.en|小心着凉。|Cuidado, no te resfríes.|v:i;;着凉
+2457|cúbico|tie.nu|一立方米|un metro cúbico
+2458|tarjeta de embarque|via.tr|请出示登机牌。|Muestre su tarjeta de embarque.
+2459|cobarde|emo.ca|你真是个胆小鬼。|Eres un cobarde.
+2460|descendiente de chinos|soc.pr|华裔美国人|estadounidense de origen chino
+2461|tono (fonético)|edu.ap|汉语有四个声调。|El chino tiene cuatro tonos.
+2462|estanque; piscina|nat.ge|池子里有鱼。|Hay peces en el estanque.
+2463|centímetro|tie.nu|十厘米|diez centímetros
+2464|papelería; material de escritorio|edu.es|文具店|papelería
+2465|artículos de uso diario|din.ti|日用品|artículos de uso diario
+2466|abanico|cas.ob|一把扇子|un abanico
+2467|chengyu (expresión de cuatro caracteres)|exp.ch|学成语很有意思。|Aprender chengyu es muy interesante.
+2468|inevitablemente|gra.ad|第一次出国，不免有些紧张。|La primera vez en el extranjero, uno se pone algo nervioso.
+2469|humilde (abierto a aprender)|emo.ca|虚心学习|aprender con humildad
+2470|adivinanza|cul.oc|猜谜语|resolver adivinanzas
+2471|tenedor|cas.ob|刀子和叉子|cuchillo y tenedor
+2472|pegar (copiar y pegar)|tec.in|复制粘贴|copiar y pegar|v:t;;粘贴 + O
+2473|pato asado|com.pl|北京烤鸭|pato laqueado de Pekín
+2474|declinar (con cortesía)|cmn.in|他推辞了我的礼物。|Rechazó amablemente mi regalo.|v:t;;推辞 + O
+2475|esquema|edu.ap|写提纲|hacer un esquema
+2476|pedir cita (hospital); correo certificado|sal.ho|先去挂号。|Primero pide número.|v:is;;挂号 / 挂个号
+2477|lugar de interés|via.tu|名胜古迹|lugares históricos de interés
+2478|comentarista|cul.ar|足球解说员|comentarista de fútbol
+2479|domingo|tie.ti|礼拜天休息|descansar el domingo
+2480|taichí|sal.de|爷爷每天打太极拳。|El abuelo practica taichí cada día.
+2481|dinastía|cul.hi|唐朝是一个伟大的朝代。|La Tang fue una gran dinastía.
+2482|regla (instrumento)|edu.es|一把尺子|una regla
+2483|signo de puntuación|edu.ap|标点符号|signos de puntuación
+2484|perdone (por favor)|cmn.in|劳驾，让一下。|Perdone, ¿me deja pasar?
+2485|comunicando (teléfono)|tec.in|电话占线。|Está comunicando.|v:is;;占线
+2486|trabajar (tarea física, coloquial)|tra.of|他在地里干活儿。|Está trabajando en el campo.|v:is;;干活儿 / 干了一天活儿
+2487|enseguida; apresuradamente|gra.ad|他连忙道歉。|Se disculpó enseguida.
+2488|SMS; mensaje de texto|tec.in|给我发短信。|Mándame un mensaje.
+2489|esforzarse (con fuerza física)|mov.ma|使劲儿推|empujar con fuerza|v:is;;使劲儿 + V
+2490|ponerse la corbata|cue.ro|他系领带去上班。|Va al trabajo con corbata.|p:jìlǐngdài
+2491|¡oh! (comprensión)|gra.pa|哦，我明白了。|Ah, ya entiendo.
+2492|partícula (了 + 啊)|gra.pa|我回来啦！|¡Ya estoy aquí!
+2493|grupo; formar|tie.cl|我们分成三个组。|Nos dividimos en tres grupos.
+2494|partícula de obviedad|gra.pa|这是我的嘛。|Pero si es mío.
+2495|escena; in situ|soc.le|警察到了现场。|La policía llegó al lugar de los hechos.
+2496|poseer|est.ca|他拥有一家公司。|Posee una empresa.|v:t;;拥有 + O
+2497|¡guau! (partícula)|gra.pa|哇，好漂亮！|¡Guau, qué bonito!
+2498|número; (shǔ) contar|tie.nu|数一数有几个人。|Cuenta cuántas personas hay.|v:t;清,出;数 + O (shǔ)
+2499|transacción; operación|eco.fi|股票交易|operaciones bursátiles
