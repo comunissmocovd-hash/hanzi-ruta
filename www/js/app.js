@@ -975,7 +975,11 @@ function vAyuda() {
 /* =========================================================================
    ARRANQUE Y EVENTOS GLOBALES
    ========================================================================= */
-function setTheme(t) { document.documentElement.dataset.theme = t; S.settings.theme = t; save(); $('#themeBtn').textContent = t === 'dark' ? '☀' : '☾'; }
+function setTheme(t) {
+  document.documentElement.dataset.theme = t; S.settings.theme = t; save(); $('#themeBtn').textContent = t === 'dark' ? '☀' : '☾';
+  // En Android (APK) colorea la franja de la barra de estado / cámara igual que la cabecera.
+  if (window.AndroidUI && window.AndroidUI.setBarColor) { try { window.AndroidUI.setBarColor(t === 'dark' ? '#221f19' : '#fffdf8', t === 'dark'); } catch (e) { /* */ } }
+}
 setTheme(S.settings.theme || (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
 $('#themeBtn').onclick = () => setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
 $('#brand').onclick = () => go('#/inicio');
