@@ -16,7 +16,7 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
-      - uses: android-actions/setup-android@v3
+      # El runner ubuntu-latest ya incluye el Android SDK (ANDROID_HOME); no hace falta instalarlo.
       - name: Instalar dependencias
         run: npm install
       - name: Copiar la web a Android
