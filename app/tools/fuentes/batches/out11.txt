@@ -1,0 +1,250 @@
+2750|eliminar; disipar|abs.ac|消除误会|deshacer un malentendido|v:t;;消除 + 误会/影响
+2751|a voluntad; libremente|gra.ad|请随意。|Como quieras.
+2752|ladrón; (adv. coloquial) muy|soc.le|抓贼！|¡Al ladrón!
+2753|¡déjalo!; olvídalo|cmn.in|算了，别说了。|Déjalo, no digas más.
+2754|planificar; organizar|tra.ge|策划活动|planificar un evento|v:t;;策划 + O
+2755|presupuesto|eco.fi|超出预算|superar el presupuesto
+2756|administración|soc.go|行政部门|departamento administrativo
+2757|justicia (poder judicial)|soc.le|司法独立|independencia judicial
+2758|impulso; impulsivo|emo.ne|别太冲动。|No seas tan impulsivo.
+2759|prueba (dura); poner a prueba|abs.ge|这是对我们的考验。|Es una prueba para nosotros.
+2760|técnica; destreza|abs.ge|学习技巧|técnicas de estudio
+2761|justo; imparcial|soc.le|公正的判决|sentencia justa
+2762|armonioso|soc.pr|和谐社会|sociedad armoniosa
+2763|presentar (aspecto); aparecer|abs.re|呈现出新面貌|presentar un nuevo aspecto|v:t;出;呈现 + O
+2764|incomparable; sumamente|gra.ad|无比幸福|felicísimo
+2765|fe; creencia|cul.hi|宗教信仰|fe religiosa
+2766|pensamiento; modo de pensar|est.me|思维方式|forma de pensar
+2767|planificación; planificar|tra.ge|城市规划|urbanismo|v:t;;规划 + O
+2768|más de; no solo|tie.nu|不止一次|más de una vez
+2769|conmocionar; atónito|emo.ne|这个消息让人震惊。|La noticia ha causado conmoción.
+2770|mezclar|nat.ma|把两种颜色混合|mezclar dos colores|v:t;;混合 + O
+2771|reproducir; emitir|cul.ar|播放音乐|poner música|v:t;;播放 + O
+2772|hoyo; timar|nat.ge|路上有个坑。|Hay un bache en la calle.
+2773|misil|soc.mi|发射导弹|lanzar un misil
+2774|líder|soc.go|领袖|líder
+2775|actuar en nombre de; agente|tra.ne|代理商|distribuidor|v:t;;代理 + O
+2776|excesivo|adj.gr|过度疲劳|fatiga excesiva
+2777|órgano gubernamental; mecanismo|soc.go|政府机关|organismo oficial
+2778|obviamente (pero…)|gra.ad|他明明知道，却说不知道。|Lo sabe perfectamente, pero dice que no.
+2779|también (literario)|gra.ad|亦是如此|también es así
+2780|masas; público|soc.pr|人民群众|las masas populares
+2781|masaje|sal.ho|按摩一下|dar un masaje
+2782|secuestrar|soc.le|他被绑架了。|Le secuestraron.|v:t;;绑架 + persona
+2783|tendencia; inclinarse por|abs.re|我倾向于第二个方案。|Me inclino por la segunda propuesta.
+2784|tentar; tentación|emo.ne|抵抗诱惑|resistir la tentación
+2785|industria; sector|eco.me|文化产业|industria cultural
+2786|residir|cas.vi|他居住在城市。|Reside en la ciudad.|v:i;;居住在 + lugar
+2787|situación; circunstancias|abs.ge|具体情形|circunstancias concretas
+2788|como mínimo|gra.ad|起码要三天。|Hacen falta al menos tres días.
+2789|fusionar|eco.me|两家公司合并了。|Las dos empresas se fusionaron.|v:t;;合并 + O
+2790|encabezar; guiar|tra.ge|他带领大家完成了任务。|Lideró al grupo hasta cumplir la tarea.|v:t;;带领 + persona + V
+2791|envidiar (celos)|emo.ne|她嫉妒别人的成功。|Envidia el éxito ajeno.|v:t;;嫉妒 + persona
+2792|explorar|tec.ci|探索宇宙|explorar el universo|v:t;;探索 + O
+2793|finanzas públicas|eco.fi|财政部|Ministerio de Hacienda
+2794|enfrentarse; confrontación|soc.mi|两国对抗|confrontación entre dos países|v:t;;对抗 + O
+2795|indicio|abs.ge|有下雨的迹象。|Hay indicios de lluvia.
+2796|apoyar (con recursos)|soc.pr|支援灾区|apoyar a la zona afectada|v:t;;支援 + O
+2797|muñeco; bebé|cas.ob|布娃娃|muñeca de trapo
+2798|en el pasado|tie.ti|比以往更好|mejor que antes
+2799|firmar (formal)|soc.go|签署协议|firmar un acuerdo|v:t;;签署 + documento
+2800|perro (literario)|nat.an|警犬|perro policía
+2801|engañar; estafar|soc.le|欺骗顾客|engañar a los clientes|v:t;;欺骗 + persona
+2802|finanzas (sector)|eco.fi|金融中心|centro financiero
+2803|bala|soc.mi|一颗子弹|una bala
+2804|huella; rastro|abs.ge|留下痕迹|dejar huella
+2805|demasiado (formal)|gra.ad|过于紧张|demasiado nervioso
+2806|teñir; contagiarse|mov.ma|她染了头发。|Se ha teñido el pelo.|v:t;上,红;染 + O
+2807|nítido|adj.va|图像很清晰。|La imagen es nítida.
+2808|muelle; puerto|via.tr|码头|muelle
+2809|cómo; qué (dialectal)|gra.pa|你咋了？|¿Qué te pasa?
+2810|derrumbarse; colapsar|emo.ne|我快崩溃了。|Estoy a punto de derrumbarme.|v:i;;崩溃
+2811|ciclo; circular|nat.ec|循环利用|reciclaje
+2812|informar (a superiores)|tra.of|向领导汇报|informar al jefe|v:t;;向 + persona + 汇报
+2813|evaluar; peritaje|soc.le|鉴定真假|determinar si es auténtico|v:t;;鉴定 + O
+2814|superar; trascender|abs.ac|超越自己|superarse a uno mismo|v:t;;超越 + O
+2815|membrana; película|tec.ci|手机贴膜|protector de pantalla
+2816|extender (alfombra, cama)|cas.ta|铺床|hacer la cama|v:t;上,好;铺 + O|p:pū
+2817|rasgo distintivo; característico|abs.ge|地方特色|especialidad local
+2818|usuario|tec.in|用户数量|número de usuarios
+2819|justicia (moral)|soc.le|正义|justicia
+2820|atravesar; cruzar|mov.de|穿越沙漠|cruzar el desierto|v:t;;穿越 + lugar
+2821|abandonar|emo.ac|抛弃宠物|abandonar a una mascota|v:t;;抛弃 + O
+2822|cruzar (de un paso); abarcar|mov.de|跨过小河|cruzar el arroyo|v:t;过;跨 + O
+2823|táctica|soc.mi|战术|táctica
+2824|clínico|sal.ho|临床试验|ensayo clínico
+2825|deseo (ansia)|emo.ne|购买欲望|ganas de comprar
+2826|postura; posición|abs.ge|我们的立场很明确。|Nuestra postura está clara.
+2827|considerar; determinar|abs.re|法院认定他有罪。|El tribunal lo declaró culpable.|v:t;;认定 + oración
+2828|caer; bajar (precios)|eco.fi|股价下跌。|Cae la bolsa.|v:i;倒;跌 + 倒
+2829|suficiente para|gra.ad|这足以说明问题。|Esto basta para demostrarlo.
+2830|escena; espectáculo|cul.ar|感人的场面|una escena conmovedora
+2831|mirada|cue.ge|所有人的目光|la mirada de todos
+2832|soltar; dejar hacer|emo.ac|放手去做吧。|Lánzate y hazlo.|v:is;;放手
+2833|separarse; desligarse|abs.ac|脱离危险|salir de peligro|v:t;;脱离 + O
+2834|anular; levantar (prohibición)|soc.le|解除合同|rescindir el contrato|v:t;;解除 + O
+2835|castigar; castigo|soc.le|受到惩罚|recibir castigo|v:t;;惩罚 + persona
+2836|asuntos|tra.ge|日常事务|asuntos cotidianos
+2837|importar; preocuparse|emo.ac|我不在意。|No me importa.|v:t;;在意 + O
+2838|habilidad técnica|tra.of|职业技能|competencias profesionales
+2839|resistir|soc.mi|抵抗敌人|resistir al enemigo|v:t;;抵抗 + O
+2840|motivo|abs.re|犯罪动机|móvil del crimen
+2841|trama|cul.ar|故事情节|argumento de la historia
+2842|prever; expectativa|abs.re|达到预期效果|lograr el efecto esperado
+2843|vulnerar; violar|soc.le|侵犯隐私|vulnerar la privacidad|v:t;;侵犯 + 权利
+2844|placer; gusto|emo.po|读书的乐趣|el placer de leer
+2845|cocer a fuego lento; aguantar; trasnochar|com.pl|熬粥|cocer gachas|v:t;过;熬 + 夜/粥
+2846|genio|emo.ca|他是个天才。|Es un genio.
+2847|siempre (hasta ahora)|gra.ad|他一向很准时。|Siempre ha sido puntual.
+2848|desesperarse; desesperación|emo.ne|别绝望。|No te desesperes.
+2849|encantador; fascinante|adj.va|迷人的风景|paisaje encantador
+2850|puesto; cargo|tra.of|管理职位|puesto directivo
+2851|maquillarse|cue.as|她每天化妆。|Se maquilla cada día.|v:is;;化妆 / 化了妆
+2852|ritmo|cul.ar|生活节奏很快。|El ritmo de vida es rápido.
+2853|árbitro; arbitrar|cul.oc|裁判|árbitro
+2854|rincón|ciu.es|房间的角落|el rincón de la habitación
+2855|guion (obra)|cul.ar|写剧本|escribir un guion
+2856|versión|tec.in|最新版本|la última versión
+2857|interferir; interferencia|abs.ac|干扰别人|molestar a los demás|v:t;;干扰 + O
+2858|contactar; enlace|cmn.in|保持联络|mantener el contacto
+2859|vía; cauce|abs.ge|通过各种途径|por diversas vías
+2860|sistema (conjunto)|abs.ge|教育体系|sistema educativo
+2861|sufrir (padecer)|abs.ac|遭受损失|sufrir pérdidas|v:t;;遭受 + O negativo
+2862|vía; órbita|tec.ci|进入轨道|entrar en órbita
+2863|soportar; aguantar|emo.ac|我无法忍受。|No lo soporto.|v:t;;忍受 + O
+2864|novia (en la boda)|fam.pa|新娘真漂亮。|La novia está preciosa.
+2865|frágil|emo.ca|她的心很脆弱。|Tiene un corazón frágil.
+2866|motor; buscador (搜索引擎)|tec.di|搜索引擎|motor de búsqueda
+2867|reparar; mantenimiento|tec.di|维修汽车|reparar coches|v:t;;维修 + O
+2868|cómic; caricatura|cul.ar|日本漫画|manga japonés
+2869|nido; madriguera|nat.an|鸟窝|nido de pájaro
+2870|heredar|fam.mi|继承遗产|heredar una fortuna|v:t;;继承 + O
+2871|según; fundamento|gra.pr|依据法律|según la ley
+2872|compensar; subsanar|abs.ac|弥补损失|compensar las pérdidas|v:t;;弥补 + O
+2873|abalanzarse|mov.de|小狗扑到我身上。|El perrito se me tiró encima.|v:i;向,过来;扑 + 向 + O
+2874|innato; de nacimiento|adj.va|天生的才能|talento innato
+2875|llegar (formal)|via.tu|抵达北京|llegar a Pekín|v:t;;抵达 + lugar
+2876|desembarcar; iniciar sesión (登录)|soc.mi|台风登陆|el tifón toca tierra|v:i;;登陆
+2877|inspiración|cul.ar|创作灵感|inspiración creativa
+2878|pasar por alto|emo.ac|别忽略细节。|No pases por alto los detalles.|v:t;;忽略 + O|p:hūlüè
+2879|fallo; error (de ejecución)|abs.ge|工作失误|error laboral
+2880|sostener; apoyar|abs.ac|支撑家庭|sostener a la familia|v:t;住;支撑 + O
+2881|como siempre; todavía|gra.ad|风景依旧|el paisaje sigue igual
+2882|embalaje; envolver|eco.me|包装很漂亮。|El envoltorio es bonito.
+2883|borde; margen|ciu.es|在崩溃的边缘|al borde del colapso
+2884|elemento|tec.ci|化学元素|elemento químico
+2885|obligar|soc.le|别强迫他。|No le obligues.|v:t;;强迫 + persona + V
+2886|chalé; villa|cas.vi|一栋别墅|un chalé
+2887|clímax; punto álgido|cul.ar|故事的高潮|el clímax de la historia
+2888|diamante|nat.ma|钻石戒指|anillo de diamantes
+2889|almacén|eco.me|仓库|almacén
+2890|repasar (el pasado)|est.me|回顾过去|repasar el pasado|v:t;;回顾 + O
+2891|puesto de trabajo|tra.of|工作岗位|puesto de trabajo
+2892|premisa; condición previa|abs.re|在安全的前提下|siempre que sea seguro
+2893|limpio; limpieza|cas.ta|保持清洁|mantener limpio
+2894|lugar (recinto)|ciu.ed|公共场所|lugares públicos
+2895|foco; centro de atención|abs.ge|焦点问题|cuestión candente
+2896|bienestar; prestaciones|tra.of|员工福利|prestaciones de los empleados
+2897|inconcebible|exp.ch|这简直不可思议。|Esto es inconcebible.
+2898|avería|tec.di|机器出故障了。|La máquina se ha averiado.
+2899|preferir (antes)|gra.cj|我宁愿一个人去。|Prefiero ir solo.
+2900|técnica; método|cul.ar|艺术手法|técnica artística
+2901|criticar; reprochar|cmn.ha|受到指责|recibir críticas|v:t;;指责 + persona
+2902|coste|eco.me|降低成本|reducir costes
+2903|a la desesperada; con todas sus fuerzas|gra.ad|他拼命工作。|Trabaja como un loco.
+2904|inmunidad|sal.ho|免疫力|sistema inmune
+2905|cortar (segar)|mov.ma|割草|segar la hierba|v:t;破,下;割 + O
+2906|inicial; preliminar|adj.va|初步结果|resultados preliminares
+2907|residuo; escoria|nat.ma|面包渣|migas de pan
+2908|suponer; hipótesis|est.me|假设你是我|supón que eres yo|v:t;;假设 + oración
+2909|disponer; decorar; asignar (tareas)|cas.vi|布置房间|decorar la habitación|v:t;好;布置 + O
+2910|intimidar; acosar|soc.pr|别欺负小孩子。|No te metas con los niños.|v:t;;欺负 + persona
+2911|colorido; matiz|adj.ta|色彩鲜艳|colores vivos
+2912|prioridad; dar prioridad|abs.re|老人优先|prioridad para los mayores
+2913|colgar (suspender)|mov.ma|吊灯|lámpara colgante|v:t;起来;吊 + O
+2914|rango; nivel|tra.ge|级别很高|de alto rango
+2915|llevar consigo|via.tu|随身携带|llevar encima|v:t;;携带 + O
+2916|innovar; innovación|tec.ci|科技创新|innovación tecnológica
+2917|designar; especificar|tra.ge|指定地点|lugar designado|v:t;;指定 + O
+2918|cáncer|sal.en|得了癌症|tener cáncer
+2919|parte (del cuerpo, máquina)|cue.pa|受伤部位|zona lesionada
+2920|voluntad|emo.ca|坚强的意志|fuerte voluntad
+2921|estimular; motivar|cmn.in|激励员工|motivar a los empleados|v:t;;激励 + persona
+2922|firme; reafirmar|emo.ca|坚定的信心|confianza firme
+2923|permiso; permitir|soc.le|未经许可|sin permiso
+2924|desastre|nat.ec|自然灾难|desastre natural
+2925|para que|gra.cj|早点儿出发，以便准时到达。|Sal pronto para llegar a tiempo.
+2926|definición; definir|edu.in|下定义|definir
+2927|legítimo; (zhèngdāng) justo cuando|soc.le|正当理由|motivo legítimo
+2928|restaurar; reparar|tec.di|修复文物|restaurar reliquias|v:t;;修复 + O
+2929|eliminar; limpiar|tec.in|清除垃圾|eliminar la basura|v:t;掉;清除 + O
+2930|forcejear; luchar|emo.ne|在死亡线上挣扎|debatirse entre la vida y la muerte|v:i;;挣扎
+2931|depender de|abs.re|过度依赖手机|depender demasiado del móvil|v:t;;依赖 + O
+2932|dispersar; disperso|abs.ac|分散注意力|distraer la atención|v:t;;分散 + O
+2933|cumplir (obligación)|soc.le|履行义务|cumplir con las obligaciones|v:t;;履行 + 义务/合同
+2934|concurso; competición|cul.oc|知识竞赛|concurso de conocimientos
+2935|pellizcar; modelar|mov.ma|捏饺子|cerrar los jiaozi|v:t;住;捏 + O
+2936|órgano|cue.pa|人体器官|órganos del cuerpo
+2937|disputar(se)|soc.mi|争夺冠军|disputarse el título|v:t;;争夺 + O
+2938|dividir(se); escisión|soc.go|国家分裂|división del país
+2939|frecuencia|tec.ci|使用频率|frecuencia de uso
+2940|Internet|tec.in|互联网改变了生活。|Internet ha cambiado la vida.
+2941|vengarse; venganza|emo.ne|报复别人|vengarse de alguien|v:t;;报复 + persona
+2942|fibra|nat.ma|膳食纤维|fibra alimentaria
+2943|lata; tarro|cas.ob|一罐可乐|una lata de cola
+2944|proponer; propuesta|cmn.ha|我提议休息一下。|Propongo descansar un poco.|v:t;;提议 + V
+2945|conservador; guardar (secreto)|emo.ca|他的思想很保守。|Es muy conservador.
+2946|neumático|via.tr|换轮胎|cambiar el neumático
+2947|insinuar; sugestión|cmn.ha|他暗示我离开。|Me insinuó que me fuera.|v:t;;暗示 + persona + V
+2948|primitivo; original|adj.va|原始社会|sociedad primitiva
+2949|vigilar (de cerca)|soc.le|监视嫌疑人|vigilar al sospechoso|v:t;;监视 + O
+2950|combinar (prendas, alimentos)|cue.ro|颜色搭配|combinación de colores|v:t;;搭配 + O
+2951|nacer (algo nuevo)|cul.hi|新中国诞生了。|Nació la nueva China.|v:i;;诞生
+2952|ocasión; contexto|abs.ge|正式场合|ocasiones formales
+2953|avalar; garantía|eco.fi|我为他担保。|Yo respondo por él.|v:t;;为 + persona + 担保
+2954|dársele bien|emo.ca|他擅长画画。|Se le da bien dibujar.|v:t;;擅长 + V/O
+2955|conspiración|soc.go|阴谋|conspiración
+2956|ristra; brocheta; clasificador|tie.cl|一串羊肉串|una brocheta de cordero
+2957|defender (proteger)|soc.mi|保卫祖国|defender la patria|v:t;;保卫 + O
+2958|libra (peso); báscula|tie.nu|五磅|cinco libras
+2959|traicionar|emo.ne|他背叛了朋友。|Traicionó a su amigo.|v:t;;背叛 + persona
+2960|visión; criterio|abs.ge|他很有眼光。|Tiene buen ojo.
+2961|ocupar (posición)|abs.ac|占据市场|ocupar el mercado|v:t;;占据 + O
+2962|de primera|adj.va|一流大学|universidad de primer nivel
+2963|participación (acciones)|eco.fi|持有股份|tener acciones
+2964|asesino|soc.le|警察抓住了凶手。|La policía atrapó al asesino.
+2965|moda (prendas)|cue.ro|时装表演|desfile de moda
+2966|radiación|tec.ci|手机辐射|radiación del móvil
+2967|sacar (del bolsillo)|mov.ma|他从口袋里掏出钥匙。|Sacó las llaves del bolsillo.|v:t;出;掏 + 出 + O
+2968|tumbarse boca abajo|mov.ma|他趴在桌子上睡着了。|Se durmió apoyado en la mesa.|v:i;下;趴在 + lugar
+2969|juego (de apuestas)|soc.le|赌博是违法的。|Las apuestas son ilegales.
+2970|aprobar; reconocer|abs.ac|得到认可|obtener reconocimiento|v:t;;认可 + O
+2971|accionista|eco.fi|股东大会|junta de accionistas
+2972|cruel|adj.va|残酷的现实|la cruda realidad
+2973|actual; presente|tie.ti|当前形势|situación actual
+2974|exponer (salir a la luz)|cul.ar|丑闻被曝光了。|El escándalo salió a la luz.|v:t;;曝光 + O
+2975|familiares|fam.mi|病人家属|familiares del paciente
+2976|todo el cuerpo|cue.pa|浑身是汗|empapado en sudor
+2977|constitución|soc.le|宪法|constitución
+2978|raro; poco común; valioso|adj.va|难得的机会|una oportunidad única
+2979|defensa|soc.mi|防御系统|sistema de defensa
+2980|apariencia externa|cue.as|不要只看外表。|No te fijes solo en las apariencias.
+2981|personalidad; dignidad|emo.ca|尊重人格|respetar la dignidad
+2982|total; completo|adj.gr|信心十足|completamente seguro
+2983|corrupción; corrupto|soc.go|反腐败|anticorrupción
+2984|leal|emo.ca|忠诚的朋友|amigo leal
+2985|en vista de|gra.pr|鉴于这种情况|en vista de esta situación
+2986|situación (coyuntura)|soc.go|局势紧张|situación tensa
+2987|gran edificio; rascacielos|ciu.ed|国际大厦|Edificio Internacional
+2988|túnel|via.tr|穿过隧道|atravesar un túnel
+2989|calidad; cualidades morales|emo.ca|优秀品质|buenas cualidades
+2990|fuerzas; influencia|soc.go|黑社会势力|fuerzas mafiosas
+2991|establecer; fundar|soc.go|设立基金|crear un fondo|v:t;;设立 + O
+2992|reprimir; contener|abs.ac|抑制情绪|contener las emociones|v:t;住;抑制 + O
+2993|meticuloso; esmerado|emo.ca|精心准备|preparar con esmero
+2994|extremo|adj.gr|极端天气|clima extremo
+2995|gamberro; sinvergüenza|soc.le|流氓|gamberro
+2996|valioso; precioso|adj.va|珍贵的照片|fotos valiosas
+2997|herencia; patrimonio|cul.hi|世界文化遗产|Patrimonio de la Humanidad
+2998|presentarse a elecciones|soc.go|竞选总统|presentarse a presidente|v:t;;竞选 + cargo
+2999|razón; sensato|emo.ca|保持理智|mantener la cabeza fría
