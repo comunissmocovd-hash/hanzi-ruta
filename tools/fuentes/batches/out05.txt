@@ -1,0 +1,250 @@
+1250|proyecto; prueba (deportiva)|tra.ge|这个项目很重要。|Este proyecto es muy importante.
+1251|causar; provocar (algo negativo)|abs.re|大雨造成了交通堵塞。|La lluvia causó atascos.|v:t;;造成 + consecuencia negativa
+1252|cierto; algún|gra.pa|某天我在街上遇到了他。|Cierto día me lo encontré en la calle.
+1253|clasificador de objetos alargados (bolígrafos); sostener|tie.cl|一支笔|un bolígrafo
+1254|llevar (colgando); mencionar|mov.ma|他提着一个包。|Lleva una bolsa en la mano.|v:t;起,出,到;提 + O; 提到 (mencionar)
+1255|vida (trayectoria personal)|fam.vi|人生很短。|La vida es corta.
+1256|no (formal); no ser|gra.ad|这件事非你不可。|Esto solo puedes hacerlo tú.|n:非…不可 = «tener que, sin remedio».
+1257|perder|abs.ac|他失去了工作。|Perdió el trabajo.|v:t;;失去 + O abstracto
+1258|en cambio; entonces (formal)|gra.cj|我喜欢咖啡，他则喜欢茶。|A mí me gusta el café; a él, en cambio, el té.
+1259|afrontar|abs.ac|我们要勇敢面对困难。|Debemos afrontar las dificultades con valor.|v:t;;面对 + O
+1260|entrenar; entrenamiento|sal.de|运动员每天训练。|Los atletas entrenan a diario.|v:t;;训练 + persona
+1261|presidente (de un país)|soc.go|总统发表了讲话。|El presidente pronunció un discurso.
+1262|departamento|tra.ge|你在哪个部门工作？|¿En qué departamento trabajas?
+1263|parece que|gra.ad|他似乎不太高兴。|Parece que no está muy contento.
+1264|tesoro; cariño|fam.mi|宝贝，别哭了。|Cariño, no llores.
+1265|posición; ubicación|ciu.es|请告诉我你的位置。|Dime tu ubicación.
+1266|cuadrado; lado; parte|adj.ta|这张桌子是方的。|Esta mesa es cuadrada.
+1267|participar (formal)|cmn.in|很多人参与了这个活动。|Mucha gente participó en esta actividad.|v:t;;参与 + O
+1268|mostrar; indicar (datos)|tec.di|调查显示，人们更喜欢网购。|La encuesta muestra que la gente prefiere comprar online.|v:t;;显示 + oración
+1269|segundo (tiempo)|tie.ti|还有十秒。|Quedan diez segundos.
+1270|pertenecer a|abs.re|这本书属于我。|Este libro me pertenece.|v:t;;属于 + O
+1271|humanidad|soc.pr|人类需要保护地球。|La humanidad necesita proteger la Tierra.
+1272|operación (quirúrgica)|sal.ho|他做了一个手术。|Le operaron.
+1273|por ejemplo|gra.cj|我喜欢水果，比如苹果。|Me gusta la fruta, por ejemplo la manzana.
+1274|hermanos; (xiōngdi) hermano menor|fam.mi|我们是好兄弟。|Somos como hermanos.
+1275|libertad; libre|soc.go|我喜欢自由的生活。|Me gusta la vida libre.
+1276|noche|tie.ti|他工作到深夜。|Trabajó hasta altas horas de la noche.
+1277|hecho|abs.ge|这是事实。|Es un hecho.
+1278|básico; básicamente|adj.va|我基本上明白了。|Básicamente lo he entendido.
+1279|para sorpresa; ¡quién lo diría!|gra.ad|他居然考了第一名。|¡Quién lo diría!, sacó el primer puesto.
+1280|tipo; categoría|tie.cl|这类问题很常见。|Este tipo de problema es común.
+1281|experto|tra.pr|他是这方面的专家。|Es un experto en este campo.
+1282|analizar; análisis|edu.in|我们来分析一下原因。|Analicemos las causas.|v:t;;分析 + O
+1283|disfrutar|emo.po|我很享受这里的生活。|Disfruto mucho de la vida aquí.|v:t;;享受 + O
+1284|desde (hasta ahora)|tie.ti|三年以来，他一直学汉语。|Desde hace tres años estudia chino.
+1285|reaccionar; reacción|est.pe|他的反应很快。|Reacciona muy rápido.
+1286|región; zona|nat.ge|这个地区很冷。|Esta región es muy fría.
+1287|datos; documentación|edu.in|我在网上查资料。|Busco información en internet.
+1288|campeón|cul.oc|他是世界冠军。|Es campeón del mundo.
+1289|valor|eco.fi|这幅画很有价值。|Este cuadro tiene mucho valor.
+1290|bastante; equivaler|gra.ad|这个问题相当复杂。|Este problema es bastante complejo.
+1291|realizar; hacer realidad|abs.ac|他实现了自己的梦想。|Hizo realidad su sueño.|v:t;;实现 + 梦想/目标
+1292|producir; surgir|abs.re|他对汉语产生了兴趣。|Le surgió interés por el chino.|v:t;;产生 + 兴趣/影响/问题
+1293|la otra parte|cmn.in|你要尊重对方。|Debes respetar a la otra parte.
+1294|estado; condición|abs.ge|他今天的状态很好。|Hoy está en muy buena forma.
+1295|psicología; mentalidad|sal.en|这是心理问题。|Es un problema psicológico.
+1296|raíz; clasificador de objetos finos y largos|tie.cl|一根香蕉|un plátano
+1297|establecer|tra.ge|两国建立了外交关系。|Los dos países establecieron relaciones diplomáticas.|v:t;起;建立 + 关系/制度
+1298|aún más|gra.ad|他比以前更加努力了。|Se esfuerza aún más que antes.
+1299|jefe; dueño|tra.pr|老板，这个多少钱？|Jefe, ¿cuánto cuesta esto?
+1300|necesario|adj.va|没有必要担心。|No hace falta preocuparse.
+1301|arrebatar; adelantarse; robar|mov.ma|他抢了我的包。|Me robó el bolso.|v:t;走,到;抢 + O
+1302|fiesta; sección; clasificador de clases|tie.cl|今天有三节课。|Hoy hay tres clases.
+1303|tonto|emo.ca|你真傻！|¡Qué tonto eres!
+1304|querido|fam.pa|亲爱的，我回来了。|Cariño, ya he vuelto.
+1305|salvar; rescatar|soc.le|救命啊！|¡Socorro!|v:t;出,活;救 + persona
+1306|recuperar(se); restablecer|sal.ho|他的身体恢复得很好。|Se está recuperando muy bien.|v:t;;恢复 + 健康/正常
+1307|genial; palo|adj.va|你真棒！|¡Eres genial!
+1308|alcanzar (nivel, objetivo)|abs.ac|他达到了目标。|Alcanzó su objetivo.|v:t;;达到 + 目标/水平/要求
+1309|invertir; inversión|eco.fi|他投资了一家公司。|Invirtió en una empresa.|v:t;;投资 + O
+1310|realidad; realista|abs.ge|梦想和现实不一样。|El sueño y la realidad no son lo mismo.
+1311|sin cesar|gra.ad|科技不断发展。|La tecnología avanza sin cesar.
+1312|conducir a; provocar|abs.re|压力太大导致他生病了。|El exceso de estrés le hizo enfermar.|v:t;;导致 + consecuencia
+1313|concentrar(se)|edu.ap|上课要集中注意力。|En clase hay que concentrarse.|v:t;;集中 + 注意力/精力
+1314|guerra|soc.mi|我们反对战争。|Nos oponemos a la guerra.
+1315|razón; motivo|abs.re|你有什么理由？|¿Qué motivo tienes?
+1316|sentir; vivencia|est.pe|我能感受到你的爱。|Puedo sentir tu amor.|v:t;到;感受 + O
+1317|perfecto|adj.va|世界上没有完美的人。|No hay nadie perfecto.
+1318|verdadero; real|adj.va|这是一个真实的故事。|Es una historia real.
+1319|error; erróneo|abs.ge|我犯了一个错误。|Cometí un error.
+1320|registrar; récord; acta|tra.of|请记录会议内容。|Toma acta de la reunión.|v:t;下;记录 + O
+1321|espacio|nat.ge|房间空间很大。|La habitación es muy espaciosa.
+1322|lanzarse; preparar (bebida); (chòng) hacia|mov.de|他冲进了房间。|Entró corriendo en la habitación.|v:t;进,出,过去;冲 + dirección
+1323|esperar con ilusión|emo.po|我很期待这次旅行。|Espero este viaje con ilusión.|v:t;;期待 + O
+1324|pelo (cuerpo); lana; mao (0,1 yuan)|cue.pa|这只猫的毛很长。|Este gato tiene el pelo largo.
+1325|política|soc.go|他对政治不感兴趣。|No le interesa la política.
+1326|hacia; (cháo) dinastía|gra.pr|窗户朝南。|La ventana da al sur.
+1327|una vez que; en cuanto|gra.cj|一旦决定了，就不要放弃。|Una vez decidido, no te rindas.
+1328|admitir; reconocer|cmn.ha|他承认自己错了。|Admitió que se había equivocado.|v:t;;承认 + O
+1329|ejecutar; aplicar|soc.go|执行新的规定|aplicar la nueva normativa|v:t;;执行 + 任务/计划
+1330|a continuación; seguir|gra.cj|他说完了，接着我说。|Él terminó de hablar y a continuación hablé yo.
+1331|dolor; sufrimiento|emo.ne|他很痛苦。|Está sufriendo mucho.
+1332|documento; archivo|tra.of|请把文件发给我。|Envíame el archivo.
+1333|evidentemente|gra.ad|显然他没听懂。|Evidentemente no lo ha entendido.
+1334|tradición; tradicional|cul.fe|春节是传统节日。|El Año Nuevo chino es una fiesta tradicional.
+1335|situación; estado|abs.ge|他的健康状况不错。|Su estado de salud es bueno.
+1336|dar la vuelta; pasar (páginas); traducir|mov.ma|请翻到第二十页。|Pasad a la página veinte.|v:t;开,过来;翻 + O
+1337|obra|cul.ar|这是他最好的作品。|Es su mejor obra.
+1338|época|cul.hi|这是一个新时代。|Es una nueva era.
+1339|grande; grandioso|adj.va|他是一位伟大的科学家。|Es un gran científico.
+1340|efectivamente; de verdad|gra.ad|他的确很聪明。|Efectivamente es muy listo.
+1341|clasificador de cosas pequeñas y redondas|tie.cl|一颗星星|una estrella
+1342|identidad; condición|soc.le|请出示身份证。|Muestre el documento de identidad.
+1343|lleno de|abs.re|房间里充满了阳光。|La habitación está llena de sol.|v:t;;充满 + O
+1344|personaje|cul.ar|小说中的人物很有意思。|Los personajes de la novela son interesantes.
+1345|si (coloquial)|gra.cj|要是你不去，我也不去。|Si tú no vas, yo tampoco.
+1346|facultad; departamento universitario; ser (formal)|edu.es|他是中文系的学生。|Es estudiante del departamento de chino.
+1347|recto; directamente|adj.ta|一直往前走。|Sigue todo recto.
+1348|producto|eco.me|这个产品很受欢迎。|Este producto tiene mucho éxito.
+1349|arma de fuego|soc.le|他手里有一把枪。|Tiene una pistola en la mano.
+1350|seguro (póliza); seguro (fiable)|eco.fi|我买了医疗保险。|He contratado un seguro médico.
+1351|década; época|tie.ti|二十世纪八十年代|la década de 1980
+1352|líder; dirigir|tra.ge|他是我们的领导。|Es nuestro jefe.|v:t;;领导 + O
+1353|buscar (formal)|mov.ma|他们在寻找失踪的孩子。|Buscan al niño desaparecido.|v:t;到;寻找 + O
+1354|victoria|soc.mi|我们取得了胜利。|Hemos logrado la victoria.
+1355|estrella (famoso)|cul.ar|她是一个电影明星。|Es una estrella de cine.
+1356|herirse|sal.en|他在比赛中受伤了。|Se lesionó en el partido.|v:is;;受伤 / 受了重伤
+1357|grado; nivel|abs.ge|他的汉语达到了很高的程度。|Su chino alcanzó un nivel muy alto.
+1358|teoría|edu.in|理论和实践要结合。|Hay que combinar teoría y práctica.
+1359|anunciar; declarar|soc.go|公司宣布了一个好消息。|La empresa anunció una buena noticia.|v:t;;宣布 + O
+1360|chica|fam.am|这个姑娘很漂亮。|Esta chica es muy guapa.
+1361|crear|abs.ac|他创造了新的世界纪录。|Estableció un nuevo récord mundial.|v:t;出;创造 + O
+1362|quedarse (en un sitio); atontado|mov.de|我在家呆了一天。|Me quedé en casa todo el día.|v:i;住;呆在 + lugar
+1363|trueno|nat.cl|外面打雷了。|Fuera hay truenos.
+1364|datos|tec.ci|这些数据很重要。|Estos datos son importantes.
+1365|arma|soc.mi|核武器|armas nucleares
+1366|círculo; vuelta|adj.ta|我们围成一个圈。|Nos ponemos en círculo.
+1367|pensamiento; ideología|cul.hi|孔子的思想影响很大。|El pensamiento de Confucio es muy influyente.
+1368|destruir; dañar|abs.ac|别破坏环境。|No dañes el medio ambiente.|v:t;;破坏 + O
+1369|desaparecer|est.ca|他消失在人群中。|Desapareció entre la multitud.|v:i;;消失 + 在 + lugar
+1370|estable|adj.va|他有一份稳定的工作。|Tiene un trabajo estable.
+1371|enorme|adj.ta|这是一个巨大的变化。|Es un cambio enorme.
+1372|dragón|cul.fe|龙是中国的象征。|El dragón es símbolo de China.
+1373|héroe|cul.hi|他是我们的英雄。|Es nuestro héroe.
+1374|satisfacer; satisfecho|emo.po|我很满足。|Estoy contento con lo que tengo.|v:t;;满足 + 要求/需要
+1375|tierra; terreno|nat.ge|这片土地很肥沃。|Esta tierra es muy fértil.
+1376|amenazar; amenaza|soc.le|他威胁我。|Me amenazó.|v:t;;威胁 + persona
+1377|esperar (formal)|est.de|我们在等待消息。|Estamos esperando noticias.|v:t;;等待 + O
+1378|reto; desafiar|abs.ge|这是一个很大的挑战。|Es un gran reto.
+1379|secreto|cmn.ha|这是我们的秘密。|Es nuestro secreto.
+1380|equipamiento; aparato|tec.di|医院有先进的设备。|El hospital tiene equipos avanzados.
+1381|grupo; bola; clasificador|tie.cl|一个旅游团|un grupo turístico
+1382|apretado; urgente|adj.ta|这双鞋太紧了。|Estos zapatos aprietan demasiado.
+1383|rival|cul.oc|他是我的对手。|Es mi rival.
+1384|club|cul.oc|他参加了足球俱乐部。|Se apuntó a un club de fútbol.
+1385|imaginar; imaginación|est.me|我无法想象。|No puedo imaginarlo.|v:t;;想象 + O
+1386|lo que se llama; supuesto|abs.ge|这就是所谓的文化差异。|Esto es lo que se llama diferencia cultural.
+1387|espalda; (bèi) memorizar; (bēi) llevar a cuestas|cue.pa|我背疼。|Me duele la espalda.|v:t;下来,熟;背 + texto (memorizar)
+1388|cima; sostener con la cabeza; clasificador de sombreros|ciu.es|我们爬到了山顶。|Llegamos a la cima.
+1389|terrorífico; terrorismo|emo.ne|这个电影很恐怖。|Esta película da mucho miedo.
+1390|especial; particular|adj.va|这是一个特殊的情况。|Es un caso especial.
+1391|concreto|adj.va|请说得具体一点儿。|Sé más concreto, por favor.
+1392|estilo|cul.ar|我喜欢他的音乐风格。|Me gusta su estilo musical.
+1393|edificio; arquitectura; construir|ciu.ed|这座建筑很有名。|Este edificio es famoso.
+1394|papel (rol)|cul.ar|她在电影里演一个医生的角色。|En la película hace el papel de médica.
+1395|loco; frenético|emo.ne|他疯狂地爱上了她。|Se enamoró locamente de ella.
+1396|a fondo; completamente|gra.ad|我彻底忘了。|Lo olvidé por completo.
+1397|clasificador de cuadros, telas|tie.cl|一幅画|un cuadro
+1398|salida; exportar|ciu.ed|出口在左边。|La salida está a la izquierda.
+1399|tela; anunciar|nat.ma|这块布很软。|Esta tela es muy suave.
+1400|derecho (prerrogativa)|soc.le|每个人都有受教育的权利。|Todos tienen derecho a la educación.
+1401|adoptar (medidas)|soc.go|政府采取了新措施。|El gobierno adoptó nuevas medidas.|v:t;;采取 + 措施/行动
+1402|período; durante|tie.ti|春节期间商店不开门。|Durante el Año Nuevo las tiendas cierran.
+1403|imprevisto; accidente; sorprendente|abs.ge|这个结果很意外。|Este resultado es inesperado.
+1404|riesgo|eco.fi|投资有风险。|Invertir tiene riesgos.
+1405|momento; en todo momento|tie.ti|这是最重要的时刻。|Es el momento más importante.
+1406|plano; igualado|adj.ta|这条路很平。|Esta carretera es muy llana.
+1407|observar|est.pe|科学家在观察动物。|Los científicos observan a los animales.|v:t;;观察 + O
+1408|reloj; campana; hora|tie.ti|还有五分钟。|Quedan cinco minutos.
+1409|odiar|emo.ne|我不恨他。|No le odio.|v:t;;恨 + persona
+1410|acercarse; próximo a|ciu.es|温度接近零度。|La temperatura se acerca a cero grados.|v:t;;接近 + O
+1411|enemigo|soc.mi|他把我当成敌人。|Me trata como a un enemigo.
+1412|dejar claro; indicar|abs.re|研究表明运动对健康有好处。|Los estudios indican que el ejercicio es bueno para la salud.|v:t;;表明 + oración
+1413|moda; de moda|cue.ro|她穿得很时尚。|Viste muy a la moda.
+1414|programa (informático); procedimiento|tec.in|这个程序有问题。|Este programa tiene un fallo.
+1415|continuar; persistir|abs.ac|大雨持续了三天。|La lluvia duró tres días.|v:i;;持续 + duración
+1416|paz|soc.mi|我们热爱和平。|Amamos la paz.
+1417|cortar (qiē); (qiè) sin falta|com.pl|请把苹果切成小块。|Corta la manzana en trozos pequeños.|v:t;开,成;切 + O|p:qiē
+1418|contrato|tra.ne|我们签了合同。|Firmamos el contrato.
+1419|comida; alimento|com.al|冰箱里没有食物了。|No queda comida en la nevera.
+1420|publicar; pronunciar (discurso)|cul.ar|他发表了一篇文章。|Publicó un artículo.|v:t;;发表 + 文章/讲话/意见
+1421|relacionado|abs.re|这和我们没有相关。|Esto no tiene relación con nosotros.
+1422|sencillamente|gra.ad|这简直太好了！|¡Esto es sencillamente genial!
+1423|retroceder; devolver; retirarse|mov.de|我想退这件衣服。|Quiero devolver esta prenda.|v:t;回,出,休;退 + O
+1424|emociones; estado de ánimo|emo.ne|他的情绪不太好。|No está de muy buen humor.
+1425|señal|tec.in|这里手机没有信号。|Aquí el móvil no tiene cobertura.
+1426|isla|nat.ge|海南岛很漂亮。|La isla de Hainan es preciosa.
+1427|funcionario|soc.go|他是一个大官。|Es un alto cargo.
+1428|dominar (habilidad)|edu.ap|他掌握了三门外语。|Domina tres idiomas extranjeros.|v:t;;掌握 + 知识/技术
+1429|prueba; evidencia|soc.le|你有证据吗？|¿Tienes pruebas?
+1430|afortunado|emo.po|我很幸运。|Soy muy afortunado.
+1431|fabricar; producir (obra)|abs.ac|这个视频是我制作的。|Este vídeo lo hice yo.|v:t;;制作 + O
+1432|entrenador|cul.oc|他是足球教练。|Es entrenador de fútbol.
+1433|memoria; recordar|est.me|我的记忆力不好。|Tengo mala memoria.
+1434|público; hacer público|soc.go|公开信息|información pública|v:t;;公开 + O
+1435|fondos; capital|eco.fi|我们缺少资金。|Nos faltan fondos.
+1436|colocar; disponer|mov.ma|桌子上摆着很多菜。|En la mesa hay muchos platos dispuestos.|v:t;好,满;摆 + O
+1437|asustar|emo.ne|你吓死我了！|¡Qué susto me has dado!|v:t;坏,跑;吓 + persona
+1438|inmediatamente|gra.ad|请立即出发。|Salgan de inmediato.
+1439|subir; ascender; litro|mov.de|太阳升起来了。|El sol ha salido.|v:i;起,高;升 + 到 + nivel
+1440|gestionar (negocio)|tra.ne|他经营一家饭馆。|Gestiona un restaurante.|v:t;;经营 + negocio
+1441|desplegar (capacidades)|abs.ac|他发挥得很好。|Rindió muy bien.|v:t;;发挥 + 作用/水平
+1442|enseguida|gra.ad|我立刻就去。|Voy ahora mismo.
+1443|independiente; independencia|soc.go|他很独立。|Es muy independiente.
+1444|experimento|tec.ci|我们在做实验。|Estamos haciendo un experimento.
+1445|soplar; fanfarronear|mov.ma|风吹得很大。|El viento sopla fuerte.|v:t;走,灭,干;吹 + O
+1446|cancelar|tra.ge|航班取消了。|Han cancelado el vuelo.|v:t;;取消 + O
+1447|expresión (facial)|cue.ge|他的表情很奇怪。|Tiene una expresión extraña.
+1448|entrevistar (periodismo)|cul.ar|记者采访了他。|El periodista le entrevistó.|v:t;;采访 + persona
+1449|normalmente|gra.ad|我通常七点起床。|Normalmente me levanto a las siete.
+1450|dirigido a; en respuesta a|gra.pr|针对这个问题，我们开了会。|Ante este problema, celebramos una reunión.
+1451|ángulo; punto de vista|abs.ge|从这个角度看，他是对的。|Desde este punto de vista, tiene razón.
+1452|lamentable; pena|emo.ne|很遗憾，你不能来。|Es una pena que no puedas venir.
+1453|objeto; pareja (novio/a)|fam.pa|你有对象了吗？|¿Tienes pareja?
+1454|tocar; tener contacto|cmn.in|我很少接触外国人。|Tengo poco contacto con extranjeros.|v:t;到;接触 + O
+1455|regla; norma|soc.le|游戏规则|reglas del juego
+1456|pérdida; perder|eco.fi|公司损失了很多钱。|La empresa perdió mucho dinero.
+1457|razonable|adj.va|这个价格很合理。|Este precio es razonable.
+1458|aún; como antes|gra.ad|他依然很年轻。|Sigue siendo joven.
+1459|etapa; fase|abs.ge|这个阶段很重要。|Esta fase es muy importante.
+1460|unánime; coincidente|adj.va|大家的意见很一致。|Todos coinciden en su opinión.
+1461|escupir; (tù) vomitar|sal.en|别随地吐痰。|No escupas en el suelo.|v:t;出;吐 + O
+1462|estimular; excitante|emo.po|这个游戏很刺激。|Este juego es muy emocionante.
+1463|de todos modos|gra.ad|反正我不去。|De todos modos, yo no voy.
+1464|a toda prisa|gra.ad|快下雨了，赶紧回家吧。|Va a llover, vuelve a casa rápido.
+1465|mover; móvil|mov.de|请不要移动桌子。|No muevan la mesa, por favor.|v:t;;移动 + O
+1466|vender; ventas|tra.ne|他在公司做销售。|Trabaja en ventas en la empresa.|v:t;;销售 + producto
+1467|respirar|cue.pa|深呼吸！|¡Respira hondo!|v:i;;呼吸 + 新鲜空气
+1468|terrible; espantoso|emo.ne|这太可怕了。|Esto es terrible.
+1469|confirmar|tra.of|请确认你的订单。|Confirma tu pedido, por favor.|v:t;;确认 + O
+1470|sobresaliente|adj.va|他的表现很出色。|Su actuación fue sobresaliente.
+1471|no hace falta|gra.ad|你不必担心。|No hace falta que te preocupes.
+1472|efectivo (dinero)|din.pa|可以付现金吗？|¿Se puede pagar en efectivo?
+1473|ajustar|abs.ac|我们需要调整计划。|Necesitamos ajustar el plan.|v:t;好;调整 + O
+1474|gota; gotear|nat.ma|一滴水|una gota de agua
+1475|rodar; hervir; ¡lárgate!|mov.de|球滚到了床下。|La pelota rodó debajo de la cama.|v:i;下去,出去;滚 + dirección
+1476|huir; escapar|mov.de|小偷逃走了。|El ladrón huyó.|v:i;走,跑;逃 + 到 + lugar
+1477|matrimonio|fam.pa|他们的婚姻很幸福。|Su matrimonio es muy feliz.
+1478|gritar; llamar a voces|cmn.ha|他大声喊我的名字。|Gritó mi nombre.|v:t;出;喊 + O
+1479|urgente; emergencia|adj.gr|这是紧急情况。|Es una emergencia.
+1480|propaganda; difundir|soc.go|宣传环保知识|difundir conocimientos ecológicos|v:t;;宣传 + O
+1481|ventaja|abs.ge|我们的优势是价格低。|Nuestra ventaja es el precio bajo.
+1482|en cualquier momento|gra.ad|有问题随时问我。|Si tienes dudas, pregúntame cuando quieras.
+1483|enrollar; rollo; clasificador de rollos|mov.ma|一卷纸|un rollo de papel
+1484|período; época|tie.ti|这是一个特殊时期。|Es una época especial.
+1485|medida|soc.go|政府采取了措施。|El gobierno tomó medidas.
+1486|director (cine); dirigir|cul.ar|他是一位著名的导演。|Es un director famoso.
+1487|ahorrar; depositar; guardar|din.pa|我把钱存在银行。|Guardo el dinero en el banco.|v:t;起来,下;存 + O + 在 + lugar
+1488|interés; beneficio|eco.me|要考虑大家的利益。|Hay que pensar en el interés de todos.
+1489|evaluar; valoración|abs.ac|大家对他评价很高。|Todos le valoran mucho.|v:t;;评价 + O
+1490|imagen|abs.ge|公司的形象很重要。|La imagen de la empresa es importante.
+1491|plan; propuesta|tra.ge|这个方案不错。|Esta propuesta está bien.
+1492|deber (dinero)|din.pa|我欠你一百块。|Te debo cien yuanes.|v:t;;欠 + persona + cantidad
+1493|comercio; negocio|eco.me|这里是商业中心。|Este es el centro comercial.
+1494|prometer; aceptar|cmn.in|他答应帮我。|Prometió ayudarme.|v:t;;答应 + persona + V
+1495|llegar (formal)|mov.de|火车到达北京。|El tren llega a Pekín.|v:t;;到达 + lugar
+1496|función|tec.di|这个手机有很多功能。|Este móvil tiene muchas funciones.
+1497|evitar|abs.ac|我们要避免错误。|Debemos evitar errores.|v:t;;避免 + O/V
+1498|producir; producción|eco.me|这家工厂生产汽车。|Esta fábrica produce coches.|v:t;出;生产 + producto
+1499|señora (formal)|fam.am|女士们，先生们！|¡Señoras y señores!

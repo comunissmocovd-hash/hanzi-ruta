@@ -1,0 +1,351 @@
+@g-jinxing|进行 / 加以 / 予以 + verbo bisílabo|6|formal
+E: Verbos «vacíos» del registro formal: toman como objeto un verbo bisílabo nominalizado.
+F: 进行/加以/予以 + V bisílabo
+X: 双方进行了友好的会谈。 = Ambas partes mantuvieron conversaciones cordiales.
+X: 对这个问题要加以研究。 = Hay que estudiar esta cuestión.
+R: ✗ 进行吃饭 → solo con verbos bisílabos abstractos.
+C: En lengua oral se usa el verbo directamente: 我们讨论一下.
+
+@g-yu|于 (en, a, que; formal)|6|formal
+E: Preposición literaria: lugar/tiempo (于2020年), dirección (有利于), comparación (大于).
+F: V + 于 + N · Adj + 于 + N
+X: 会议于下午三点开始。 = La reunión empieza a las tres de la tarde.
+X: 运动有利于健康。 = El ejercicio es bueno para la salud.
+R: Usar 于 en conversación: ✗ 我于家.
+C: 在 es su equivalente oral (lugar/tiempo).
+
+@g-qi|其 (su, ello; formal)|6|formal
+E: Pronombre literario de tercera persona, posesivo o demostrativo.
+F: 其 + N · V + 其 + V
+X: 这家公司及其员工|la empresa y sus empleados
+X: 我们要充分发挥其作用。 = Debemos aprovechar plenamente su función.
+R: ✗ 其 como sujeto independiente al inicio.
+C: 他的/它的 en lengua oral.
+
+@g-yi-formal|以 (con, para, de modo que)|6|formal
+E: Preposición/conjunción literaria: medio (以…方式), finalidad (以便), en expresiones fijas.
+F: 以 + medio + V · …，以 + V
+X: 以优惠的价格出售|vender a precio rebajado
+X: 我们要加强锻炼，以提高身体素质。 = Debemos hacer más ejercicio para mejorar la forma física.
+R: Confundir 以 con 以为.
+C: 用 es la forma oral de «con, mediante».
+
+@g-yu-ji|与 · 及 · 以及 (y, formal)|5|formal
+E: Conjunciones escritas: 与 une dos términos; 及/以及 cierran listas («así como»).
+F: A 与 B · A、B 及/以及 C
+X: 经济与社会的发展|el desarrollo económico y social
+X: 老师、学生以及家长都参加了。 = Participaron profesores, alumnos y padres.
+R: Usar 及 para unir verbos u oraciones.
+C: 和 es la forma oral.
+
+@g-bing-neg|并 + negación (en absoluto)|5|formal
+E: 并 delante de 不/没 refuerza la negación contra una creencia: «en realidad no».
+F: S + 并 + 不/没(有) + V
+X: 这个问题并不难。 = Este problema no es nada difícil (en contra de lo que crees).
+X: 我并没有说过这样的话。 = Yo no he dicho tal cosa.
+R: ✗ 并 + afirmación con este sentido.
+C: 并且 = «y además» (conjunción).
+
+@g-bingfei|并非|6|formal
+E: «No es en absoluto»: negación formal de una afirmación.
+F: A + 并非 + B
+X: 成功并非偶然。 = El éxito no es casual.
+X: 事实并非如此。 = La realidad no es así.
+R: ✗ 并非是 (redundante, aunque se oye).
+C: 不是 + 并 = 并不是 (más oral).
+
+@g-bude|不得 (prohibición formal)|5|formal
+E: «No se permite»: prohibición en normas y avisos.
+F: 不得 + V
+X: 车内不得吸烟。 = Prohibido fumar en el vehículo.
+X: 未经允许，不得入内。 = Prohibido el paso sin autorización.
+R: Confundir con 不得不 (tener que).
+C: 禁止 + V es otra fórmula; 请勿 + V, más cortés.
+
+@g-qingwu|请勿 · 勿 (no + imperativo escrito)|5|formal
+E: Prohibición cortés en carteles.
+F: 请勿 + V
+X: 请勿拍照。 = Se ruega no hacer fotos.
+X: 请勿打扰。 = No molestar.
+R: Usarlo en conversación.
+C: 别/不要 en la lengua oral.
+
+@g-wei|未 · 尚未 (todavía no; formal)|6|formal
+E: 未 = 没有 en registro escrito; 尚未 = «aún no».
+F: 未 + V · 尚未 + V
+X: 问题尚未解决。 = El problema aún no está resuelto.
+X: 未成年人|menores de edad
+R: ✗ 未 + 了 → sin 了.
+C: 还没 es la forma oral.
+
+@g-ji-yi|即 · 便 · 则 (formal = 就)|6|formal
+E: En lengua escrita sustituyen a 就: 即 (es decir; inmediatamente), 便 (entonces), 则 (en cambio; entonces).
+F: A，便/即 + B · A，B 则 + …
+X: 他一到家便睡了。 = En cuanto llegó a casa se durmió.
+X: 北方干燥，南方则潮湿。 = El norte es seco; el sur, en cambio, húmedo.
+R: Mezclar registros: ✗ 一到家便睡觉了吧.
+C: 即 también = 是 en definiciones: 首都，即北京.
+
+@g-jie-jun|皆 · 均 · 俱 (todos; formal)|6|formal
+E: Adverbios literarios equivalentes a 都.
+F: S + 皆/均 + V
+X: 此事人人皆知。 = Todo el mundo lo sabe.
+X: 各项指标均已达到。 = Se han alcanzado todos los indicadores.
+R: Usarlos en conversación.
+C: 都 es la forma oral.
+
+@g-jiwei|极为 · 颇为 · 较为 · 尤为|6|formal
+E: Adverbios de grado formales que suelen preceder a adjetivos bisílabos.
+F: 极为/颇为/较为/尤为 + Adj bisílabo
+X: 这个问题极为重要。 = Esta cuestión es de suma importancia.
+X: 今年的情况较为复杂。 = La situación de este año es bastante compleja.
+R: ✗ 极为好 → con monosílabos suena mal; mejor 极好.
+C: 非常/比较/特别 en lengua oral.
+
+@g-riyi|日益 · 逐步 · 逐渐|5|formal
+E: Adverbios de cambio progresivo. 日益: día a día (estados); 逐步: paso a paso (acciones planificadas); 逐渐: gradualmente (natural).
+F: 日益 + Adj · 逐步 + V · 逐渐 + V/Adj
+X: 环境问题日益严重。 = Los problemas ambientales son cada día más graves.
+X: 我们要逐步改善教育制度。 = Debemos mejorar paso a paso el sistema educativo.
+R: ✗ 日益改善 + plan → mejor 逐步.
+C: 越来越 es la forma oral.
+
+@g-wubi|务必 · 必须 · 一定要|5|modales
+E: Obligación: 务必 (escrito, en instrucciones) > 必须 (obligación) > 一定要 (insistencia oral).
+F: 务必/必须/一定要 + V
+X: 请务必准时参加。 = Se ruega puntualidad sin falta.
+X: 你必须完成这个任务。 = Debes terminar esta tarea.
+R: ✗ 不必须 → negación: 不必 / 不用.
+C: 得 (děi) = «tener que» oral.
+
+@g-wuxu|不必 · 无须 · 不用|5|modales
+E: «No hace falta»: 不用 (oral), 不必 (neutro), 无须/无需 (formal).
+F: 不用/不必/无须 + V
+X: 你不用担心。 = No hace falta que te preocupes.
+X: 此类问题无须讨论。 = No es necesario debatir este tipo de cuestiones.
+R: ✗ 不要 con sentido de «no hace falta» (es prohibición).
+C: 不必要 = innecesario (adjetivo).
+
+@g-keyi-neng|会 de probabilidad|3|modales
+E: 会 también indica predicción («va a, es probable que»). Suele ir con 的 al final para reforzar.
+F: S + 会 + V + (的)
+X: 明天会下雨吗？ = ¿Lloverá mañana?
+X: 别担心，他会来的。 = No te preocupes, vendrá.
+R: Confundir con 会 de habilidad.
+C: 要 indica intención o inminencia; 会, predicción.
+
+@g-neng-zhun|能 de permiso y circunstancias|3|modales
+E: 能 indica capacidad física o que las circunstancias lo permiten; también permiso en preguntas.
+F: S + 能 + V · 能不能 + V？
+X: 你明天能来吗？ = ¿Puedes venir mañana?
+X: 我感冒了，不能去游泳。 = Estoy resfriado, no puedo ir a nadar.
+R: ✗ 我能说汉语 para habilidad aprendida → mejor 我会说汉语.
+C: 可以 = permiso; 会 = habilidad aprendida.
+
+@g-yuanyi-ken|愿意 · 肯 · 乐意 (voluntad)|4|modales
+E: 愿意 = estar dispuesto; 肯 = consentir (a menudo negado: 不肯); 乐意 = de buen grado.
+F: S + 愿意/肯/乐意 + V
+X: 我愿意帮你。 = Estoy dispuesto a ayudarte.
+X: 他不肯告诉我。 = Se niega a decírmelo.
+R: ✗ 他肯 sin verbo.
+C: 想 = desear; 愿意 = aceptar hacerlo.
+
+@g-gan|敢 (atreverse)|3|modales
+E: Verbo modal: «atreverse a». Frecuente en negativo e interrogativo.
+F: S + (不)敢 + V
+X: 我不敢一个人走夜路。 = No me atrevo a andar sola de noche.
+X: 你敢跳吗？ = ¿Te atreves a saltar?
+R: ✗ 敢于 en oral (es formal).
+C: 敢于 = «atreverse a» (formal y positivo).
+
+@g-tong-shi|同时 (al mismo tiempo; además)|4|conectores
+E: Marca simultaneidad o añade un aspecto: «a la vez, además».
+F: A，同时 + B · 在…的同时
+X: 我们在发展经济的同时，也要保护环境。 = Al tiempo que desarrollamos la economía, debemos proteger el medio ambiente.
+X: 他是老师，同时也是作家。 = Es profesor y, a la vez, escritor.
+R: ✗ 同时 para dos acciones de un mismo momento físico (eso es 一边…一边).
+C: 与此同时 = «paralelamente» (formal).
+
+@g-shoushi-dingyu|多项定语: orden de los modificadores|5|estructuras
+E: Varios modificadores delante del sustantivo: poseedor → demostrativo/número + clasificador → oración relativa/adjetivo con 的 → adjetivo sin 的 → sustantivo.
+F: 我的 + 那两本 + 刚买的 + 新 + 书
+X: 我昨天买的那两本中文书|aquellos dos libros en chino que compré ayer
+X: 一位很有经验的老医生|un veterano médico con mucha experiencia
+R: ✗ 两本我的书 → el poseedor va primero.
+C: En español los modificadores van detrás; en chino todos delante.
+
+@g-de-relativa|Oraciones de relativo con 的|3|estructuras
+E: No hay pronombre relativo: la cláusula va delante del sustantivo seguida de 的.
+F: (S +) V + (O) + 的 + N
+X: 我认识的人|la gente que conozco
+X: 昨天来的那个人是我哥哥。 = El que vino ayer es mi hermano.
+R: ✗ 人我认识的 → la cláusula precede.
+C: Equivale a «que, quien, el que…».
+
+@g-zhuangyu-orden|Orden de los complementos adverbiales|5|estructuras
+E: Delante del verbo el orden suele ser: tiempo → adverbio de actitud → lugar → manera/destinatario → verbo.
+F: S + tiempo + 也/都 + 在 + lugar + 跟 + persona + 认真地 + V
+X: 他昨天在图书馆跟朋友一起认真地复习了。 = Ayer repasó a fondo con un amigo en la biblioteca.
+X: 我明天要在家给妈妈做饭。 = Mañana voy a cocinar para mamá en casa.
+R: Poner el lugar al final: ✗ 我做饭在家.
+C: La negación va delante del grupo que niega: 我没在家吃饭.
+
+@g-shijian-weizhi|Momento (antes) vs duración (después)|3|tiempo
+E: El momento en que ocurre algo va delante del verbo; la duración y la frecuencia, detrás.
+F: S + momento + V + duración
+X: 我每天早上跑半个小时。 = Corro media hora cada mañana.
+X: 他下午三点睡了一个小时。 = A las tres de la tarde durmió una hora.
+R: ✗ 我跑每天早上 → el momento no va detrás.
+C: Error típico por calco del español.
+
+@g-jianyu|Oraciones pivote (兼语句)|4|estructuras
+E: El objeto del primer verbo es sujeto del segundo: 请, 让, 叫, 使, 派, 求, 劝, 选….
+F: S + V1 + persona + V2 (+ O)
+X: 公司派他去上海工作。 = La empresa le envió a trabajar a Shanghái.
+X: 我们选他当班长。 = Le elegimos delegado.
+R: ✗ 我请他为了吃饭 → no hace falta conjunción.
+C: Con 有: 我有个朋友住在北京 (tengo un amigo que vive en Pekín).
+
+@g-hai-shi-better|还是 + V (mejor será)|4|modales
+E: En afirmaciones, 还是 expresa preferencia tras pensarlo: «mejor…».
+F: (S +) 还是 + V + 吧
+X: 天太冷了，我们还是坐车去吧。 = Hace mucho frío, mejor vamos en coche.
+X: 你还是别去了。 = Mejor no vayas.
+R: Confundirlo con «todavía».
+C: 最好 + V = «lo mejor sería».
+
+@g-zuihao|最好 (será mejor que)|3|modales
+E: Delante del verbo da un consejo: «lo mejor es».
+F: S + 最好 + (不/别) + V
+X: 你最好早点儿睡。 = Más vale que te acuestes pronto.
+X: 你最好别告诉他。 = Mejor no se lo digas.
+R: ✗ 最好的 + V (eso es «el mejor»).
+C: 还是…吧 añade el matiz de haberlo reconsiderado.
+
+@g-danfan|凡是…都…|5|formal
+E: «Todo lo que, cualquiera que»: generaliza a toda una categoría.
+F: 凡是 + N/cláusula，都 + …
+X: 凡是去过的人都说好。 = Todos los que han ido dicen que está bien.
+X: 凡是学生都可以免费参观。 = Cualquier estudiante puede entrar gratis.
+R: ✗ 凡是…也 → correlación con 都.
+C: 所有…都 es más neutro.
+
+@g-yiqie-suoyou|所有 vs 一切 vs 全部|4|cantidad
+E: 所有 modifica sustantivos (所有的人); 一切 es pronombre o modificador abstracto (一切都好); 全部 es «la totalidad» (también adverbio).
+F: 所有(的) + N · 一切 + (N) · 全部 + (N/V)
+X: 所有的学生都来了。 = Han venido todos los alumnos.
+X: 一切都会好起来的。 = Todo irá a mejor.
+R: ✗ 一切的学生 → con personas, 所有.
+C: 全 + N (全国, 全家) = todo el…
+
+@g-ge-mei|各 vs 每|4|cantidad
+E: 每 se refiere a cada individuo (con clasificador); 各 a cada uno de distintos tipos o grupos (sin clasificador, formal).
+F: 每 + Clasif + N · 各 + N
+X: 每个人都有一张票。 = Cada persona tiene una entrada.
+X: 各国代表参加了会议。 = Representantes de cada país asistieron.
+R: ✗ 各个国 → 各国 / 各个国家.
+C: 各自 = cada uno por su lado.
+
+@g-xiang-v|向/朝 + V (dirección del gesto)|4|preposiciones
+E: Con verbos de gesto o actitud, 向 o 朝 indican hacia quién se dirige.
+F: 向/朝 + persona + 招手/点头/笑/学习
+X: 他朝我点了点头。 = Me hizo un gesto con la cabeza.
+X: 我们向老师表示感谢。 = Expresamos nuestro agradecimiento al profesor.
+R: ✗ 往我笑 → con personas no se usa 往.
+C: 对 también vale con muchos de estos verbos (对我笑).
+
+@g-gei-wei|给 vs 为 (beneficiario)|4|preposiciones
+E: 给 + persona + V (oral): para alguien. 为 + persona + V (formal): en beneficio de alguien.
+F: 给/为 + persona + V
+X: 妈妈给我做了一个蛋糕。 = Mamá me hizo una tarta.
+X: 他为大家做了很多事。 = Ha hecho mucho por todos.
+R: ✗ 给我高兴 → para emociones, 为.
+C: V + 给 + persona = entregar a alguien.
+
+@g-lisheng-kou|Expresiones de cortesía fijas|3|discurso
+E: Fórmulas sociales frecuentes con estructura fija.
+F: 麻烦你… · 辛苦了 · 不好意思 · 请多关照 · 慢走
+X: 麻烦你帮我拿一下。 = ¿Me lo pasas, por favor?
+X: 您慢走！ = ¡Vaya con cuidado! (al despedir a alguien)
+R: Traducir literalmente: 慢走 no es «anda despacio».
+C: 客气 → 不客气 / 别客气 (de nada / no te cortes).
+
+@g-shuo-qi-lai|说起来 · 看来 · 看样子 (inciso evaluativo)|5|discurso
+E: Incisos de opinión: 说起来 (pensándolo bien, hablando de ello), 看来/看样子 (por lo que parece).
+F: 说起来/看来/看样子，…
+X: 看样子要下雨了。 = Parece que va a llover.
+X: 说起来容易，做起来难。 = Del dicho al hecho hay un trecho.
+R: ✗ 看起来 al inicio de la oración (posible, pero 看来 es más natural para deducciones).
+C: 据说 = según dicen.
+
+@g-jushuo|据说 · 听说 (evidencialidad)|3|discurso
+E: Indican que la información se ha oído: 听说 (he oído que), 据说 (se dice que, más impersonal).
+F: 听说/据说 + oración
+X: 听说你要结婚了？ = ¿He oído que te casas?
+X: 据说这座庙有一千年的历史。 = Se dice que este templo tiene mil años.
+R: ✗ 我据说 → 据说 no lleva sujeto.
+C: 我听说 sí admite sujeto.
+
+@g-bufang|不妨 (no estaría mal)|6|discurso
+E: Sugerencia suave: «¿por qué no…?, no perderías nada».
+F: S + 不妨 + V
+X: 你不妨试一试。 = No pierdes nada por probar.
+X: 有问题不妨直接问老师。 = Si tienes dudas, puedes preguntar directamente al profesor.
+R: ✗ 不妨不 → no se combina con otra negación.
+C: 最好 es más directo.
+
+@g-wuxing|Chengyu: estructura y uso|5|discurso
+E: Los 成语 son expresiones de cuatro caracteres de origen clásico. Funcionan como un solo elemento (adjetivo, adverbio o predicado) y no se alteran.
+F: Chengyu como predicado · Chengyu + 地 + V · Chengyu + 的 + N
+X: 他全力以赴地准备考试。 = Se prepara para el examen dándolo todo.
+X: 这是一个莫名其妙的问题。 = Es una pregunta sin pies ni cabeza.
+R: Cambiar un carácter o separarlos: ✗ 全力以去赴.
+C: Su gramática interna es clásica (sin partículas modernas).
+
+@g-yinwei-ershi|因为…而…|6|formal
+E: Formal: causa (因为/由于) y resultado introducido por 而 dentro de la misma oración.
+F: S + 因为/由于 + causa + 而 + V
+X: 他因为生病而缺席了会议。 = Faltó a la reunión por enfermedad.
+X: 不要因为一次失败而放弃。 = No te rindas por un solo fracaso.
+R: ✗ 因为…所以而… → no se combinan.
+C: 为…而… = finalidad: 为理想而奋斗 (luchar por un ideal).
+
+@g-wei-er|为…而… (finalidad)|6|formal
+E: «Por/para…» + acción introducida por 而, frecuente con verbos de esfuerzo.
+F: 为 + finalidad + 而 + V
+X: 我们为和平而努力。 = Nos esforzamos por la paz.
+X: 为梦想而奋斗|luchar por un sueño
+R: Omitir 而 con verbos bisílabos de esfuerzo suena incompleto.
+C: 为了…，… separa la finalidad en otra cláusula.
+
+@g-v-er-v|V + 而 + V (manera, literario)|6|formal
+E: 而 une una manera con la acción principal, o dos acciones en contraste.
+F: V1/Adj + 而 + V2
+X: 他笑而不答。 = Sonrió sin responder.
+X: 匆匆而过|pasar a toda prisa
+R: Usarlo en lengua oral.
+C: V着 + V (笑着说) es la versión oral.
+
+@g-ruo|若 · 倘若 · 假如 (si, formal)|6|formal
+E: Conjunciones condicionales escritas.
+F: 若/倘若/假如 + condición，(则/就) + …
+X: 若有问题，请及时联系。 = Si surge algún problema, contacte cuanto antes.
+X: 倘若明天下雨，比赛将推迟。 = Si mañana llueve, el partido se aplazará.
+R: Mezclarlos con 的话 coloquial.
+C: 如果/要是 en lengua oral.
+
+@g-buru-bijiao|不如 (no ser tan… como; más vale)|4|comparación
+E: A 不如 B = «A no es tan bueno como B». Al inicio de cláusula = «más vale».
+F: A + 不如 + B (+ Adj) · 不如 + V
+X: 我的汉语不如他好。 = Mi chino no es tan bueno como el suyo.
+X: 外面太冷了，不如在家看电影。 = Fuera hace mucho frío; mejor vemos una peli en casa.
+R: ✗ A 不如 B + Adj negativo (✗ 不如他差).
+C: 没有 + 那么 es la comparación neutra de inferioridad.
+
+@g-zhiyou-cai2|只有 vs 只要|4|conectores
+E: 只要…就 = condición suficiente («basta con»). 只有…才 = condición necesaria («solo si»).
+F: 只要 A，就 B · 只有 A，才 B
+X: 只要你努力，就能成功。 = Basta con que te esfuerces para triunfar.
+X: 只有努力，才能成功。 = Solo esforzándote triunfarás.
+R: ✗ 只有…就 / ✗ 只要…才.
+C: 除非…才 equivale a 只有…才.

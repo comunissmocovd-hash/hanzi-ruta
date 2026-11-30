@@ -1,0 +1,362 @@
+@g-cunxian|Oraciones de existencia y aparición (存现句)|4|estructuras
+E: Lugar o tiempo + verbo + complemento/着/了 + sujeto lógico indefinido. Presentan algo que existe, aparece o desaparece.
+F: Lugar + V着/V了/V来 + Num + N
+X: 墙上挂着一张地图。 = En la pared cuelga un mapa.
+X: 前面走过来一个人。 = Se acerca alguien por delante.
+R: ✗ 一个人走过来前面 → el lugar va al principio.
+R: Usar sustantivo definido: ✗ 墙上挂着那张地图.
+C: Lugar + 有 indica mera existencia; con V着 se describe cómo está.
+
+@g-v-zai|V + 在 / 到 / 给 (complemento de destino)|3|complementos
+E: Tras ciertos verbos, 在 indica dónde queda algo, 到 adónde llega y 给 a quién va dirigido.
+F: V + 在 + lugar · V + 到 + lugar/tiempo · V + 给 + persona
+X: 请把书放在桌子上。 = Pon el libro encima de la mesa.
+X: 我们聊到了深夜。 = Estuvimos charlando hasta tarde.
+R: ✗ 放书在桌子上 → ✓ 把书放在桌子上 / 书放在桌子上.
+C: 在 + lugar + V (actividad en un sitio) ≠ V + 在 + lugar (resultado: dónde queda).
+
+@g-dongliang|Cuantificadores verbales (次, 遍, 下, 趟, 顿, 场)|4|cantidad
+E: Cuentan acciones, no objetos. Cada uno tiene un matiz: 遍 de principio a fin, 趟 ida y vuelta, 顿 comidas o broncas, 场 eventos.
+F: V + Num + 次/遍/下/趟/顿/场
+X: 这部电影我看了两遍。 = Esta película la he visto dos veces (enteras).
+X: 他被老师批评了一顿。 = El profesor le echó una bronca.
+R: ✗ 我去了两个次 → los cuantificadores verbales no llevan 个.
+C: 一下 resta importancia; 一次 es neutro; 一遍 subraya que se completa.
+
+@g-le-dur|V + 了 + duración + 了: hasta ahora|3|aspecto
+E: Con dos 了, la duración sigue vigente («llevo… y continúa»). Con un solo 了, la acción terminó.
+F: V + 了 + duración + (O) + 了
+X: 我学了三年汉语了。 = Llevo tres años estudiando chino.
+X: 我学了三年汉语。 = Estudié chino tres años.
+R: Traducir «llevo» con 在: ✗ 我在学三年汉语.
+C: 已经 + V + 了 + duración + 了 refuerza la idea de «ya».
+
+@g-yijing|已经…了|2|aspecto
+E: 已经 (ya) suele ir acompañado de 了 al final o tras el verbo.
+F: S + 已经 + V/Adj + 了
+X: 天已经黑了。 = Ya ha oscurecido.
+X: 他已经走了。 = Ya se ha ido.
+R: ✗ 我已经吃 → falta 了.
+C: 还没 (todavía no) es su opuesto y no lleva 了.
+
+@g-cai-num|才 + cantidad: poco / tarde|4|adverbios
+E: Delante de una cifra, 才 indica que es menos de lo esperado («solo»); con tiempo, que algo ocurre tarde.
+F: 才 + Num · tiempo + 才 + V
+X: 他才十八岁。 = Solo tiene dieciocho años.
+X: 他十点才起床。 = No se levantó hasta las diez.
+R: ✗ 他十点才起床了 → 才 no lleva 了.
+C: 就 + tiempo = pronto; 才 + tiempo = tarde.
+
+@g-dou-le|都…了: ya (con énfasis)|4|adverbios
+E: 都 delante de una cifra o situación + 了 enfatiza «ya», a menudo con reproche o sorpresa.
+F: 都 + Num/situación + 了
+X: 都十二点了，快睡吧。 = Ya son las doce, acuéstate.
+X: 你都三十岁了，还不结婚？ = ¿Ya tienes treinta años y aún no te casas?
+R: Confundir con 都 «todos»: aquí no se refiere al sujeto.
+C: 已经…了 es neutro; 都…了 es emocional.
+
+@g-yidianr-ye|一点儿也/都不 · 一 + Clasif + 也/都不|4|negación
+E: Negación total: «nada en absoluto, ni uno». 一 + clasificador + N + 也/都 + 不/没.
+F: 一点儿 + 也/都 + 不/没 + V/Adj · 一 + Clasif + (N) + 也 + 没 + V
+X: 我一点儿也不累。 = No estoy nada cansado.
+X: 教室里一个人也没有。 = En el aula no hay ni una persona.
+R: ✗ 我不一点儿累 → la estructura va antes del verbo.
+C: Con interrogativos: 什么也不想吃 (no quiero comer nada).
+
+@g-wh-quan|Interrogativos universales: 什么都 / 谁都 / 哪儿都|4|estructuras
+E: Interrogativo + 都/也 = «todo, todos, en todas partes»; en negativo, «nada, nadie, en ningún sitio».
+F: 什么/谁/哪儿/怎么 + 都/也 + (不/没) + V
+X: 他什么都吃。 = Come de todo.
+X: 我哪儿也不想去。 = No quiero ir a ningún sitio.
+R: ✗ 他吃什么都 → el interrogativo va delante de 都.
+C: 什么 sin 都 en negativa = «nada especial»: 没什么问题.
+
+@g-wh-corr|Interrogativos correlativos (想吃什么就吃什么)|5|estructuras
+E: El mismo interrogativo aparece dos veces, la segunda introducida por 就: «lo que quieras», «quien sea… ese…».
+F: V1 + 什么/谁/哪儿 + 就 + V2 + 什么/谁/哪儿
+X: 你想吃什么就点什么。 = Pide lo que quieras.
+X: 谁先到谁买票。 = El que llegue primero compra las entradas.
+R: Omitir el segundo interrogativo: ✗ 你想吃什么就点.
+C: Equivale a relativos españoles «lo que, quien, donde» indefinidos.
+
+@g-bushi-ershi|不是…而是…|4|conectores
+E: Corrige: «no es A, sino B».
+F: 不是 + A，而是 + B
+X: 他不是不想来，而是没有时间。 = No es que no quiera venir, sino que no tiene tiempo.
+X: 问题不是钱，而是时间。 = El problema no es el dinero, sino el tiempo.
+R: ✗ 不是…但是… → para «sino» se usa 而是.
+C: 不是…就是… = «o A o B» (una de dos).
+
+@g-bushi-jiushi|不是…就是…|4|conectores
+E: Presenta dos posibilidades excluyentes, sin más opciones: «si no es A, es B».
+F: 不是 + A，就是 + B
+X: 他周末不是睡觉就是玩游戏。 = Los fines de semana o duerme o juega.
+X: 这几天不是刮风就是下雨。 = Estos días, si no sopla viento, llueve.
+R: Confundirlo con 不是…而是 (corrección).
+C: 要么…要么 propone alternativas a elegir.
+
+@g-yaome|要么…要么…|5|conectores
+E: Plantea una elección obligada entre dos opciones: «o… o…».
+F: 要么 + A，要么 + B
+X: 要么你来，要么我去。 = O vienes tú o voy yo.
+X: 要么现在走，要么别走了。 = O nos vamos ahora o no nos vamos.
+R: Usar 或者 para una disyuntiva tajante resta fuerza.
+C: 或者…或者 es más neutro y no implica obligación de elegir.
+
+@g-ji-you|既…又/也…|4|conectores
+E: Une dos cualidades o acciones del mismo sujeto: «tanto… como…».
+F: S + 既 + A + 又/也 + B
+X: 她既聪明又漂亮。 = Es tan lista como guapa.
+X: 这样做既省钱又省时间。 = Así se ahorra dinero y tiempo.
+R: ✗ 既她聪明 → 既 va tras el sujeto.
+C: 又…又 es más oral; 既…又 algo más formal.
+
+@g-you-you|又…又…|3|conectores
+E: Coordina dos adjetivos o verbos que se dan a la vez: «y además».
+F: 又 + A + 又 + B
+X: 这家饭馆的菜又便宜又好吃。 = La comida de este restaurante es barata y rica.
+X: 孩子们又唱又跳。 = Los niños cantan y bailan.
+R: Mezclar valoraciones opuestas: ✗ 又好又贵 → para contraste, usa 虽然…但是.
+C: 又 solo = «otra vez» (pasado).
+
+@g-yifangmian|一方面…另一方面…|5|conectores
+E: Presenta dos aspectos de una misma cuestión.
+F: 一方面 + A，另一方面 + B
+X: 一方面我想出国，另一方面又舍不得家人。 = Por un lado quiero irme al extranjero; por otro, me da pena dejar a mi familia.
+X: 这个政策一方面能保护环境，另一方面能创造就业。 = Esta política protege el medio ambiente y, a la vez, crea empleo.
+R: ✗ 一方面…另方面 → falta 一: 另一方面.
+C: 首先…其次 ordena argumentos; 一方面…另一方面 los contrapone o complementa.
+
+@g-shouxian|首先…其次…最后…|4|conectores
+E: Ordena argumentos o pasos en discurso estructurado.
+F: 首先…，其次…，然后/再次…，最后…
+X: 首先要选好专业，其次要找好学校。 = En primer lugar hay que elegir carrera y, en segundo, universidad.
+X: 最后，我想感谢大家。 = Por último, quiero daros las gracias.
+R: Abusar de 首先 en conversación cotidiana suena forzado.
+C: 第一…第二… es equivalente y más enumerativo.
+
+@g-ranhou-houlai|然后 vs 后来|4|conectores
+E: 然后 = «luego, a continuación» (cualquier tiempo, secuencia inmediata). 后来 = «más tarde, con el tiempo», solo pasado.
+F: …，然后… · 后来…
+X: 我们先吃饭，然后去散步。 = Primero comemos y luego paseamos.
+X: 他们大学时认识，后来结婚了。 = Se conocieron en la universidad y más tarde se casaron.
+R: ✗ 明天我们后来去 → para el futuro: 以后/然后.
+C: 以后 = «en el futuro, después de».
+
+@g-yiqian-congqian|以前 vs 从前 vs 原来|4|tiempo
+E: 以前: «antes» (general). 从前: «antaño», tono narrativo (cuentos). 原来: «al principio, originalmente» o descubrimiento («así que…»).
+F: 以前/从前/原来 + oración
+X: 我以前不喜欢吃辣的。 = Antes no me gustaba el picante.
+X: 原来你也在这儿！ = ¡Anda, tú también estás aquí!
+R: ✗ 三年从前 → «hace tres años» = 三年以前/三年前.
+C: 本来 también = «en principio», pero no expresa descubrimiento.
+
+@g-gang-gangcai|刚 vs 刚才|4|adverbios
+E: 刚 es adverbio: «acabar de» (va delante del verbo y no lleva 了 final). 刚才 es sustantivo temporal: «hace un momento» (puede ir al principio).
+F: S + 刚 + V · 刚才 + S + V + 了
+X: 我刚到家。 = Acabo de llegar a casa.
+X: 刚才有人给你打电话了。 = Hace un rato te llamó alguien.
+R: ✗ 我刚到家了 → sin 了 final.
+R: ✗ 刚我到家 → 刚 va tras el sujeto.
+C: 刚 puede referirse a hace días (他刚结婚); 刚才 solo a minutos.
+
+@g-zheng-zai|正 vs 在 vs 正在|3|aspecto
+E: Los tres marcan acción en curso. 正 subraya el momento exacto; 在 la continuidad; 正在 ambas cosas.
+F: S + 正/在/正在 + V (+ 呢)
+X: 我正要出门，你就来了。 = Justo iba a salir cuando llegaste.
+X: 他最近在学开车。 = Últimamente está aprendiendo a conducir.
+R: ✗ 他正学开车三个月 → no se combina con duración.
+C: 一直在 = «todo el rato»; 正好 = «justo, oportunamente».
+
+@g-changchang|常常 vs 经常 vs 往往|4|adverbios
+E: 常常 y 经常: «a menudo» (también futuro e imperativo). 往往: «suele ocurrir que», solo para regularidades observadas, con condiciones.
+F: S + 常常/经常 + V · (condición) + 往往 + V
+X: 你要常常锻炼。 = Tienes que hacer ejercicio a menudo.
+X: 周末这里往往人很多。 = Los fines de semana esto suele llenarse.
+R: ✗ 你要往往来 → 往往 no sirve para peticiones.
+C: 不常 = «no suele»; con 往往 no se usa negación delante.
+
+@g-yizhi-yixiang|一直 vs 一向|5|adverbios
+E: 一直: «sin parar, todo el tiempo» (también recto). 一向: «siempre ha sido así» (rasgos habituales).
+F: 一直 + V · 一向 + Adj/V habitual
+X: 雨一直下到晚上。 = Llovió sin parar hasta la noche.
+X: 他一向很准时。 = Siempre ha sido puntual.
+R: ✗ 一向往前走 → para dirección: 一直.
+C: 从来 se usa sobre todo con negación (从来不).
+
+@g-zhongyu-zuihou|终于 vs 最后|4|adverbios
+E: 终于: «por fin», tras espera o esfuerzo (adverbio). 最后: «al final, el último» (también sustantivo y adjetivo).
+F: S + 终于 + V + 了 · 最后 + oración
+X: 等了一个小时，车终于来了。 = Tras una hora de espera, por fin llegó el autobús.
+X: 他是最后一个离开的。 = Fue el último en irse.
+R: ✗ 终于一个 → 终于 no modifica sustantivos.
+C: 最终 = «finalmente» (formal).
+
+@g-mashang|马上 / 立刻 / 立即|3|adverbios
+E: Todos significan «enseguida». 马上 es oral y puede referirse a un futuro cercano; 立刻 y 立即 marcan reacción inmediata (立即, formal).
+F: 马上/立刻/立即 + V
+X: 我马上就来。 = Voy enseguida.
+X: 听到消息，他立刻出发了。 = Al oír la noticia, salió de inmediato.
+R: 马上 + 就 es habitual; ✗ 立刻就要 + futuro lejano.
+C: 赶紧/赶快 = «a toda prisa» (urgencia, a menudo imperativo).
+
+@g-chadianr|差点儿 (casi)|4|adverbios
+E: 差点儿 = «por poco». Con hechos no deseados, 差点儿 y 差点儿没 significan lo mismo: no ocurrió.
+F: 差点儿 (+ 没) + V
+X: 我差点儿迟到。 = Por poco llego tarde.
+X: 他差点儿没摔倒。 = Por poco se cae (no se cayó).
+R: Con hechos deseados la diferencia importa: 差点儿考上 (no aprobó) vs 差点儿没考上 (aprobó por los pelos).
+C: 几乎 = «casi» más formal y también con cantidades (几乎所有人).
+
+@g-jihu|几乎|4|adverbios
+E: «Casi». Puede modificar verbos, adjetivos y cantidades.
+F: 几乎 + V/Adj · 几乎 + 所有/每个/都
+X: 几乎每个人都知道这件事。 = Casi todo el mundo lo sabe.
+X: 我几乎忘了。 = Casi lo olvido.
+R: ✗ 几乎没有人 vs ✗ 几乎没人不知道 (doble negación correcta, pero cuidado con el sentido).
+C: 差不多 = «más o menos, casi» (más oral y también adjetivo: 差不多大).
+
+@g-youqi-tebie|尤其 vs 特别|4|adverbios
+E: 尤其 destaca un elemento dentro de un grupo («sobre todo»). 特别 puede ser «muy» o «especialmente».
+F: …，尤其(是) + elemento · 特别 + Adj
+X: 我喜欢水果，尤其是芒果。 = Me gusta la fruta, sobre todo el mango.
+X: 今天特别热。 = Hoy hace muchísimo calor.
+R: ✗ 今天尤其热 sin grupo de comparación suena raro.
+C: 特别 también es adjetivo (特别的礼物); 尤其 no.
+
+@g-ting|挺…的 (bastante)|3|adverbios
+E: Coloquial: «bastante, muy». Suele llevar 的 al final.
+F: 挺 + Adj/V psicológico + (的)
+X: 这个地方挺漂亮的。 = Este sitio es bastante bonito.
+X: 我挺喜欢他的。 = Me cae bastante bien.
+R: ✗ 挺不好 suena raro; usa 不太好.
+C: Grado: 有点儿 < 比较 < 挺 < 很 < 非常 < 特别 < 极了.
+
+@g-bi-grado|Comparación con grado: 比…多了 / 一点儿 / 得多|3|comparación
+E: Tras el adjetivo de una comparación con 比 se indica la diferencia: 一点儿 (algo), 多了/得多 (mucho), o una cantidad exacta. Nunca 很 o 非常.
+F: A 比 B + Adj + 一点儿/得多/多了/cantidad
+X: 今天比昨天冷多了。 = Hoy hace mucho más frío que ayer.
+X: 他比我大三岁。 = Es tres años mayor que yo.
+R: ✗ 他比我很高 → ✓ 他比我高得多 / 他比我还高.
+C: Antes del adjetivo solo caben 更 y 还 (更高, 还高).
+
+@g-bubi|A 不比 B + Adj|5|comparación
+E: No es lo contrario de 比: significa «A no es más… que B» (más o menos igual), y a menudo rebate una opinión.
+F: A + 不比 + B + Adj
+X: 我不比你差。 = No soy peor que tú.
+X: 这里的菜不比北京的贵。 = La comida aquí no es más cara que en Pekín.
+R: Usarlo para «A es menos que B» → ✓ A 没有 B + Adj.
+C: 没有 = inferioridad; 不比 = refutación de superioridad.
+
+@g-genbi|和/跟…相比 · 跟…比起来|5|comparación
+E: Introducen el término de comparación al principio de la oración, con registro más formal.
+F: 和/跟/与 + B + 相比/比起来，A + …
+X: 和去年相比，今年的收入增加了。 = En comparación con el año pasado, los ingresos han aumentado.
+X: 跟北京比起来，上海更潮湿。 = Comparado con Pekín, Shanghái es más húmedo.
+R: ✗ 相比和去年 → la preposición va primero.
+C: 比起 + B 来 es otra variante: 比起坐车来，我更喜欢走路.
+
+@g-zui|最: superlativo|2|comparación
+E: 最 + adjetivo o verbo psicológico = «el más». El ámbito se indica con 在…里/中 o con un grupo.
+F: (ámbito) + 最 + Adj/V
+X: 他是我们班最高的。 = Es el más alto de la clase.
+X: 我最喜欢秋天。 = Lo que más me gusta es el otoño.
+R: ✗ 最高的在我们班 → el ámbito va delante.
+C: 第一 = el primero; 最 + 好 + V = «lo mejor es…» (你最好早点儿来).
+
+@g-xiang-yiyang|像…一样 / 似的|4|comparación
+E: Comparación por semejanza («como…»). 似的 es más oral y va al final.
+F: 像 + B + 一样 (+ Adj/V) · 像 + B + 似的
+X: 她笑得像花一样美。 = Su sonrisa es bella como una flor.
+X: 他高兴得像个孩子似的。 = Está contento como un niño.
+R: ✗ 像…一样似的 → no se combinan.
+C: 好像 = «parece que» (suposición), no comparación física.
+
+@g-you-name|A 有 B 那么/这么 + Adj|4|comparación
+E: Pregunta o afirma si A alcanza el grado de B. Suele usarse en preguntas y negaciones.
+F: A + (没)有 + B + 那么/这么 + Adj
+X: 你弟弟有你这么高吗？ = ¿Tu hermano es tan alto como tú?
+X: 这里没有北京那么冷。 = Aquí no hace tanto frío como en Pekín.
+R: ✗ 有比 → no se combinan 有 y 比.
+C: 跟…一样 = igualdad; 没有…那么 = inferioridad.
+
+@g-chabuduo|差不多 (casi, más o menos)|3|comparación
+E: Adverbio (casi), adjetivo (similar) o predicado (suficiente).
+F: 差不多 + V/Num · A 跟 B 差不多
+X: 我们俩差不多高。 = Somos más o menos igual de altos.
+X: 作业差不多做完了。 = Los deberes ya casi están.
+R: ✗ 差不多一样 es redundante pero se oye; mejor 差不多.
+C: 几乎 es más formal y no funciona como adjetivo.
+
+@g-yi-bi-yi|一 + Clasif + 比 + 一 + Clasif|5|comparación
+E: Progresión: «cada vez más», comparando cada unidad con la anterior.
+F: 一天比一天 / 一年比一年 + Adj
+X: 天气一天比一天冷。 = Cada día hace más frío.
+X: 他的汉语一年比一年好。 = Su chino mejora año tras año.
+R: ✗ 一天比一天很冷 → sin 很.
+C: 越来越 es equivalente y más frecuente.
+
+@g-yuelai|越来越 + Adj · V得越来越|3|comparación
+E: Variante con complemento de grado: la progresión afecta a cómo se hace algo.
+F: S + V + 得 + 越来越 + Adj
+X: 他跑得越来越快。 = Corre cada vez más rápido.
+X: 你说得越来越好了。 = Hablas cada vez mejor.
+R: ✗ 越来越跑快 → la progresión va en el complemento.
+C: 越…越 relaciona dos variables.
+
+@g-adv-orden|Orden de los adverbios|4|adverbios
+E: Cuando se acumulan, el orden típico es: tiempo → modales/actitud → frecuencia/alcance (也, 都, 常) → negación → manera → verbo.
+F: S + 已经/也/都/常 + 不/没 + 能/会 + adv. de manera + V
+X: 我们也都不太喜欢。 = A nosotros tampoco nos gusta mucho.
+X: 他已经不常来了。 = Ya no viene a menudo.
+R: ✗ 我们都也 → ✓ 也都.
+R: ✗ 不都 vs 都不: 不都 = no todos; 都不 = ninguno.
+C: La posición de la negación cambia el sentido: 不常 (no a menudo) vs 常不 (a menudo no).
+
+@g-bu-dou|都不 vs 不都|4|negación
+E: 都不 = «ninguno»; 不都 = «no todos». El alcance de la negación depende del orden.
+F: S + 都不 + V · S + 不都 + V
+X: 他们都不是学生。 = Ninguno de ellos es estudiante.
+X: 他们不都是学生。 = No todos son estudiantes.
+R: Traducir «no todos» como 都不.
+C: Lo mismo con 很不 (muy poco) / 不很 (no muy) y 太不 / 不太.
+
+@g-mei-hai|还没(有)…呢|3|negación
+E: «Todavía no». Suele terminar con 呢 y nunca con 了.
+F: S + 还没(有) + V + (呢)
+X: 我还没吃饭呢。 = Todavía no he comido.
+X: 他还没到。 = Aún no ha llegado.
+R: ✗ 我还没吃饭了 → sin 了.
+C: 不再 = «ya no» (decisión); 不…了 = cambio a negativo.
+
+@g-buzai|不再 vs 再也不|5|negación
+E: 不再 = «ya no» (neutro, a menudo formal). 再也不 = «nunca más» (enfático, emocional). 再也没 + V + 过 para el pasado.
+F: 不再 + V · 再也不 + V · 再也没 + V + 过
+X: 他不再抽烟了。 = Ya no fuma.
+X: 我再也不相信他了。 = No volveré a creerle nunca.
+R: ✗ 再不也 → orden: 再也不.
+C: 不…了 también = «ya no» (cambio): 我不去了.
+
+@g-shuangfou|Doble negación (不得不, 不能不, 没有…不)|5|negación
+E: Dos negaciones producen afirmación reforzada: obligación (不得不), deber (不能不), universalidad (没有人不…).
+F: 不得不/不能不/不会不 + V · 没有 + N + 不 + V
+X: 天太晚了，我不得不走了。 = Es muy tarde, no tengo más remedio que irme.
+X: 没有人不喜欢她。 = No hay nadie a quien no le guste.
+R: ✗ 不得不不 → no se apilan más negaciones.
+C: 非…不可 expresa también necesidad absoluta.
+
+@g-feibuke|非…不可|5|énfasis
+E: «Tener que, a toda costa» o «inevitablemente». A veces se omite 不可 en lengua oral (非要…).
+F: 非 + V/oración + 不可
+X: 这件事非你去不可。 = Esto tienes que ir tú, sí o sí.
+X: 你这样下去非生病不可。 = Si sigues así, vas a acabar enfermando.
+R: ✗ 非不可去 → el verbo va entre 非 y 不可.
+C: 不得不 = obligación por circunstancias; 非…不可 = necesidad tajante o voluntad.
+
+@g-bu-bu|不…不… (sin… no…)|5|estructuras
+E: Dos negaciones en paralelo expresan condición (si no A, no B) o «ni A ni B» con adjetivos opuestos.
+F: 不 + V1 + 不 + V2 · 不 + Adj1 + 不 + Adj2
+X: 不见不散。 = No me voy hasta que vengas.
+X: 这双鞋不大不小，正合适。 = Estos zapatos ni grandes ni pequeños, perfectos.
+R: Interpretarlo siempre como «ni… ni»: con verbos suele ser condicional.
+C: 非…不 es más enfático; 不A不B con adjetivos = término medio justo.

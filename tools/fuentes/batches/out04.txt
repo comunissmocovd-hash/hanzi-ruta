@@ -1,0 +1,250 @@
+1000|blando; suave|adj.ta|这个沙发很软。|Este sofá es muy blando.
+1001|visitar (oficialmente); entrevistar|cmn.in|总统访问了中国。|El presidente visitó China.|v:t;;访问 + lugar/persona
+1002|bosque|nat.ge|森林里有很多动物。|En el bosque hay muchos animales.
+1003|amistoso|emo.ca|这里的人很友好。|Aquí la gente es muy amable.
+1004|probar (comida)|com.pl|你尝尝这个菜。|Prueba este plato.|v:t;;尝 + O; 尝尝 / 尝一尝
+1005|cien millones|tie.nu|中国有十四亿人。|China tiene 1.400 millones de habitantes.
+1006|diálogo; dialogar|cmn.ha|请读一下这段对话。|Lee este diálogo, por favor.
+1007|recoger; ordenar|cas.ta|快收拾一下房间。|Ordena la habitación ya.|v:t;好,干净;收拾 + O
+1008|emisión; radio|cul.ar|我每天听广播。|Escucho la radio cada día.
+1009|gradualmente|gra.ad|天气逐渐变冷了。|El tiempo se va enfriando poco a poco.
+1010|llave|cas.ob|我找不到钥匙了。|No encuentro las llaves.
+1011|ácido; agrio; agujetas|com.sa|这个橙子很酸。|Esta naranja está muy ácida.
+1012|contaminar; contaminación|nat.ec|这条河被污染了。|Este río está contaminado.|v:t;;污染 + 环境
+1013|temperatura|nat.cl|今天温度很高。|Hoy la temperatura es muy alta.
+1014|solitario|emo.ne|一个人在国外很孤单。|Uno se siente solo en el extranjero.
+1015|bebida|com.re|你想喝什么饮料？|¿Qué quieres beber?
+1016|ancho|adj.ta|这条路很宽。|Esta calle es muy ancha.
+1017|por ejemplo|gra.cj|我喜欢运动，例如游泳和跑步。|Me gusta el deporte, por ejemplo nadar y correr.
+1018|felicitar|cmn.in|祝贺你考上大学！|¡Enhorabuena por entrar en la universidad!|v:t;;祝贺 + persona
+1019|criticar; crítica|cmn.ha|老师批评了他。|El profesor le regañó.|v:t;;批评 + persona
+1020|dar importancia a|emo.ac|我们很重视这个问题。|Damos mucha importancia a este asunto.|v:t;;重视 + O
+1021|crecer; aumentar|eco.me|收入增长了百分之十。|Los ingresos crecieron un diez por ciento.|v:i;;增长 + porcentaje
+1022|opuesto; al contrario|abs.re|结果和我想的相反。|El resultado fue lo contrario de lo que pensaba.
+1023|levantar (entre varios)|mov.ma|我们一起把桌子抬过去。|Llevemos la mesa entre todos.|v:t;起,起来;抬 + 头/O
+1024|idea; plan|est.me|这是个好主意！|¡Es una buena idea!
+1025|ampliar|abs.ac|公司扩大了规模。|La empresa amplió su escala.|v:t;;扩大 + O
+1026|prima; bonificación|tra.of|年底有奖金。|A final de año hay paga extra.
+1027|sal|com.al|汤里放点儿盐。|Echa un poco de sal a la sopa.
+1028|encontrarse mal; sufrir|sal.en|我胃有点儿难受。|Tengo el estómago un poco revuelto.
+1029|etnia; nación|soc.pr|中国有五十六个民族。|China tiene 56 etnias.
+1030|vuelo|via.tr|我的航班推迟了。|Mi vuelo se ha retrasado.
+1031|de vez en cuando|gra.ad|我偶尔喝点儿酒。|De vez en cuando bebo un poco.
+1032|cita|fam.pa|今晚我有一个约会。|Esta noche tengo una cita.
+1033|no poder soportar|emo.ne|这么热，我受不了了。|Con este calor, no lo aguanto.
+1034|grueso|adj.ta|这本书很厚。|Este libro es muy gordo.
+1035|enfermera|sal.ho|护士给我打针。|La enfermera me pone una inyección.
+1036|visitar (lugar)|via.tu|我们参观了博物馆。|Visitamos el museo.|v:t;;参观 + lugar
+1037|de paso|gra.ad|你去超市，顺便帮我买瓶水。|Ya que vas al súper, cómprame una botella de agua.
+1038|amistad|fam.am|祝我们的友谊长久。|Por una larga amistad.
+1039|torpe; tonto|emo.ca|我真笨！|¡Qué torpe soy!
+1040|sofá|cas.vi|他坐在沙发上看电视。|Ve la tele sentado en el sofá.
+1041|paciente; paciencia|emo.ca|她对孩子很有耐心。|Tiene mucha paciencia con los niños.
+1042|bromear|cmn.ha|别开玩笑了。|Déjate de bromas.|v:is;;跟 + persona + 开玩笑 / 开个玩笑
+1043|reflejar; informar|abs.re|这本书反映了社会问题。|Este libro refleja problemas sociales.|v:t;;反映 + O
+1044|planta|nat.an|阳台上有很多植物。|En el balcón hay muchas plantas.
+1045|cuaderno; portátil|edu.es|我买了一个笔记本。|Compré un cuaderno.
+1046|enfrente|ciu.es|银行在学校对面。|El banco está enfrente de la escuela.
+1047|tarjeta de crédito|din.pa|可以用信用卡吗？|¿Se puede pagar con tarjeta?
+1048|adelgazar|sal.de|我在减肥。|Estoy a dieta.|v:is;;减肥 / 减了五公斤肥 (raro)
+1049|en segundo lugar|gra.cj|首先……，其次……|En primer lugar…, en segundo lugar…
+1050|llamar (golpear la puerta); tocar|mov.ma|有人在敲门。|Alguien llama a la puerta.|v:t;;敲 + 门
+1051|genio; temperamento|emo.ca|他脾气很大。|Tiene mal genio.
+1052|traducir; traductor|edu.ap|请把这句话翻译成中文。|Traduce esta frase al chino.|v:t;成;把 + O + 翻译成 + idioma
+1053|preocupación; agobio|emo.ne|别为小事烦恼。|No te agobies por tonterías.
+1054|característica|abs.ge|这个城市的特点是什么？|¿Cuál es la característica de esta ciudad?
+1055|a menudo (tendencia)|gra.ad|周末往往人很多。|Los fines de semana suele haber mucha gente.|n:往往 describe regularidades; 常常 también vale para el futuro.
+1056|paisaje|via.tu|这里的风景很美。|El paisaje aquí es precioso.
+1057|chiste; reírse de|cul.oc|他讲了一个笑话。|Contó un chiste.
+1058|océano|nat.ge|地球表面大部分是海洋。|La mayor parte de la superficie terrestre es océano.
+1059|ventana|cas.vi|请打开窗户。|Abre la ventana, por favor.
+1060|no solo (不但…而且)|gra.cj|他不但会唱歌，而且会跳舞。|No solo canta, también baila.
+1061|sustituir|abs.ac|今天我代替他上课。|Hoy le sustituyo en clase.|v:t;;A 代替 B
+1062|muebles|cas.vi|我们买了新家具。|Compramos muebles nuevos.
+1063|clasificador de árboles, plantas|tie.cl|一棵树|un árbol
+1064|consultar; hablar de|cmn.ha|我们商量一下吧。|Hablémoslo.|v:t;好;跟 + persona + 商量
+1065|león|nat.an|狮子是森林之王。|El león es el rey de la selva.
+1066|un poco|gra.ad|请稍微等一下。|Espera un momentito.
+1067|sudor|cue.pa|他出了很多汗。|Ha sudado mucho.
+1068|carecer de|abs.re|我们缺少经验。|Nos falta experiencia.|v:t;;缺少 + O
+1069|leer; lectura|edu.ap|阅读可以提高汉语水平。|Leer mejora el nivel de chino.|v:t;;阅读 + texto
+1070|pobre|soc.pr|他小时候家里很穷。|De niño su familia era muy pobre.
+1071|arreglarse; vestir|cue.ro|她打扮得很漂亮。|Se ha arreglado muy guapa.|v:t;;打扮 + persona
+1072|asiento|via.tr|这个座位有人吗？|¿Está ocupado este asiento?
+1073|capital (ciudad)|soc.go|北京是中国的首都。|Pekín es la capital de China.
+1074|sorprenderse|emo.ne|听到这个消息，大家都很吃惊。|Todos se sorprendieron con la noticia.
+1075|de repente|gra.ad|他忽然站了起来。|De repente se levantó.
+1076|envidiar; admirar|emo.ne|我很羡慕你。|Te envidio.|v:t;;羡慕 + persona
+1077|inscribirse|edu.es|我报名参加了比赛。|Me inscribí en la competición.|v:is;;报名 + 参加 / 报了名
+1078|sucio|adj.va|你的衣服脏了。|Tu ropa está sucia.|p:zāng
+1079|extremadamente|gra.ad|这个问题极其重要。|Este asunto es sumamente importante.
+1080|diario (personal)|cul.ar|我每天写日记。|Escribo un diario cada día.
+1081|compadecer; empatizar|emo.po|我很同情他。|Le compadezco mucho.|v:t;;同情 + persona
+1082|pasear; curiosear|din.ti|我们去逛商店吧。|Vamos a mirar tiendas.|v:t;完;逛 + 街/商店
+1083|resumir; balance|tra.of|请总结一下今天的会议。|Haz un resumen de la reunión de hoy.|v:t;;总结 + 经验
+1084|molestar|cmn.in|对不起，打扰一下。|Perdone que le moleste.|v:t;;打扰 + persona
+1085|humor; humorístico|emo.ca|他很幽默。|Es muy gracioso.
+1086|malentendido; malinterpretar|cmn.ha|你误会我了。|Me has malinterpretado.|v:t;;误会 + persona
+1087|sentirlo; disculparse|cmn.in|很抱歉，我来晚了。|Siento llegar tarde.
+1088|maestro (artesano); trato a obreros, taxistas|tra.pr|师傅，去机场。|Maestro, al aeropuerto, por favor.
+1089|clasificador de flores, nubes|tie.cl|一朵花|una flor
+1090|espejo|cas.ob|她在照镜子。|Se está mirando al espejo.
+1091|cualificado; aprobar|edu.es|产品质量合格。|La calidad del producto cumple el estándar.
+1092|pariente|fam.mi|春节我去看亲戚。|En Año Nuevo visito a mis parientes.
+1093|fuerza física|cue.pa|他力气很大。|Tiene mucha fuerza.
+1094|defecto|emo.ca|每个人都有缺点。|Todo el mundo tiene defectos.
+1095|fumar|sal.de|这里不能抽烟。|Aquí no se puede fumar.|v:is;;抽烟 / 抽了一支烟
+1096|despegar|via.tr|飞机马上就要起飞了。|El avión va a despegar enseguida.|v:i;;O + 起飞
+1097|tenis|cul.oc|我们去打网球吧。|Vamos a jugar al tenis.
+1098|tigre|nat.an|老虎很危险。|Los tigres son peligrosos.
+1099|ir en (vehículo, formal)|via.tr|请乘坐地铁二号线。|Tome la línea 2 del metro.|v:t;;乘坐 + vehículo
+1100|honrado|emo.ca|他是一个诚实的人。|Es una persona honrada.
+1101|reunirse; congregarse|cmn.in|我们八点在门口集合。|Nos reunimos a las ocho en la entrada.|v:i;;在 + lugar + 集合
+1102|nieto (hijo del hijo)|fam.mi|爷爷很爱他的孙子。|El abuelo quiere mucho a su nieto.
+1103|virtud; ventaja|emo.ca|他的优点是很认真。|Su virtud es ser muy concienzudo.
+1104|mono|nat.an|猴子很聪明。|Los monos son muy listos.
+1105|no dar tiempo|tie.ti|太晚了，来不及了。|Es demasiado tarde, no da tiempo.
+1106|general; extendido|adj.va|这种现象很普遍。|Este fenómeno es muy común.
+1107|entrada|ciu.ed|入口在那边。|La entrada está por allí.
+1108|hacer horas extra|tra.of|我今天要加班。|Hoy tengo que hacer horas extra.|v:is;;加班 / 加了三天班
+1109|animado; bullicioso|adj.va|春节的时候很热闹。|En Año Nuevo hay mucho ambiente.
+1110|pasear|sal.de|晚饭后我们去散步。|Después de cenar vamos a pasear.|v:is;;散步 / 散了一会儿步
+1111|orden; secuencia|abs.ge|请按顺序排队。|Haced cola por orden.
+1112|perezoso|emo.ca|他太懒了。|Es demasiado vago.
+1113|médico (coloquial)|sal.ho|大夫，我头疼。|Doctor, me duele la cabeza.|p:dàifu
+1114|puntual|tra.of|他每天准时上班。|Llega puntual al trabajo cada día.
+1115|caja|cas.ob|盒子里有什么？|¿Qué hay en la caja?
+1116|satisfecho de sí; ufano|emo.ac|他考了第一，很得意。|Quedó primero y está muy ufano.
+1117|cortesía; educado|emo.ca|这个孩子很有礼貌。|Este niño es muy educado.
+1118|aplazar|tra.ge|会议推迟到明天。|La reunión se aplaza hasta mañana.|v:t;;推迟 + 到 + tiempo
+1119|galleta|com.al|我买了一包饼干。|Compré un paquete de galletas.
+1120|lengua china (escrita)|edu.ap|你的中文很好。|Tu chino es muy bueno.
+1121|sexo; género|fam.vi|请填写姓名和性别。|Rellena nombre y sexo.
+1122|calcetines|cue.ro|一双袜子|un par de calcetines
+1123|clima|nat.cl|这里的气候很温和。|Aquí el clima es suave.
+1124|toalla|cas.ob|这条毛巾很软。|Esta toalla es muy suave.
+1125|aplaudir|cul.ar|观众热烈鼓掌。|El público aplaudió con entusiasmo.|v:is;;鼓掌 / 鼓了半天掌
+1126|botella|cas.ob|瓶子里没有水了。|No queda agua en la botella.
+1127|fax|tec.in|请把文件传真给我。|Envíame el documento por fax.
+1128|tímido; avergonzado|emo.ca|她很害羞。|Es muy tímida.
+1129|dar la mano|cmn.in|他们握手了。|Se dieron la mano.|v:is;;跟 + persona + 握手
+1130|dar tiempo; llegar a tiempo|tie.ti|现在走还来得及。|Si nos vamos ya, llegamos.
+1131|toser; tos|sal.en|他咳嗽得很厉害。|Tose muchísimo.|v:i;;咳嗽 + 得…
+1132|estudiante de posgrado|edu.es|她是北京大学的研究生。|Es estudiante de máster en la Universidad de Pekín.
+1133|viaje de trabajo|tra.of|我下周去上海出差。|La semana que viene voy de viaje de trabajo a Shanghái.|v:is;;去 + lugar + 出差 / 出了一趟差
+1134|a la hora; puntualmente|gra.ad|请按时吃药。|Toma la medicina a sus horas.
+1135|derramar lágrimas|emo.ne|她感动得流泪了。|Se emocionó hasta las lágrimas.|v:is;;流泪 / 流下了眼泪
+1136|salado|com.sa|这个菜太咸了。|Este plato está demasiado salado.
+1137|gasolinera|via.tr|附近有加油站吗？|¿Hay una gasolinera cerca?
+1138|ahorrar; economizar|nat.ec|我们要节约用水。|Debemos ahorrar agua.|v:t;;节约 + 用水/时间
+1139|contratar; oferta de empleo|tra.of|公司在招聘新员工。|La empresa está contratando personal.|v:t;;招聘 + puesto
+1140|vivaz; animado|emo.ca|这个女孩很活泼。|Esta niña es muy vivaracha.
+1141|seco|nat.cl|北京的冬天很干燥。|El invierno de Pekín es muy seco.
+1142|visado|via.tu|我的签证下来了。|Me han concedido el visado.
+1143|templado; cálido|nat.cl|今天很暖和。|Hoy hace una temperatura agradable.
+1144|imprimir|tra.of|请帮我打印这个文件。|Imprímeme este documento, por favor.|v:t;出来;打印 + documento
+1145|campo; zona rural|soc.pr|他在农村长大。|Creció en el campo.
+1146|ordenar en fila; disponer|abs.ac|按字母顺序排列。|Ordenar alfabéticamente.|v:t;;按 + criterio + 排列
+1147|estrecho|adj.ta|这条路太窄了。|Esta calle es demasiado estrecha.
+1148|acumular|abs.ac|他积累了很多经验。|Ha acumulado mucha experiencia.|v:t;;积累 + 经验/知识
+1149|ordenado; pulcro|adj.va|书放得很整齐。|Los libros están bien ordenados.
+1150|formulario; tabla|tra.of|请填一下这张表格。|Rellena este formulario.
+1151|elogiar|cmn.ha|老师表扬了我。|El profesor me felicitó.|v:t;;表扬 + persona
+1152|máster|edu.es|我在读硕士。|Estoy haciendo un máster.
+1153|pasta de dientes|cas.ob|牙膏用完了。|Se ha acabado la pasta de dientes.
+1154|la Gran Muralla|via.tu|我爬过长城。|He subido a la Gran Muralla.
+1155|hacer negocios|tra.ne|他在中国做生意。|Hace negocios en China.|v:is;;做生意 / 做大生意
+1156|invitar (pagar)|com.re|今天我请客。|Hoy invito yo.|v:is;;请客 / 请了一次客
+1157|pedir permiso (ausencia)|tra.of|我想请两天假。|Quiero pedir dos días libres.|v:is;;请 + duración + 假
+1158|ping-pong|cul.oc|中国人很喜欢打乒乓球。|A los chinos les encanta el ping-pong.
+1159|guía turístico|via.tu|导游带我们参观故宫。|El guía nos llevó a visitar la Ciudad Prohibida.
+1160|hoja (planta)|nat.an|秋天叶子变红了。|En otoño las hojas se ponen rojas.
+1161|hacer descuento|din.pa|这件衣服打八折。|Esta ropa tiene un 20 % de descuento.|v:is;;打 + número + 折 (打八折 = pagar el 80 %)
+1162|lavadora|cas.ob|洗衣机坏了。|Se ha estropeado la lavadora.
+1163|atasco|via.tr|上班时间经常堵车。|En hora punta hay atascos a menudo.
+1164|tomate|com.al|西红柿炒鸡蛋|huevos revueltos con tomate
+1165|estatura|cue.as|他个子很高。|Es muy alto.
+1166|embajada|soc.mi|我去大使馆办签证。|Voy a la embajada a tramitar el visado.
+1167|jiaozi (empanadillas)|com.pl|春节我们包饺子。|En Año Nuevo hacemos jiaozi.
+1168|papelera; cubo de basura|cas.ob|请把垃圾扔进垃圾桶。|Tira la basura a la papelera.
+1169|bolsa de plástico|cas.ob|超市的塑料袋要钱。|En el súper las bolsas de plástico se pagan.
+1170|adquirir (hábito)|emo.ac|他养成了早起的习惯。|Ha adquirido el hábito de madrugar.|v:t;;养成 + 习惯
+1171|poner una inyección|sal.ho|孩子怕打针。|Al niño le dan miedo las inyecciones.|v:is;;打针 / 打了一针
+1172|cortarse el pelo|cue.as|我去理发了。|Fui a cortarme el pelo.|v:is;;理发 / 理了个发
+1173|gramática|edu.ap|汉语语法不太难。|La gramática china no es muy difícil.
+1174|¡salud! (brindis)|com.re|干杯！|¡Salud!|v:is;;为 + motivo + 干杯
+1175|fotocopiar|tra.of|请复印两份。|Haz dos fotocopias, por favor.|v:t;;复印 + documento
+1176|estudiar en el extranjero|edu.es|她在中国留学。|Estudia en China.|v:i;;去 + país + 留学
+1177|húmedo|nat.cl|南方的空气很湿润。|El aire del sur es muy húmedo.
+1178|bádminton|cul.oc|我们打羽毛球吧。|Juguemos al bádminton.
+1179|fluido|edu.ap|她汉语说得很流利。|Habla chino con fluidez.
+1180|diccionario|edu.ap|我用词典查生词。|Busco las palabras nuevas en el diccionario.
+1181|fresquito|nat.cl|晚上很凉快。|Por la noche hace fresquito.
+1182|dependiente|din.ti|售货员很热情。|El dependiente es muy amable.
+1183|río Yangtsé|nat.ge|长江是中国最长的河。|El Yangtsé es el río más largo de China.
+1184|descuidado; chapucero|emo.ca|他做事很马虎。|Hace las cosas de cualquier manera.
+1185|vacaciones de invierno|edu.es|寒假你去哪儿？|¿Adónde vas en las vacaciones de invierno?
+1186|renminbi (moneda china)|din.pa|我想换人民币。|Quiero cambiar a renminbi.
+1187|descuidado; despistado|emo.ca|考试时别粗心。|No seas descuidado en el examen.
+1188|preparar la lección|edu.ap|上课前要预习。|Hay que preparar la lección antes de clase.|v:t;;预习 + lección
+1189|ópera de Pekín|cul.ar|我很喜欢看京剧。|Me encanta ver ópera de Pekín.
+1190|fracción (A分之B = B/A)|tie.nu|百分之五十|el cincuenta por ciento|n:Se dice primero el denominador: 三分之一 = un tercio.
+1191|rellenar huecos|edu.es|请做填空练习。|Haz el ejercicio de rellenar huecos.|v:is;;填空
+1192|tener vacaciones de verano|edu.es|我们七月放暑假。|Tenemos vacaciones de verano en julio.
+1193|lugar; partícula (所 + V); clasificador de edificios|gra.pa|这是一所大学。|Es una universidad.|n:所 + V (+ 的): 我所知道的 «lo que yo sé».
+1194|recto; justo; estar (haciendo)|gra.ad|我正要给你打电话。|Justo iba a llamarte.
+1195|hacer (coloquial)|abs.ac|你在搞什么？|¿Qué estás tramando?|v:t;好,清楚,坏;搞 + O
+1196|cómo (formal)|gra.pa|你觉得如何？|¿Qué te parece?
+1197|como (en calidad de)|gra.pr|作为学生，你应该努力学习。|Como estudiante, deberías estudiar mucho.
+1198|único|adj.va|他是我唯一的朋友。|Es mi único amigo.
+1199|mostrar; actuación; comportamiento|abs.ac|他今天表现得很好。|Hoy lo ha hecho muy bien.|v:t;出;表现 + 得 + valoración
+1200|respecto a|gra.pr|对于这个问题，我有不同的看法。|Respecto a esta cuestión, tengo otra opinión.
+1201|manera; modo|abs.ge|这是一种新的生活方式。|Es un nuevo estilo de vida.
+1202|tratar; gestionar|abs.ac|这件事我来处理。|De esto me ocupo yo.|v:t;好;处理 + 问题
+1203|gobierno|soc.go|政府出台了新政策。|El gobierno ha lanzado una nueva política.
+1204|sistema|tec.ci|电脑系统出了问题。|El sistema del ordenador ha fallado.
+1205|si (o no) (formal)|gra.cj|我不知道他是否会来。|No sé si vendrá.
+1206|matar|soc.le|他杀了人。|Ha matado a alguien.|v:t;死;杀 + O
+1207|así como; y|gra.cj|老师、学生以及家长都来了。|Han venido profesores, alumnos y padres.
+1208|trozo; loncha; clasificador de superficies|tie.cl|一片面包|una rebanada de pan
+1209|al mismo tiempo|gra.cj|他是老师，同时也是作家。|Es profesor y, al mismo tiempo, escritor.
+1210|dar palmadas; hacer (foto, película)|mov.ma|我们拍张照片吧。|Hagámonos una foto.|v:t;下,好;拍 + 照片/电影
+1211|controlar|abs.ac|他控制不住自己的情绪。|No puede controlar sus emociones.|v:t;住;控制 + O
+1212|entero; todo|tie.nu|整个城市都下雪了。|Ha nevado en toda la ciudad.
+1213|en absoluto; fundamental|gra.ad|我根本不认识他。|No le conozco de nada.|n:根本 + negación = «en absoluto».
+1214|actualmente|tie.ti|目前情况还不错。|Por ahora la situación está bien.
+1215|pesado; importante; (chóng) repetir|adj.ta|这个箱子很重。|Esta caja pesa mucho.
+1216|información; mensaje|tec.in|网上有很多信息。|En internet hay mucha información.
+1217|existir; existencia|est.ca|这个问题一直存在。|Este problema siempre ha existido.|v:i;;存在 + 问题
+1218|individuo; personal|soc.pr|这是我的个人意见。|Es mi opinión personal.
+1219|mantener|abs.ac|请保持安静。|Mantengan silencio, por favor.|v:t;;保持 + estado
+1220|proceder de|mov.de|他来自西班牙。|Viene de España.|v:t;;来自 + lugar
+1221|determinar; confirmar|est.me|我还不确定。|Todavía no estoy seguro.|v:t;;确定 + O
+1222|objetivo|abs.ge|我的目标是通过HSK五级。|Mi objetivo es aprobar el HSK 5.
+1223|centro|ciu.ed|这是市中心。|Este es el centro de la ciudad.
+1224|actuar; acción|abs.ac|我们马上行动吧。|Actuemos de inmediato.
+1225|contento; pasarlo bien|emo.po|今天玩得很开心。|Hoy lo hemos pasado genial.
+1226|cooperar|tra.ne|我们两家公司合作了很多年。|Nuestras empresas llevan años colaborando.|v:i;;跟 + O + 合作
+1227|personal (plantilla)|tra.of|工作人员会帮助你。|El personal te ayudará.
+1228|¡ja! (risa)|gra.pa|哈哈，太好笑了！|¡Jaja, qué gracioso!
+1229|informe; informar|tra.of|我在写报告。|Estoy escribiendo un informe.|v:t;;向 + persona + 报告
+1230|tratamiento; tratar (enfermedad)|sal.ho|他在医院接受治疗。|Recibe tratamiento en el hospital.|v:t;好;治疗 + enfermedad
+1231|familia; hogar|fam.mi|她有一个幸福的家庭。|Tiene una familia feliz.
+1232|evidente|adj.va|他明显不高兴。|Es evidente que no está contento.
+1233|juego (set); clasificador de conjuntos|tie.cl|一套房子|un piso
+1234|alguna vez; anteriormente|gra.ad|我曾经在北京住过。|Una vez viví en Pekín.
+1235|conducta; comportamiento|emo.ac|这种行为不对。|Este comportamiento no está bien.
+1236|gramo|tie.nu|五百克|quinientos gramos
+1237|cargar; instalar; fingir|mov.ma|他装作没听见。|Fingió no oírlo.|v:t;满,进,好;装 + O; 装作 (fingir)
+1238|absolutamente|gra.ad|这绝对是真的。|Esto es absolutamente cierto.
+1239|enviar (a alguien); facción|tra.ge|公司派他去上海。|La empresa le envió a Shanghái.|v:t;;派 + persona + V
+1240|diseñar; diseño|tra.of|这件衣服是她设计的。|Este vestido lo diseñó ella.|v:t;;设计 + O
+1241|futuro|tie.ti|未来会更好。|El futuro será mejor.
+1242|aprovechar; utilizar|abs.ac|要利用好时间。|Hay que aprovechar bien el tiempo.|v:t;;利用 + O
+1243|por lo que parece|gra.ad|看来他不会来了。|Por lo que parece, no vendrá.
+1244|verter; invertir; (dǎo) caer|mov.ma|我给你倒杯茶。|Te sirvo una taza de té.|v:t;;倒 + líquido
+1245|sugerir; sugerencia|cmn.ha|我建议你早点儿休息。|Te sugiero que descanses pronto.|v:t;;建议 + persona + V
+1246|significado; sentido|abs.ge|这件事很有意义。|Esto tiene mucho sentido.
+1247|entonces (formal = 就); conveniente|gra.ad|他一到家便睡了。|En cuanto llegó a casa se durmió.
+1248|clasificador de puntos/proyectos|tie.cl|这是一项重要的工作。|Es una tarea importante.
+1249|fuerza; poder|abs.ge|团结就是力量。|La unión hace la fuerza.

@@ -1,0 +1,399 @@
+@g-jishi|即使…也… (aunque, incluso si)|4|conectores
+E: Concesión hipotética: aunque se diera A, B sigue igual.
+F: 即使 + hipótesis，(S +) 也 + …
+X: 即使明天下雨，我们也要去。 = Aunque llueva mañana, iremos.
+X: 即使你不说，我也知道。 = Aunque no lo digas, lo sé.
+R: ✗ 即使…但是… → la segunda parte lleva 也.
+C: 虽然 = hecho real; 即使 = hipótesis.
+
+@g-napa|哪怕…也… · 就算…也…|5|conectores
+E: Variantes orales de 即使, con más carga emocional («aunque sea…»).
+F: 哪怕/就算 + hipótesis，也 + …
+X: 哪怕只有一点儿希望，我也不放弃。 = Aunque solo haya un poco de esperanza, no me rindo.
+X: 就算你是对的，也不能这样说话。 = Aunque tengas razón, no puedes hablar así.
+R: ✗ 哪怕…还 → lo habitual es 也/都.
+C: 即使 es neutro; 哪怕 enfatiza lo extremo de la hipótesis.
+
+@g-jinguan|尽管…还是/但是…|5|conectores
+E: Concesión real («a pesar de que»), más formal que 虽然. También 尽管 + V = «no dudes en».
+F: 尽管 + hecho，(但是) S + 还是/仍然 + …
+X: 尽管很累，他还是坚持跑完了。 = A pesar del cansancio, terminó la carrera.
+X: 有问题尽管问。 = Si tienes dudas, pregunta sin reparos.
+R: ✗ 尽管明天下雨 (hipótesis) → para hipótesis, 即使.
+C: 虽然…但是 es el equivalente más neutro.
+
+@g-buguan|不管 / 无论…都/也…|4|conectores
+E: «No importa (qué, cómo, si…)»: la conclusión vale en cualquier caso. Requiere interrogativo o alternativa.
+F: 不管/无论 + 什么/怎么/A还是B，都/也 + …
+X: 不管多忙，他都每天给妈妈打电话。 = Por ocupado que esté, llama a su madre cada día.
+X: 无论刮风还是下雨，他都去上班。 = Llueva o haga viento, va a trabajar.
+R: ✗ 不管很忙 → falta interrogativo o alternativa: 不管多忙.
+C: 无论 es formal; 不管 es oral.
+
+@g-jiran|既然…就…|4|conectores
+E: «Ya que (es un hecho)…, entonces…». La segunda parte suele ser una propuesta o conclusión.
+F: 既然 + hecho，(S +) 就 + …
+X: 既然你不舒服，就早点儿回家吧。 = Ya que no te encuentras bien, vete pronto a casa.
+X: 既然决定了，就别后悔。 = Ya que lo has decidido, no te arrepientas.
+R: ✗ 既然…所以 → la correlación es con 就.
+C: 因为 explica causa; 既然 parte de una premisa compartida.
+
+@g-chufei|除非…否则/才…|5|conectores
+E: «A menos que, solo si». Con 否则/不然 = «a menos que A, (si no) B»; con 才 = «solo si A, entonces B».
+F: 除非 + A，否则 + B · 除非 + A，才 + B
+X: 除非你去，否则我不去。 = No voy a menos que vayas tú.
+X: 除非下大雨，比赛才会取消。 = Solo se cancelará el partido si llueve mucho.
+R: Mezclar ambos esquemas en una frase.
+C: 只有…才 es equivalente a 除非…才 y más frecuente.
+
+@g-foze|否则 / 不然 / 要不然|4|conectores
+E: «De lo contrario, si no». Van al inicio de la segunda cláusula.
+F: A，否则/不然 + consecuencia
+X: 快走吧，不然要迟到了。 = Date prisa; si no, llegaremos tarde.
+X: 必须按时完成，否则会受到处罚。 = Hay que terminar a tiempo; de lo contrario, habrá sanción.
+R: ✗ 如果不…否则 → redundante.
+C: 否则 es formal; 不然/要不 son orales; 要不 también propone alternativas («¿y si…?»).
+
+@g-ningke|宁可…也不…|5|conectores
+E: «Prefiero A (aunque sea malo) antes que B».
+F: 宁可 + A，也不 + B
+X: 我宁可走路，也不坐他的车。 = Prefiero ir andando antes que ir en su coche.
+X: 他宁可饿着，也不吃这个。 = Prefiere pasar hambre a comer esto.
+R: ✗ 宁可…但是不 → la correlación es 也不.
+C: 宁愿 es sinónimo; 与其…不如 compara dos opciones y elige la segunda.
+
+@g-yuqi|与其…不如…|5|conectores
+E: «Más vale B que A»: se descarta la primera opción.
+F: 与其 + A，不如 + B
+X: 与其在家等，不如出去找。 = Más vale salir a buscar que esperar en casa.
+X: 与其抱怨，不如想办法。 = Mejor buscar soluciones que quejarse.
+R: Invertir el orden lógico: la opción preferida va con 不如.
+C: 宁可…也不: la preferida va primero; 与其…不如: la preferida va segunda.
+
+@g-bujin|不仅…还/也/而且…|4|conectores
+E: Versión más formal de 不但…而且: «no solo…, sino también…».
+F: 不仅 + A，(而且) + 还/也 + B
+X: 这本书不仅内容丰富，而且很有意思。 = Este libro no solo es rico en contenido, sino también interesante.
+X: 他不仅会唱歌，还会跳舞。 = No solo canta, también baila.
+R: Si los sujetos son distintos, 不仅 va delante del primer sujeto: 不仅我去，他也去.
+C: 不光 es la versión oral.
+
+@g-shenzhi|甚至|5|conectores
+E: «Incluso, hasta»: añade el caso más extremo.
+F: A，甚至 + B · 甚至 + 连…都…
+X: 他很忙，甚至连周末也要加班。 = Está tan ocupado que incluso trabaja los fines de semana.
+X: 很多人，甚至孩子，都知道这件事。 = Mucha gente, incluso los niños, lo sabe.
+R: ✗ 甚至 al principio sin enunciado previo.
+C: 连…都 marca el extremo dentro de la oración; 甚至 conecta cláusulas.
+
+@g-hekuang|何况 · 况且|5|conectores
+E: 何况 = «y más aún, cuánto más (no)»: argumento a fortiori. 况且 = «además», añade una razón.
+F: A 都…，何况 B (呢)？ · …，况且…
+X: 大人都搬不动，何况孩子呢？ = Si ni un adulto puede moverlo, ¡cuánto menos un niño!
+X: 天太晚了，况且还下着雨，你别走了。 = Es muy tarde y además llueve; no te vayas.
+R: Confundirlos: 何况 compara; 况且 suma.
+C: 再说 es la versión oral de 况且.
+
+@g-yimian|以免 / 免得|5|conectores
+E: «Para evitar que». Introducen la consecuencia no deseada, en segunda cláusula.
+F: A，以免/免得 + consecuencia negativa
+X: 多穿点儿衣服，以免感冒。 = Abrígate para no resfriarte.
+X: 你给他打个电话，免得他担心。 = Llámale, para que no se preocupe.
+R: ✗ 以免 + algo deseado.
+C: 以便 = «para que» (fin positivo).
+
+@g-yibian|以便|6|formal
+E: «Para que, a fin de»: finalidad positiva, registro escrito.
+F: A，以便 + finalidad
+X: 请留下电话，以便我们联系您。 = Deje su teléfono para que podamos contactarle.
+X: 提前出发，以便准时到达。 = Salir con antelación para llegar puntual.
+R: ✗ 以便 + algo negativo (eso es 以免).
+C: 为了 va delante; 以便 va en la segunda cláusula.
+
+@g-conger|从而|6|formal
+E: «De este modo, con lo cual»: resultado de una acción previa (escrito).
+F: A (acción)，从而 + resultado
+X: 公司改进了技术，从而提高了效率。 = La empresa mejoró la tecnología y así aumentó la eficiencia.
+X: 他每天练习，从而掌握了这门技术。 = Practicó a diario y así dominó la técnica.
+R: ✗ 从而 con sujeto distinto sin relación causal clara.
+C: 因此 = «por eso» (causa-efecto más general).
+
+@g-yushi|于是|4|conectores
+E: «Así que, entonces»: un hecho lleva a otro en una narración pasada.
+F: A，于是 + B
+X: 雨停了，于是我们出发了。 = Paró de llover, así que salimos.
+X: 他觉得累，于是早早睡了。 = Estaba cansado, así que se acostó pronto.
+R: ✗ 于是 para el futuro → para planes, 那么/就.
+C: 所以 = causa-consecuencia general; 于是 = secuencia narrativa.
+
+@g-kejian|可见|5|conectores
+E: «Lo cual demuestra que, se ve que»: conclusión deducida de lo anterior.
+F: A，可见 + conclusión
+X: 他连这个都不知道，可见他没认真听。 = Ni siquiera sabe esto, lo que demuestra que no escuchó.
+X: 由此可见，教育非常重要。 = De esto se deduce que la educación es muy importante.
+R: ✗ 可以见 → ✓ 可见.
+C: 看来 = «parece que» (más suave).
+
+@g-zongzhi|总之 · 总而言之|5|conectores
+E: «En resumen, en definitiva»: introduce la conclusión.
+F: …，总之 + conclusión
+X: 总之，我们要努力学习。 = En resumen, debemos estudiar mucho.
+X: 总而言之，这次活动很成功。 = En definitiva, la actividad fue un éxito.
+R: Usarlo sin enumeración previa.
+C: 反正 = «de todos modos» (indiferencia).
+
+@g-er|而 (contraste o unión, escrito)|5|conectores
+E: Une adjetivos o cláusulas con sentido de suma («y») o contraste («mientras que, pero»).
+F: A 而 B
+X: 南方的冬天潮湿而寒冷。 = El invierno del sur es húmedo y frío.
+X: 我喜欢安静，而他喜欢热闹。 = A mí me gusta la tranquilidad, mientras que a él el bullicio.
+R: Usar 而 para unir sustantivos: ✗ 我而你.
+C: 而且 = «además» (suma); 而 solo = suma o contraste según contexto.
+
+@g-que|却 (sin embargo)|4|adverbios
+E: Adverbio de contraste: va tras el sujeto y delante del verbo, nunca al inicio.
+F: S + 却 + V
+X: 他很努力，成绩却不好。 = Se esfuerza, pero sus notas no son buenas.
+X: 天气很冷，他却只穿了一件衬衫。 = Hace mucho frío y, sin embargo, solo lleva una camisa.
+R: ✗ 却他不来 → ✓ 他却不来.
+C: 但是/可是 van al inicio de la cláusula; se pueden combinar: 但是他却….
+
+@g-faner|反而|5|adverbios
+E: «Al contrario, en lugar de»: el resultado es el opuesto al esperado.
+F: A，(S +) 反而 + resultado contrario
+X: 吃了药，病反而更重了。 = Tras tomar la medicina, empeoró en lugar de mejorar.
+X: 我帮他，他反而生我的气。 = Le ayudé y encima se enfadó conmigo.
+R: ✗ 反而 al principio de una oración sin contexto contrario.
+C: 相反 = «al contrario» (conector entre oraciones); 反而 = adverbio dentro de la cláusula.
+
+@g-buguo-danshi|但是 vs 可是 vs 不过|3|conectores
+E: Los tres significan «pero». 但是 es neutro; 可是 más emocional y oral; 不过 suaviza («aunque, eso sí»).
+F: A，但是/可是/不过 + B
+X: 这件衣服很好看，不过有点儿贵。 = Esta ropa es bonita, aunque algo cara.
+X: 我很想去，可是没时间。 = Me encantaría ir, pero no tengo tiempo.
+R: ✗ 虽然…不过 es correcto, pero ✗ 虽然…却 sin sujeto queda raro.
+C: 然而 es la versión escrita.
+
+@g-yidan|一旦…就…|5|conectores
+E: «Una vez que, en el momento en que»: si ocurre A (a menudo algo serio), B sigue inevitablemente.
+F: 一旦 + A，就 + B
+X: 一旦决定了，就不要后悔。 = Una vez decidido, no te arrepientas.
+X: 一旦失去健康，就什么都没有了。 = Si pierdes la salud, lo pierdes todo.
+R: ✗ 一旦…所以 → correlación con 就.
+C: 一…就 = «en cuanto» (inmediato, habitual); 一旦 = hipotético y trascendente.
+
+@g-wanyi|万一|5|conectores
+E: «Por si acaso, si por desgracia»: posibilidad remota y negativa.
+F: 万一 + hipótesis negativa，…
+X: 带上伞吧，万一下雨呢。 = Lleva paraguas, por si llueve.
+X: 万一他不来怎么办？ = ¿Y si no viene?
+R: Usar 万一 con hipótesis positivas suena raro.
+C: 如果 es neutro; 万一 marca baja probabilidad y temor.
+
+@g-yaobushi|要不是…|5|conectores
+E: «Si no fuera por…»: condicional contrafactual.
+F: 要不是 + A，(S +) 就/早就 + B (了)
+X: 要不是你帮我，我早就放弃了。 = Si no fuera por tu ayuda, ya me habría rendido.
+X: 要不是下雨，我们就去爬山了。 = Si no hubiera llovido, habríamos ido a la montaña.
+R: ✗ 要是不是 → ✓ 要不是.
+C: 如果没有… es la versión neutra.
+
+@g-zai-ye|再 + Adj/V + 也…|5|conectores
+E: «Por muy… que»: concesión intensiva.
+F: 再 + Adj，也/都 + …
+X: 再忙也要吃饭。 = Por muy ocupado que estés, tienes que comer.
+X: 东西再好，太贵我也不买。 = Por bueno que sea, si es demasiado caro no lo compro.
+R: ✗ 再忙但是 → correlación con 也.
+C: 不管多…都… es equivalente.
+
+@g-yueshi|越是…越…|6|conectores
+E: Variante enfática de 越…越: «precisamente cuanto más…, más…».
+F: 越是 + A，越 + B
+X: 越是困难，越要坚持。 = Cuanto más difícil, más hay que perseverar.
+X: 越是着急，越容易出错。 = Cuanto más prisa, más fácil equivocarse.
+R: ✗ 越是…更 → repite 越.
+C: 越来越 indica progresión en el tiempo.
+
+@g-zhisuoyi|之所以…是因为…|6|conectores
+E: Invierte el orden causa-efecto para enfatizar la causa: «si A es así, es porque…».
+F: S + 之所以 + resultado，是因为 + causa
+X: 我之所以学汉语，是因为对中国文化感兴趣。 = Si estudio chino es porque me interesa la cultura china.
+X: 他之所以成功，是因为从不放弃。 = Si ha triunfado es porque nunca se rinde.
+R: ✗ 之所以…所以 → la segunda parte es 是因为.
+C: 因为…所以 da el orden normal.
+
+@g-yilai-erlai|一来…二来…|5|conectores
+E: Enumera razones: «por un lado…, por otro…; primero…, además…».
+F: 一来 + razón 1，二来 + razón 2
+X: 我住在这儿，一来离公司近，二来房租便宜。 = Vivo aquí porque está cerca de la oficina y además el alquiler es barato.
+X: 一来天气不好，二来我也累了。 = El tiempo es malo y además estoy cansado.
+R: Usarlo para contraste (eso es 一方面…另一方面).
+C: 首先…其次 en discurso formal.
+
+@g-huanjuhua|换句话说 · 也就是说|5|discurso
+E: Reformulan: «en otras palabras, es decir».
+F: A，换句话说/也就是说，B
+X: 他下个月退休，也就是说，这是他最后一个项目。 = Se jubila el mes que viene; es decir, este es su último proyecto.
+X: 换句话说，我们得从头开始。 = Dicho de otro modo, tenemos que empezar de cero.
+R: ✗ 换话说 → ✓ 换句话说.
+C: 比如说 introduce ejemplos; 也就是说 reformula.
+
+@g-xiangfan|相反 · 恰恰相反|5|discurso
+E: «Al contrario»: introduce una idea opuesta a la anterior.
+F: A。相反，B · 恰恰相反
+X: 他不但没生气，相反，还笑了。 = No solo no se enfadó, sino que se rio.
+X: 事实恰恰相反。 = La realidad es justo la contraria.
+R: Confundir con 反而 (adverbio interno).
+C: 相反 enlaza oraciones; 反而 va dentro.
+
+@g-qishi|其实 · 实际上|4|adverbios
+E: «En realidad»: corrige una apariencia o expectativa.
+F: 其实/实际上 + S + …
+X: 他看起来很凶，其实人很好。 = Parece duro, pero en realidad es buena persona.
+X: 实际上，这个问题并不难。 = En realidad, este problema no es difícil.
+R: Usar 其实 sin una expectativa previa que corregir.
+C: 确实 = «efectivamente» (confirma, no corrige).
+
+@g-benlai|本来 (en principio, originalmente)|4|adverbios
+E: «En un principio, originalmente» (luego cambió) o «por naturaleza, como es lógico».
+F: S + 本来 + V/Adj
+X: 我本来想去，后来改变了主意。 = En principio quería ir, pero cambié de idea.
+X: 这件事本来就是你的错。 = Esto, de entrada, es culpa tuya.
+R: Confundirlo con 原来 «resulta que» (descubrimiento).
+C: 原来 = descubrimiento; 本来 = estado original o lo obvio.
+
+@g-yuanlai-faxian|原来 (resulta que)|4|adverbios
+E: Expresa que se descubre la verdad de algo: «¡ah, así que…!».
+F: 原来 + verdad descubierta
+X: 原来是你！ = ¡Anda, eras tú!
+X: 我以为他是老师，原来他是学生。 = Creía que era profesor, pero resulta que es estudiante.
+R: ✗ 本来是你 para el descubrimiento.
+C: 怪不得 suele acompañarlo: 原来他病了，怪不得没来.
+
+@g-bijing|毕竟|5|adverbios
+E: «Al fin y al cabo»: recuerda una razón esencial que justifica algo.
+F: (S +) 毕竟 + razón
+X: 别怪他，他毕竟还是个孩子。 = No le culpes, al fin y al cabo es un niño.
+X: 毕竟是第一次，紧张很正常。 = Al fin y al cabo es la primera vez; los nervios son normales.
+R: ✗ 毕竟 en preguntas → para preguntas, 到底/究竟.
+C: 到底 = «¿… de una vez?» (preguntas) / «al final» (resultado).
+
+@g-daodi|到底 · 究竟 (en preguntas)|5|adverbios
+E: En preguntas, insisten en obtener la respuesta: «¿… de una vez, exactamente?». 究竟 es más formal.
+F: S + 到底/究竟 + pregunta
+X: 你到底去不去？ = ¿Vas o no, de una vez?
+X: 这究竟是怎么回事？ = ¿Qué ha pasado exactamente?
+R: ✗ 到底…吗 → no se combina con 吗.
+C: 到底 en afirmación = «finalmente» (他到底来了).
+
+@g-nandao|难道…吗？|4|preguntas
+E: Pregunta retórica de sorpresa o reproche: «¿acaso…?». Implica la respuesta contraria.
+F: 难道 + oración + 吗？
+X: 难道你不知道吗？ = ¿Acaso no lo sabes? (deberías saberlo)
+X: 难道这是我的错吗？ = ¿Acaso es culpa mía?
+R: Usarlo para preguntas neutras.
+C: 不是…吗？ también es retórica, menos enfática.
+
+@g-bushi-ma|不是…吗？ (retórica)|4|preguntas
+E: Recuerda algo que el oyente sabe o debería saber: «¿no es que…?».
+F: S + 不是 + V/Adj… + 吗？
+X: 你不是说今天不来吗？ = ¿No dijiste que hoy no venías?
+X: 这不是你的书吗？ = ¿Este no es tu libro?
+R: Responder 是 creyendo que es pregunta neutra.
+C: 难道…吗 es más enfático.
+
+@g-nar-a|哪儿…啊 / 怎么能…呢 (retórica)|5|preguntas
+E: Preguntas retóricas que niegan: 哪儿 + V = «¡qué va!»; 怎么能…呢 = «¿cómo se puede…?».
+F: 哪儿 + V/Adj + 啊 · 怎么能 + V + 呢
+X: 我哪儿知道啊？ = ¿Y yo qué sé?
+X: 你怎么能这样说呢？ = ¿Cómo puedes decir eso?
+R: Interpretar 哪儿 literalmente como «dónde».
+C: 谁知道 = «¿quién sabe?» (nadie lo sabe).
+
+@g-hebi|何必…呢|5|adverbios
+E: «¿Qué necesidad hay de…?»: desaconseja algo innecesario.
+F: (S +) 何必 + V + 呢？
+X: 一点儿小事，何必生气呢？ = Por una tontería, ¿para qué enfadarse?
+X: 何必花那么多钱？ = ¿Para qué gastar tanto?
+R: ✗ 何必…吗 → se usa 呢.
+C: 不必 = «no hace falta» (afirmación directa).
+
+@g-fanzheng|反正|5|adverbios
+E: «De todos modos, total que»: la conclusión no cambia sea cual sea la situación.
+F: 反正 + conclusión
+X: 你去不去都行，反正我去。 = Vayas o no, yo voy de todos modos.
+X: 别着急，反正还有时间。 = No te agobies, total aún hay tiempo.
+R: Confundirlo con 总之 (resumen).
+C: 无论如何 = «pase lo que pase» (formal).
+
+@g-jianzhi|简直|5|adverbios
+E: «Sencillamente, prácticamente»: exagera para expresar emoción.
+F: 简直 + (是) + exageración
+X: 这里的风景简直太美了！ = ¡El paisaje es sencillamente precioso!
+X: 他简直像个孩子。 = Es prácticamente un niño.
+R: Usarlo en descripciones objetivas.
+C: 几乎 = «casi» (objetivo); 简直 = exageración subjetiva.
+
+@g-jingran|竟然 · 居然|5|adverbios
+E: «Increíblemente, ¡quién lo diría!»: algo inesperado. 居然 es algo más oral.
+F: S + 竟然/居然 + V
+X: 他竟然忘了自己的生日。 = Increíblemente, olvidó su propio cumpleaños.
+X: 这么简单的题你居然不会？ = ¿No sabes hacer un ejercicio tan fácil?
+R: ✗ 竟然 al inicio antes del sujeto (posible, pero menos natural).
+C: 果然 = «tal como se esperaba» (lo contrario).
+
+@g-guoran|果然|5|adverbios
+E: «Tal como se esperaba, efectivamente»: confirma una previsión.
+F: S + 果然 + V
+X: 天气预报说有雨，果然下雨了。 = El parte decía lluvia y, efectivamente, llovió.
+X: 他果然没来。 = Tal como pensaba, no vino.
+R: Confundir con 竟然.
+C: 果真 es sinónimo más enfático.
+
+@g-pianpian|偏偏|5|adverbios
+E: «Precisamente, justo (para fastidiar)»: algo contrario al deseo o a lo esperado.
+F: S + 偏偏 + V
+X: 我要出门，偏偏下起雨来了。 = Justo cuando iba a salir, se pone a llover.
+X: 大家都同意，他偏偏反对。 = Todos están de acuerdo y él, precisamente, se opone.
+R: Usarlo para coincidencias positivas (eso es 正好).
+C: 偏 + 要 = «empeñarse en».
+
+@g-xingkui|幸亏 · 多亏|5|adverbios
+E: «Por suerte, menos mal que»: algo favorable evitó un mal. 多亏 añade agradecimiento a alguien.
+F: 幸亏/多亏 + A，(不然/否则) + B
+X: 幸亏带了伞，不然就淋湿了。 = Menos mal que traje paraguas; si no, me habría empapado.
+X: 多亏你帮忙，我们才完成了。 = Gracias a tu ayuda lo terminamos.
+R: ✗ 幸亏 + resultado negativo.
+C: 幸好 = 幸亏 (más oral).
+
+@g-zhihao|只好 · 不得不|4|adverbios
+E: «No tener más remedio que». 只好 es resignación suave; 不得不, obligación más fuerte.
+F: S + 只好/不得不 + V
+X: 没有车了，我们只好走回去。 = No había transporte, así que tuvimos que volver andando.
+X: 他病了，不得不住院。 = Se enfermó y tuvo que ingresar.
+R: ✗ 只好得 → ✓ 只好.
+C: 只能 = «solo poder».
+
+@g-weibi|未必 · 不见得 · 不一定|5|adverbios
+E: «No necesariamente»: atenúan una afirmación. 未必 es formal; 不见得, oral.
+F: S + 未必/不见得/不一定 + V/Adj
+X: 贵的东西未必好。 = Lo caro no siempre es bueno.
+X: 他不见得知道。 = No es seguro que lo sepa.
+R: ✗ 未必不 + interpretación como «seguro que no».
+C: 一定 = seguro; 不一定 = no seguro.
+
+@g-nanmian|难免 · 不免|5|adverbios
+E: 难免 = «es inevitable que» (adjetivo/adverbio); 不免 = «inevitablemente» (adverbio, sobre reacciones).
+F: (A) 难免 + V · S + 不免 + V
+X: 第一次做，难免出错。 = La primera vez es inevitable equivocarse.
+X: 想起往事，他不免有些伤心。 = Al recordar el pasado, no pudo evitar entristecerse.
+R: ✗ 不免 como predicado aislado (eso es 难免).
+C: 免不了 es la versión oral.
+
+@g-qianwan|千万 (sin falta, bajo ningún concepto)|4|adverbios
+E: Refuerza advertencias o peticiones, sobre todo negativas.
+F: 千万 + 要/别/不要 + V
+X: 你千万别忘了。 = No se te olvide bajo ningún concepto.
+X: 路上千万要小心。 = Ten muchísimo cuidado por el camino.
+R: ✗ 千万 en afirmaciones descriptivas (他千万去了).
+C: 一定 también refuerza, pero sin ese tono de súplica.

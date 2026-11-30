@@ -1,0 +1,250 @@
+250|habitación|cas.vi|我的房间很干净。|Mi habitación está muy limpia.
+251|marido|fam.pa|她丈夫是警察。|Su marido es policía.
+252|ir a trabajar; entrar a trabajar|tra.of|我每天九点上班。|Entro a trabajar a las nueve.|v:is;;上班 / 上了一天班
+253|cumpleaños|fam.vi|今天是我的生日。|Hoy es mi cumpleaños.
+254|hermana mayor|fam.mi|我姐姐比我大三岁。|Mi hermana es tres años mayor que yo.
+255|clase; lección|edu.es|今天下午没有课。|Esta tarde no hay clase.
+256|hermano mayor|fam.mi|我哥哥在上海工作。|Mi hermano trabaja en Shanghái.
+257|café|com.re|我每天早上喝咖啡。|Tomo café cada mañana.
+258|examen; examinarse|edu.es|明天有汉语考试。|Mañana hay examen de chino.|v:is;;考试 / 考了一次试
+259|mil|tie.nu|这台电脑三千块。|Este ordenador cuesta tres mil yuanes.
+260|lento|adj.gr|请说慢一点儿。|Habla más despacio, por favor.
+261|al lado|ciu.es|银行在超市旁边。|El banco está al lado del supermercado.
+262|color|adj.ta|你喜欢什么颜色？|¿Qué color te gusta?
+263|nieve|nat.cl|昨天下雪了。|Ayer nevó.
+264|hermana menor|fam.mi|我妹妹在上大学。|Mi hermana pequeña está en la universidad.
+265|periódico|cul.ar|爷爷每天看报纸。|El abuelo lee el periódico cada día.
+266|caro|din.pa|这儿的东西太贵了。|Las cosas aquí son demasiado caras.
+267|aeropuerto|via.tr|我去机场接朋友。|Voy al aeropuerto a recoger a un amigo.
+268|dar una patada; jugar (fútbol)|cul.oc|他们在踢足球。|Están jugando al fútbol.|v:t;;踢 + 足球
+269|hermano menor|fam.mi|我弟弟十岁。|Mi hermano pequeño tiene diez años.
+270|cien|tie.nu|一百块钱|cien yuanes
+271|rico, sabroso|com.sa|妈妈做的菜很好吃。|Lo que cocina mamá está muy rico.
+272|viajar; turismo|via.tu|我想去云南旅游。|Quiero ir de viaje a Yunnan.|v:i;;去 + lugar + 旅游
+273|levantarse (de la cama)|cas.ta|我七点起床。|Me levanto a las siete.|v:is;;起床 / 起不来床
+274|pregunta (de examen); tema|edu.es|这道题很难。|Este ejercicio es muy difícil.
+275|barato|din.pa|这件衣服很便宜。|Esta prenda es muy barata.
+276|cantar|cul.ar|她喜欢唱歌。|Le gusta cantar.|v:is;;唱歌 / 唱一首歌
+277|derecha|ciu.es|洗手间在右边。|El baño está a la derecha.
+278|leche|com.re|孩子每天喝牛奶。|El niño bebe leche todos los días.
+279|bicicleta|via.tr|我骑自行车上班。|Voy al trabajo en bici.
+280|huevo|com.al|我早上吃两个鸡蛋。|Por la mañana me como dos huevos.
+281|apellido; apellidarse|fam.am|您贵姓？——我姓王。|¿Su apellido? —Wang.|v:t;;姓 + apellido
+282|nadar|sal.de|夏天我常去游泳。|En verano voy a menudo a nadar.|v:is;;游泳 / 游了一个小时泳
+283|bailar|cul.oc|她跳舞跳得很好。|Baila muy bien.|v:is;;跳舞 / 跳了一支舞
+284|nublado; yin|nat.cl|今天阴天。|Hoy está nublado.
+285|enfermar|sal.en|他生病了，没来上课。|Se ha puesto enfermo y no vino a clase.|v:is;;生病 / 生了一场大病
+286|izquierda|ciu.es|左边是我的房间。|A la izquierda está mi habitación.
+287|kilogramo|tie.nu|我买了两公斤苹果。|Compré dos kilos de manzanas.
+288|aula|edu.es|教室里有三十个学生。|En el aula hay treinta alumnos.
+289|camarero; empleado de servicio|com.re|服务员，买单！|¡Camarero, la cuenta!
+290|reloj de pulsera|cue.ro|这块手表很贵。|Este reloj es muy caro.
+291|correr (deporte)|sal.de|我每天早上跑步。|Corro todas las mañanas.|v:is;;跑步 / 跑了一个小时步
+292|sandía|com.al|夏天吃西瓜很舒服。|En verano apetece mucho la sandía.
+293|despejado|nat.cl|明天天气晴。|Mañana estará despejado.
+294|carne de cordero|com.al|北京人喜欢吃羊肉。|A los pekineses les gusta el cordero.
+295|autobús|via.tr|我坐公共汽车去学校。|Voy a la escuela en autobús.
+296|jugar al baloncesto|cul.oc|下午我们去打篮球吧。|Vamos a jugar al baloncesto esta tarde.
+297|¡ah!; partícula exclamativa|gra.pa|今天天气真好啊！|¡Qué buen tiempo hace hoy!
+298|(prep.) 把: anteposición del objeto; clasificador de objetos con mango|gra.pr|请把门关上。|Cierra la puerta, por favor.|n:Estructura S + 把 + O + V + complemento: el objeto es concreto y queda afectado.
+299|(prep.) por (pasiva)|gra.pr|我的自行车被偷了。|Me han robado la bici.|n:Pasiva con matiz adverso: O + 被 (+ agente) + V + resultado.
+300|uno mismo; propio|gra.pa|我自己做饭。|Me cocino yo mismo.
+301|usar|mov.ma|我用筷子吃饭。|Como con palillos.|v:t;完,好;用 + instrumento + V
+302|si (condicional)|gra.cj|如果明天下雨，我们就不去了。|Si mañana llueve, no iremos.
+303|otra vez (pasado); además|gra.ad|他又迟到了。|Ha vuelto a llegar tarde.
+304|solo; únicamente|gra.ad|我只有十块钱。|Solo tengo diez yuanes.
+305|más; aún más|gra.ad|今天比昨天更冷。|Hoy hace aún más frío que ayer.
+306|necesitar; necesidad|est.de|你需要帮助吗？|¿Necesitas ayuda?|v:t;;需要 + O/V
+307|partícula adverbial (de); (dì) tierra, suelo|gra.pa|他高兴地笑了。|Sonrió contento.|n:Adj. + 地 + V: forma adverbios de modo.
+308|solo entonces; apenas; talento|gra.ad|他十点才起床。|No se levantó hasta las diez.|n:才 = más tarde/difícil de lo esperado; 就 = antes/fácil.
+309|con; seguir|gra.pr|我跟你一起去。|Voy contigo.|v:t;上;跟 + persona + V; 跟上 (alcanzar)
+310|parecerse a; como|adj.va|她长得很像妈妈。|Se parece mucho a su madre.|v:t;;A 像 B (一样)
+311|o (en preguntas); todavía; mejor (que)|gra.cj|你喝茶还是咖啡？|¿Tomas té o café?|n:还是 en preguntas, 或者 en afirmaciones.
+312|creer, considerar|est.me|我认为他说得对。|Considero que tiene razón.|v:t;;认为 + oración (opinión meditada)
+313|deber (obligación moral)|est.de|你应该多休息。|Deberías descansar más.|v:t;;应该 + V
+314|llevar (consigo); traer|mov.ma|别忘了带伞。|No olvides llevar paraguas.|v:t;来,去,走;带 + O + 来/去
+315|clasificador cortés de personas|tie.cl|这位老师很有名。|Este profesor es muy famoso.
+316|tipo; clase; sembrar (zhòng)|tie.cl|我喜欢这种水果。|Me gusta esta clase de fruta.
+317|descubrir; darse cuenta|est.pe|我发现他不在家。|Me di cuenta de que no estaba en casa.|v:t;;发现 + O/oración
+318|seguro; sin falta|gra.ad|我一定来。|Vendré sin falta.
+319|todo el rato; todo recto|gra.ad|一直往前走。|Sigue todo recto.
+320|para (finalidad)|gra.pr|为了学汉语，他来到中国。|Para aprender chino, vino a China.
+321|igual; mismo|adj.va|我和你一样高。|Soy tan alto como tú.
+322|mundo|soc.mi|世界上有很多国家。|En el mundo hay muchos países.
+323|además; y también|gra.cj|他不但聪明，而且很努力。|No solo es listo, sino también muy trabajador.
+324|importante|adj.va|健康最重要。|La salud es lo más importante.
+325|tener que; deber|gra.ad|你必须早点儿睡觉。|Tienes que acostarte pronto.
+326|lugar, sitio|via.or|这个地方很漂亮。|Este sitio es muy bonito.|n:dìfāng = sitio; dìfāng (tono 1) = local, regional.
+327|viejo; prefijo de trato (老王)|fam.vi|我爷爷老了。|Mi abuelo ya es mayor.
+328|otro; los demás|gra.pa|其他人都走了。|Los demás ya se han ido.
+329|competición; partido|cul.oc|明天有足球比赛。|Mañana hay partido de fútbol.
+330|después; luego|gra.cj|先吃饭，然后去看电影。|Primero comemos y luego vamos al cine.
+331|preocuparse|emo.ne|别担心，没问题。|No te preocupes, no hay problema.|v:ts;;担心 + O; 担什么心
+332|clasificador de cosas largas|tie.cl|一条河|un río
+333|poner; soltar|mov.ma|把书放在桌子上。|Pon el libro sobre la mesa.|v:t;在,下,好;把 + O + 放在 + lugar
+334|coger; tomar con la mano|mov.ma|你手里拿着什么？|¿Qué llevas en la mano?|v:t;走,来,去,起来;拿 + O + 来
+335|por qué|gra.pa|你为什么不高兴？|¿Por qué estás triste?
+336|primero; antes|gra.ad|你先走吧。|Ve tú delante.
+337|relación; importancia|abs.re|我们的关系很好。|Tenemos muy buena relación.
+338|aparecer|est.ca|天上出现了彩虹。|Apareció un arcoíris en el cielo.|v:i;;出现 + sujeto nuevo
+339|conocer a fondo; informarse|est.me|我不太了解他。|No le conozco muy bien.|v:t;;了解 + O
+340|pasado; pasar por|tie.ti|过去的事别想了。|No pienses más en el pasado.
+341|participar|cmn.in|我想参加这个比赛。|Quiero participar en esta competición.|v:t;;参加 + actividad
+342|país; Estado|soc.go|你去过几个国家？|¿En cuántos países has estado?
+343|decidir; decisión|est.de|我决定学医。|He decidido estudiar medicina.|v:t;;决定 + V
+344|minuto; punto; dividir|tie.ti|现在八点十分。|Son las ocho y diez.
+345|elegir; elección|est.de|你可以选择一个。|Puedes elegir uno.|v:t;;选择 + O
+346|o (afirmación)|gra.cj|我明天或者后天去。|Iré mañana o pasado.
+347|oportunidad|abs.ge|这是一个好机会。|Es una buena oportunidad.
+348|los demás; otra gente|gra.pa|别管别人怎么说。|No te importe lo que digan los demás.
+349|estar de pie; estación; parada|mov.de|下一站是北京站。|La próxima parada es la estación de Pekín.|v:i;起来,住;站在 + lugar
+350|hacer que; causar|abs.ac|这个消息使我很高兴。|Esta noticia me alegró mucho.|v:t;;A 使 B + adj./V (formal)
+351|en realidad|gra.ad|其实我不喜欢咖啡。|En realidad no me gusta el café.
+352|después; en el futuro|tie.ti|以后我想当老师。|En el futuro quiero ser profesor.
+353|exigir; requisito|cmn.in|老师要求我们每天写汉字。|El profesor nos exige escribir caracteres cada día.|v:t;;要求 + persona + V
+354|carta; creer|cmn.ha|我给他写了一封信。|Le escribí una carta.
+355|por supuesto|gra.ad|当然可以！|¡Por supuesto que sí!
+356|recibir; recoger (a alguien); coger (teléfono)|cmn.in|我去机场接你。|Voy a recogerte al aeropuerto.|v:t;到,住;接 + persona; 接电话
+357|creer; confiar|est.me|我相信你。|Te creo.|v:t;;相信 + persona/oración
+358|flor; gastar|nat.an|这些花真漂亮。|Estas flores son preciosas.|v:t;完,光;花 + dinero/tiempo
+359|aunque|gra.cj|虽然很累，但是很开心。|Aunque estoy cansado, estoy contento.
+360|resolver|abs.ac|这个问题很难解决。|Este problema es difícil de resolver.|v:t;;解决 + 问题
+361|sobre; acerca de|gra.pr|这是一本关于中国历史的书。|Es un libro sobre la historia de China.
+362|completar|abs.ac|我完成了作业。|He completado los deberes.|v:t;;完成 + tarea
+363|terminar; acabar|abs.ac|会议结束了。|La reunión ha terminado.|v:ti;;O + 结束
+364|esforzarse; esfuerzo|emo.ac|他学习很努力。|Estudia con mucho esfuerzo.
+365|antes; anteriormente|tie.ti|我以前住在上海。|Antes vivía en Shanghái.
+366|método; manera|abs.ge|我没有办法。|No tengo forma de hacerlo.
+367|especial; especialmente|adj.va|这个菜特别好吃。|Este plato está especialmente rico.
+368|difícil|adj.va|汉字很难写。|Los caracteres son difíciles de escribir.
+369|prestar atención; tener cuidado|est.pe|注意安全！|¡Cuidado!|v:t;到;注意 + O; 注意到 (percatarse)
+370|hablar; explicar|cmn.ha|老师讲得很清楚。|El profesor explica muy claro.|v:t;完,清楚;讲 + O
+371|marcharse de|mov.de|他离开了北京。|Se marchó de Pekín.|v:t;;离开 + lugar/persona
+372|diez mil|tie.nu|这辆车十万块。|Este coche cuesta cien mil yuanes.|n:Los números chinos se agrupan de 4 en 4: 一万 = 10.000.
+373|creer (erróneamente)|est.me|我以为你走了。|Creía que te habías ido.|v:t;;以为 + oración (suposición luego desmentida)
+374|cuanto más… más (越…越)|gra.ad|雨越下越大。|Cada vez llueve más fuerte.
+375|ciudad|ciu.ed|这是一个美丽的城市。|Es una ciudad preciosa.
+376|influir; influencia|abs.re|别影响别人休息。|No molestes el descanso de los demás.|v:t;;影响 + O
+377|juego|cul.oc|孩子们在玩游戏。|Los niños están jugando.
+378|caballo|nat.an|他会骑马。|Sabe montar a caballo.
+379|bastante; comparar|gra.ad|今天比较冷。|Hoy hace bastante frío.
+380|últimamente|tie.ti|你最近忙吗？|¿Estás ocupado últimamente?
+381|cambiar|abs.ac|我想换一个工作。|Quiero cambiar de trabajo.|v:t;成,好;换 + O; 换成
+382|por fin|gra.ad|我终于找到了工作。|Por fin encontré trabajo.
+383|cara|cue.pa|她的脸红了。|Se le puso la cara roja.
+384|boca; clasificador de miembros familiares|cue.pa|我家有三口人。|En mi familia somos tres.
+385|además de; excepto|gra.pr|除了他，我们都去了。|Fuimos todos excepto él.|n:除了…以外，都 (excluir) / 还 (añadir).
+386|siempre|gra.ad|他总是迟到。|Siempre llega tarde.
+387|par; doble|tie.cl|一双鞋|un par de zapatos
+388|de repente; repentino|gra.ad|突然下起了大雨。|De repente empezó a llover a cántaros.
+389|tramo; párrafo; período|tie.cl|这段时间我很忙。|Estos días estoy muy ocupado.
+390|revisar; examinar|sal.ho|医生给我检查了身体。|El médico me hizo un chequeo.|v:t;;检查 + O
+391|arroz (crudo); metro|tie.nu|他跑了一百米。|Corrió cien metros.
+392|fácil|adj.va|这个问题很容易。|Esta pregunta es muy fácil.
+393|entender; claro|est.me|我明白你的意思。|Entiendo lo que quieres decir.|v:t;过来;明白 + O
+394|según; base|gra.pr|根据天气预报，明天有雨。|Según la previsión, mañana lloverá.
+395|recordar|est.me|你还记得我吗？|¿Todavía te acuerdas de mí?|v:t;;记得 + O/oración
+396|clasificador de vehículos|tie.cl|一辆汽车|un coche
+397|sencillo|adj.va|这道题很简单。|Este ejercicio es muy sencillo.
+398|medio; mitad|tie.nu|现在三点半。|Son las tres y media.
+399|estar dispuesto a|est.de|我愿意帮助你。|Estoy dispuesto a ayudarte.|v:t;;愿意 + V
+400|música|cul.ar|你喜欢听什么音乐？|¿Qué música te gusta?
+401|bolsa; envolver|cas.ob|我的包很重。|Mi bolso pesa mucho.
+402|edificio; planta (piso)|ciu.ed|我住在五楼。|Vivo en el quinto piso.
+403|claro; tener claro|adj.va|你说得很清楚。|Lo has explicado muy claro.
+404|foto|cul.ar|这张照片很好看。|Esta foto es muy bonita.
+405|banco|din.pa|我去银行取钱。|Voy al banco a sacar dinero.
+406|historia; cuento (gùshi)|cul.ar|奶奶给我讲故事。|La abuela me cuenta cuentos.|p:gùshi
+407|normal; general; regular|adj.va|这个电影很一般。|Esta película es normalita.
+408|mono; adorable|cue.as|这只小狗真可爱。|Este perrito es adorable.
+409|noticias|cul.ar|你看今天的新闻了吗？|¿Has visto las noticias de hoy?
+410|sonido; voz|est.pe|她的声音很好听。|Su voz es muy bonita.
+411|enseguida|gra.ad|我马上来。|Voy enseguida.
+412|expresar; indicar|cmn.ha|他表示同意。|Manifestó su acuerdo.|v:t;;表示 + O
+413|pasar por; a través de|mov.de|经过三年的努力，他成功了。|Tras tres años de esfuerzo, lo logró.|v:t;;经过 + lugar/proceso
+414|historia|cul.hi|我喜欢中国历史。|Me gusta la historia de China.
+415|llorar|emo.ne|孩子哭了。|El niño se ha puesto a llorar.|v:i;起来;哭 + 了
+416|atreverse|est.de|我不敢一个人走夜路。|No me atrevo a caminar solo de noche.|v:t;;敢 + V
+417|reunión; conferencia|tra.of|下午有一个会议。|Por la tarde hay una reunión.
+418|a menudo|gra.ad|我经常去图书馆。|Voy a menudo a la biblioteca.
+419|bajo|adj.ta|今天气温很低。|Hoy la temperatura es muy baja.
+420|programa (TV, espectáculo)|cul.ar|这个节目很有意思。|Este programa es muy interesante.
+421|sano; salud|sal.de|祝你身体健康！|¡Te deseo mucha salud!
+422|función; efecto|abs.re|这种药没有作用。|Este medicamento no hace efecto.
+423|oeste|ciu.es|太阳从西边下山。|El sol se pone por el oeste.
+424|malo; faltar (chà)|adj.va|他的汉语不太好，有点儿差。|Su chino no es muy bueno, es flojillo.
+425|casarse|fam.pa|他们去年结婚了。|Se casaron el año pasado.|v:is;;跟 + persona + 结婚 (nunca 结婚她)
+426|corto|adj.ta|这条裤子太短了。|Estos pantalones son demasiado cortos.
+427|estar de acuerdo|cmn.in|我同意你的看法。|Estoy de acuerdo con tu opinión.|v:t;;同意 + O
+428|enseñar (jiāo); religión (jiào)|edu.es|她教我们汉语。|Ella nos enseña chino.|v:t;会;教 + persona + materia|p:jiāo
+429|casi|gra.ad|我几乎忘了。|Casi se me olvida.
+430|cerca; alrededores|ciu.es|附近有超市吗？|¿Hay un supermercado cerca?
+431|serio; concienzudo|emo.ca|他工作很认真。|Trabaja con mucha seriedad.
+432|pie|cue.pa|我的脚很疼。|Me duele el pie.
+433|principal|adj.va|主要的问题是没钱。|El problema principal es que no hay dinero.
+434|encontrarse con|cmn.in|我在路上遇到了老师。|Me encontré con el profesor por la calle.|v:t;;遇到 + persona/problema
+435|joven|fam.vi|他很年轻。|Es muy joven.
+436|mucho tiempo|tie.ti|好久不见！|¡Cuánto tiempo sin vernos!
+437|dibujar; cuadro|cul.ar|她画得很好。|Dibuja muy bien.|v:t;完,好;画 + O
+438|actuar; actuación|cul.ar|他们在表演京剧。|Están representando ópera de Pekín.|v:t;;表演 + O
+439|cerrar; apagar|mov.ma|请关灯。|Apaga la luz, por favor.|v:t;上,掉,好;关 + O (门/灯)
+440|hace un momento|tie.ti|刚才有人找你。|Hace un momento alguien te buscaba.
+441|oficina|tra.of|他在办公室。|Está en la oficina.
+442|entorno; medio ambiente|nat.ec|这里环境很好。|Aquí el entorno es muy bueno.
+443|preocuparse por; cuidar|emo.po|谢谢你关心我。|Gracias por preocuparte por mí.|v:t;;关心 + persona
+444|desear (buenos deseos)|cmn.in|祝你生日快乐！|¡Feliz cumpleaños!|v:t;;祝 + persona + deseo
+445|piso; capa|ciu.ed|这座楼有二十层。|Este edificio tiene veinte plantas.
+446|pierna|cue.pa|我的腿很长。|Tengo las piernas largas.
+447|clase (grupo); turno|edu.es|我们班有二十个学生。|En nuestra clase hay veinte alumnos.
+448|malo; estropeado|adj.va|我的手机坏了。|Se me ha estropeado el móvil.
+449|mientras (一边…一边)|gra.ad|他一边吃饭一边看电视。|Come mientras ve la tele.
+450|zapato|cue.ro|这双鞋很舒服。|Estos zapatos son muy cómodos.
+451|costumbre; acostumbrarse|emo.ac|我习惯了这里的生活。|Me he acostumbrado a la vida aquí.|v:t;;习惯 + O/V
+452|cambio; cambiar|est.ca|这里的变化很大。|Esto ha cambiado mucho.
+453|fin de semana|tie.ti|周末你做什么？|¿Qué haces el fin de semana?
+454|olvidar|est.me|我忘记了他的名字。|He olvidado su nombre.|v:t;;忘记 + O/V
+455|planear; plan|est.de|你打算去哪儿？|¿Adónde piensas ir?|v:t;;打算 + V
+456|extremadamente; polo|gra.ad|好极了！|¡Estupendo!|n:Adj. + 极了 = «extremadamente».
+457|tener cuidado; cuidadoso|emo.ac|小心！|¡Cuidado!
+458|celebrar (un acto)|tra.ge|会议在北京举行。|La conferencia se celebra en Pekín.|v:t;;举行 + 会议/比赛/婚礼
+459|animal|nat.an|你喜欢什么动物？|¿Qué animal te gusta?
+460|hambriento|sal.en|我饿了。|Tengo hambre.
+461|árbol|nat.an|路边有很多树。|Junto a la carretera hay muchos árboles.
+462|nivel|edu.ap|他的汉语水平很高。|Su nivel de chino es muy alto.
+463|prestar; pedir prestado|din.pa|我可以借你的笔吗？|¿Me prestas tu bolígrafo?|v:t;给,走;借 + O + 给 + persona
+464|este (punto cardinal)|ciu.es|太阳从东边升起。|El sol sale por el este.
+465|pelo (cabeza)|cue.pa|她的头发很长。|Tiene el pelo muy largo.
+466|tener miedo|emo.ne|我害怕狗。|Me dan miedo los perros.|v:t;;害怕 + O/V
+467|pájaro|nat.an|树上有一只鸟。|Hay un pájaro en el árbol.
+468|azul|adj.ta|天很蓝。|El cielo está muy azul.
+469|cuidar de|fam.mi|她照顾生病的妈妈。|Cuida de su madre enferma.|v:t;好;照顾 + persona
+470|cultura|cul.fe|我对中国文化很感兴趣。|Me interesa mucho la cultura china.
+471|doler|sal.en|我头疼。|Me duele la cabeza.
+472|extraño|adj.va|这件事很奇怪。|Esto es muy extraño.
+473|regalo|cul.fe|这是送你的礼物。|Este es un regalo para ti.
+474|sur|ciu.es|广州在中国南方。|Cantón está en el sur de China.
+475|elevar; mejorar|abs.ac|我想提高汉语水平。|Quiero mejorar mi nivel de chino.|v:t;;提高 + 水平/质量
+476|satisfecho|emo.po|我对这个结果很满意。|Estoy satisfecho con el resultado.
+477|viejo (no nuevo)|adj.va|这是我的旧手机。|Este es mi móvil viejo.
+478|conductor|tra.pr|他是出租车司机。|Es taxista.
+479|amarillo|adj.ta|秋天树叶变黄了。|En otoño las hojas se vuelven amarillas.
+480|gerente; director|tra.pr|这是我们的经理。|Este es nuestro gerente.
+481|interés (afición)|emo.po|我对音乐很有兴趣。|La música me interesa mucho.
+482|echar una mano|cmn.in|你能帮我一个忙吗？|¿Me haces un favor?|v:is;;帮忙 / 帮我一个忙 (nunca 帮忙我)
+483|electrónico; electrón|tec.di|我常发电子邮件。|Envío correos electrónicos a menudo.
+484|verse; quedar con|fam.am|我们明天见面吧。|Veámonos mañana.|v:is;;跟 + persona + 见面 / 见过一次面
+485|nota; resultados|edu.es|他的考试成绩很好。|Sacó muy buenas notas.
+486|en medio|ciu.es|我坐在他们中间。|Me senté entre ellos.
+487|listo; inteligente|emo.ca|这个孩子很聪明。|Este niño es muy listo.
+488|¡qué…! (exclamación)|gra.ad|这里多么美啊！|¡Qué bonito es esto!
+489|lámpara; luz|cas.ob|房间里的灯开着。|La luz de la habitación está encendida.
+490|sol|nat.cl|太阳出来了。|Ha salido el sol.
+491|cómodo; conveniente|adj.va|这里交通很方便。|Aquí el transporte es muy práctico.
+492|azúcar; caramelo|com.al|咖啡里别放糖。|No le pongas azúcar al café.
+493|idéntico|adj.va|我们的爱好相同。|Tenemos las mismas aficiones.
+494|enfadarse|emo.ne|你别生气了。|No te enfades.|v:is;;生 + persona + 的气 (enfadarse con alguien)
+495|parque|ciu.ed|我们去公园散步吧。|Vamos a pasear al parque.
+496|caluroso; entusiasta|emo.ca|中国人很热情。|Los chinos son muy acogedores.
+497|un momento|tie.ti|请等一会儿。|Espera un momento, por favor.
+498|montar (bici, caballo)|via.tr|我骑车去公司。|Voy en bici a la empresa.|v:t;;骑 + 自行车/马
+499|río|nat.ge|这条河很长。|Este río es muy largo.
